@@ -1,8 +1,8 @@
-# 網路與安全（1140）
+# 網路與安全（1144）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1140)
+### 網路與安全 (1144)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1146,3 +1146,7 @@
 | [mailcow-sogo-2026-unauthenticated-file-read](../entries/misc/mailcow-sogo-2026-unauthenticated-file-read) 🔥 📄 | mailcow (SOGo) | unknown | 啟用 SOGo（預設）的 mailcow 2026-12b 之前版本（含 2026-12、2026-12a；SOGo 5.12.14 映像 ghcr.io/mailcow/sogo:5.12.14-1） | 升級至 mailcow 2026-12b（sogo 映像 5.12.14-2、dovecot 映像 2.3.21.1-7；2026-12-28 發布） |
 | [CVE-2026-160237](../entries/2026/160000/CVE-2026-160237) 📄 | PwnDrop | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | PwnDrop 1.0.1 及之前版本（NVD 記錄原文，through 1.0.1） | 未公佈修復版本（上游 issue kgretzky/pwndrop#56 追蹤中，2026-12-29 查） |
 | [CVE-2026-126983](../entries/2026/120000/CVE-2026-126983) 🔥 📄 | Windows SMB 3.1.1 / Samba | 3.1 7.4 (Red Hat) | Windows 11 23H2 至 26H2、Windows Server 2022 與 2025（含 Server Core）；Samba 4.15.0 起未修復版本（僅協商 AES-GMAC 簽名之工作階段受影響） | Samba 升級至 4.23.14、4.24.10 或 4.25.3；Windows 尚無修復更新（Microsoft ADV260003，2026-12-23，更新開發中） |
+| [CVE-2026-161548](../entries/2026/160000/CVE-2026-161548) 📄 | REDCELL | 4.0 9.0 (VulnCheck); 3.1 8.3 (VulnCheck) | REDCELL 0.23.0 之前版本 | 升級至 REDCELL 0.23.0 並更換資料庫密碼 |
+| [CVE-2026-161551](../entries/2026/160000/CVE-2026-161551) 📄 | RedAmon | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | RedAmon 3.2.0 至 8.1.1 之前版本 | 升級至 RedAmon 8.1.1 |
+| [CVE-2026-161552](../entries/2026/160000/CVE-2026-161552) 📄 | Aralez | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | Aralez 0.96.2 之前版本 | 升級至 Aralez 0.96.2 |
+| [CVE-2026-161566](../entries/2026/160000/CVE-2026-161566) 📄 | MQTT.js | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | MQTT.js 5.6.0 至 5.18.0 之前版本 | 升級至 MQTT.js 5.18.0 |

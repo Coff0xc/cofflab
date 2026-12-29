@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4764 entries, 4855 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4781 entries, 4872 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -7526,6 +7526,9 @@ CVE-2026-138599
 CVE-2026-138670
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-138670
+CVE-2026-139821
+  sources/ghsa-advisory-139821  license unknown
+                                https://github.com/pkp/pkp-lib/security/advisories/GHSA-5jjv-g78w-pmj9
 CVE-2026-139877
   sources/ghsa-advisory         license unknown
                                 https://github.com/sidorares/node-mysql2/security/advisories/GHSA-f763-mv98-7rv9
@@ -9539,6 +9542,54 @@ CVE-2026-161469
 CVE-2026-161483
   sources/ghsa-advisory-161483  license unknown
                                 https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-w93w-vrx9-fcvg
+CVE-2026-161496
+  sources/ghsa-advisory-161496  license unknown
+                                https://github.com/xwiki-contrib/application-blog/security/advisories/GHSA-924h-hrq7-pwv5
+CVE-2026-161543
+  sources/vulncheck-advisory-161543  license unknown
+                                https://www.vulncheck.com/advisories/cbitstruct-before-1.2.2-out-of-bounds-read-and-write-via-bit-offset
+CVE-2026-161548
+  sources/ghsa-advisory-161548  license unknown
+                                https://github.com/martian56/redcell/security/advisories/GHSA-xq46-h7wv-572m
+CVE-2026-161551
+  sources/ghsa-advisory-161551  license unknown
+                                https://github.com/samugit83/redamon/security/advisories/GHSA-g876-9pf6-hmwj
+CVE-2026-161552
+  sources/ghsa-advisory-161552  license unknown
+                                https://github.com/sadoyan/aralez/security/advisories/GHSA-vcfg-26q3-h3x7
+CVE-2026-161555
+  sources/vulncheck-advisory-161555  license unknown
+                                https://www.vulncheck.com/advisories/openclaw-through-2026.12.23-sandbox-escape-via-openshell-mirror-file-tools
+CVE-2026-161556
+  sources/vulncheck-advisory-161556  license unknown
+                                https://www.vulncheck.com/advisories/multica-desktop-through-0.19.0-local-file-read-and-token-theft-via-html-preview
+CVE-2026-161557
+  sources/vulncheck-advisory-161557  license unknown
+                                https://www.vulncheck.com/advisories/multica-through-0.19.0-private-agent-access-bypass-via-issue-rerun
+CVE-2026-161558
+  sources/vulncheck-advisory-161558  license unknown
+                                https://www.vulncheck.com/advisories/gmail-mcp-server-1.1.10-through-1.1.11-path-traversal-via-download-attachment
+CVE-2026-161562
+  sources/vulncheck-advisory-161562  license unknown
+                                https://www.vulncheck.com/advisories/modelscope-through-1.40.3-unsafe-deserialization-via-mtcnn-npy-model-weights
+CVE-2026-161564
+  sources/vulncheck-advisory-161564  license unknown
+                                https://www.vulncheck.com/advisories/speechbrain-through-1.1.2-unsafe-deserialization-via-minibatchkmeanssklearn-checkpoint-loader
+CVE-2026-161565
+  sources/vulncheck-advisory-161565  license unknown
+                                https://www.vulncheck.com/advisories/ocelot-through-26.6.1-unsafe-deserialization-via-read-field-file-npz-files
+CVE-2026-161566
+  sources/ghsa-advisory-161566  license unknown
+                                https://github.com/mqttjs/MQTT.js/security/advisories/GHSA-8x5f-r7g6-h43w
+CVE-2026-161567
+  sources/ghsa-advisory-161567  license unknown
+                                https://github.com/polterguy/magic/security/advisories/GHSA-676g-993x-523x
+CVE-2026-161571
+  sources/ghsa-advisory-161571  license unknown
+                                https://github.com/intri-in/manage-my-damn-life-nextjs/security/advisories/GHSA-7xq3-376j-843r
+CVE-2026-161577
+  sources/ghsa-advisory-161577  license unknown
+                                https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-hfh8-xhhj-pvqp
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v

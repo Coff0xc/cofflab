@@ -1,8 +1,8 @@
-# Web / CMS（1115）
+# Web / CMS（1119）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1115)
+### Web / CMS (1119)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1121,3 +1121,7 @@
 | [CVE-2026-159708](../entries/2026/150000/CVE-2026-159708) 📄 | ContentBuilder NG (Joomla extension) | 4.0 8.7 (Joomla (security@joomla.org)) | ContentBuilder NG 6.1.10 至 6.1.22.5 | 升級至 ContentBuilder NG 6.1.23 |
 | [CVE-2026-161483](../entries/2026/160000/CVE-2026-161483) 📄 | XWiki Platform | 4.0 8.6 (XWiki CNA (NVD)) | XWiki Platform 2.6-rc-1 至修復版之前（CKEditor.ContentSheet 向量較新） | 升級至 XWiki 16.10.18、17.10.10、18.4.2 或 18.5.0-rc-1 |
 | [CVE-2026-161496](../entries/2026/160000/CVE-2026-161496) 📄 | XWiki Blog Application | 4.0 8.6 (XWiki CNA (NVD)) | XWiki Blog Application 9.4 至 9.15.10 之前（須手動安裝，非預設內建） | 升級至 Blog Application 9.15.10 |
+| [CVE-2026-139821](../entries/2026/130000/CVE-2026-139821) 📄 | Open Journal Systems (OJS) / Open Monograph Press (OMP) / Open Preprint Systems (OPS) | 4.0 8.7 (CERT.PL) | OJS／OMP／OPS 修復版之前版本 | 升級至 3_3_0-24、3_4_0-12 或 3_5_0-6 |
+| [CVE-2026-161567](../entries/2026/160000/CVE-2026-161567) 📄 | Magic | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Magic 24.5.10 之前版本 | 升級至 Magic 24.5.10 |
+| [CVE-2026-161571](../entries/2026/160000/CVE-2026-161571) 📄 | Manage My Damn Life | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Manage My Damn Life 0.11.1 之前版本（通告載明 0.10.5 起） | 升級至 Manage My Damn Life 0.11.1 |
+| [CVE-2026-161577](../entries/2026/160000/CVE-2026-161577) 📄 | XWiki Platform | 4.0 8.7 (XWiki CNA (NVD)) | XWiki Standard 3.1-milestone-1 起至修復版之前版本 | 升級至 XWiki 16.10.18、17.10.9 或 18.4.0 |

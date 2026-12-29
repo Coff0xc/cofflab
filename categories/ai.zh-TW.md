@@ -1,8 +1,8 @@
-# AI / LLM（237）
+# AI / LLM（243）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (237)
+### AI / LLM (243)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -243,3 +243,9 @@
 | [CVE-2026-161349](../entries/2026/160000/CVE-2026-161349) 📄 | Cua | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Cua 0.36.3 之前版本（cua-sdk，NVD／VulnCheck 記錄原文） | 升級至 cua-sdk-v0.36.3（修復提交 1f3b11d1d7bd6b2bcf597d598f26e94477f16390） |
 | [CVE-2026-161353](../entries/2026/160000/CVE-2026-161353) 📄 | langchain4j-aideepin | 3.1 8.5 (VulnCheck); 4.0 8.4 (VulnCheck) | langchain4j-aideepin 3.34.0 之前版本（NVD／VulnCheck 記錄原文） | 升級至 langchain4j-aideepin 3.34.0（修復提交 14eb513c0652859e8ae7d4e03c17a54df50bda7d） |
 | [CVE-2026-161362](../entries/2026/160000/CVE-2026-161362) 📄 | Langroid | 3.1 8.1 (VulnCheck); 4.0 8.6 (VulnCheck) | Langroid 0.65.7 至 0.70.6 之前版本（NVD／VulnCheck 記錄原文） | 升級至 Langroid 0.70.6（修復提交 cb997c14c2f8398c59259dd2d66ae7ff49d4d123） |
+| [CVE-2026-161555](../entries/2026/160000/CVE-2026-161555) 📄 | OpenClaw | 4.0 8.6 (VulnCheck); 3.1 8.2 (VulnCheck) | OpenClaw 2026.12.23 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-161556](../entries/2026/160000/CVE-2026-161556) 📄 | Multica Desktop | 4.0 9.4 (VulnCheck); 3.1 9.0 (VulnCheck) | Multica Desktop 0.19.0 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-161557](../entries/2026/160000/CVE-2026-161557) 📄 | Multica | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Multica 0.19.0 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-161558](../entries/2026/160000/CVE-2026-161558) 📄 | Gmail-MCP-Server | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Gmail-MCP-Server 1.1.10 至 1.1.11 | 通告未載明修復版 |
+| [CVE-2026-161562](../entries/2026/160000/CVE-2026-161562) 📄 | ModelScope | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | ModelScope 1.40.3 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-161564](../entries/2026/160000/CVE-2026-161564) 📄 | SpeechBrain | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | SpeechBrain 1.1.2 及之前版本 | 通告未載明修復版 |

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1485)
+# Runtime / Framework / Browser (1487)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1485)
+### Runtime / Framework / Browser (1487)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1491,3 +1491,5 @@
 | [CVE-2026-159417](../entries/2026/150000/CVE-2026-159417) 📄 | Convex Auth | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Convex Auth 0.0.99 之前版本（NVD 記錄原文） | 升級至 Convex Auth 0.0.99（修復提交 a0474d3b8fa2757fb2c24915603e65aaea94c88a） |
 | [CVE-2026-159421](../entries/2026/150000/CVE-2026-159421) 📄 | Convex Auth | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | Convex Auth 0.0.25 至 0.0.98 之前版本（NVD 記錄原文） | 升級至 Convex Auth 0.0.98（修復提交 5a14a6df2ef68bf6eead2a00d1df76c957af13ad） |
 | [GHSA-j246-q6mf-3m2m](../entries/ghsa/GHSA-j246-q6mf-3m2m) 🦠 📄 | pixel-shell-assets-c5ee22 (npm) | unknown | pixel-shell-assets-c5ee22 = 1.0.0 | 無修復版 |
+| [CVE-2026-161543](../entries/2026/160000/CVE-2026-161543) 📄 | cbitstruct | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | cbitstruct 1.2.2 之前版本 | 升級至 cbitstruct 1.2.2 |
+| [CVE-2026-161565](../entries/2026/160000/CVE-2026-161565) 📄 | OCELOT | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | OCELOT 26.6.1 及之前版本 | 通告未載明修復版 |
