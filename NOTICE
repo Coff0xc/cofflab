@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4805 entries, 4896 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4818 entries, 4909 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9506,6 +9506,9 @@ CVE-2026-161273
 CVE-2026-161281
   sources/ghsa-advisory-161281  license unknown
                                 https://github.com/arangodb/arangodb/security/advisories/GHSA-rvhw-4hpw-9vrx
+CVE-2026-161321
+  sources/ghsa-advisory-161321  license unknown
+                                https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-6m2p-wjv5-386v
 CVE-2026-161331
   sources/vulncheck-advisory-161331  license unknown
                                 https://www.vulncheck.com/advisories/slidev-through-53.5.2-cross-site-request-forgery-via-slide-save-api
@@ -9632,6 +9635,24 @@ CVE-2026-161908
 CVE-2026-161909
   sources/ghsa-advisory-161909  license unknown
                                 https://github.com/xwiki-contrib/application-blog/security/advisories/GHSA-mm89-76gq-r6r4
+CVE-2026-161937
+  sources/vulncheck-advisory-161937  license unknown
+                                https://www.vulncheck.com/advisories/kitware-metaio-before-commit-0202161-buffer-overflow-via-metaobject-m-read
+CVE-2026-161940
+  sources/ghsa-advisory-161940  license unknown
+                                https://github.com/operately/operately/security/advisories/GHSA-2pgc-m54f-8hqw
+CVE-2026-161950
+  sources/ghsa-advisory-161950  license unknown
+                                https://github.com/twentyhq/twenty/security/advisories/GHSA-586f-gqvq-vgpw
+CVE-2026-161952
+  sources/vulncheck-advisory-161952  license unknown
+                                https://www.vulncheck.com/advisories/nebulynk-before-0.8.6-privilege-escalation-via-role-to-assign-in-post-invites
+CVE-2026-161956
+  sources/vulncheck-advisory-161956  license unknown
+                                https://www.vulncheck.com/advisories/safehttpx-before-0.1.8-and-0.2.1-ssrf-via-is-public-ip-shared-address-space
+CVE-2026-161960
+  sources/ghsa-advisory-161960  license unknown
+                                https://github.com/xwiki-contrib/application-feedback-form/security/advisories/GHSA-r39q-cmjp-fjvj
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v
@@ -12618,6 +12639,12 @@ GHSA-5p28-24m3-2v4w
 GHSA-5p2q-vjvc-587g
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-5p2q-vjvc-587g
+GHSA-5p65-hm5x-chmv
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-5p65-hm5x-chmv
+GHSA-5pcm-jfgf-hvcv
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-5pcm-jfgf-hvcv
 GHSA-5phx-qrhg-f8xh
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-5phx-qrhg-f8xh
@@ -12639,6 +12666,9 @@ GHSA-5r29-g67p-4xcc
 GHSA-5r3f-vjch-vv2j
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5r3f-vjch-vv2j
+GHSA-5rjp-5vfc-x5cx
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-5rjp-5vfc-x5cx
 GHSA-5rq2-4mjm-m7q2
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/Budibase/budibase/security-advisories/GHSA-5rq2-4mjm-m7q2
@@ -13254,6 +13284,9 @@ GHSA-ch47-2wp5-593x
 GHSA-ch85-3f4w-x4r6
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-ch85-3f4w-x4r6
+GHSA-cj62-77f8-5j8p
+  sources/ghsa-advisory         license unknown
+                                https://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p
 GHSA-cj7j-87g6-9h4w
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-cj7j-87g6-9h4w
@@ -13680,6 +13713,9 @@ GHSA-j6mf-mcwv-pg7x
 GHSA-j7g6-2chx-2x6v
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-j7g6-2chx-2x6v
+GHSA-j7h4-rfc4-gp6p
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-j7h4-rfc4-gp6p
 GHSA-j7hw-f4v4-34wp
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-j7hw-f4v4-34wp
@@ -13839,6 +13875,9 @@ GHSA-mc37-8cg5-v29g
 GHSA-mcrx-f8qh-m42q
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-mcrx-f8qh-m42q
+GHSA-mf5x-q2vr-q7v8
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-mf5x-q2vr-q7v8
 GHSA-mfg3-4hmp-q22h
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-mfg3-4hmp-q22h

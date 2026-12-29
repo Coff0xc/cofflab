@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-29T15:41:49Z",
+  "generated": "2026-12-29T16:43:59Z",
   "kev_catalog_version": "2026.12.28",
-  "entries": 4805,
+  "entries": 4818,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1870,
@@ -123261,6 +123261,399 @@
       },
       "buildable": true,
       "env_ref": "xwiki-blog-application"
+    },
+    {
+      "id": "CVE-2026-161940",
+      "product": {
+        "en": "Operately",
+        "zh-TW": "Operately"
+      },
+      "score": "4.0 8.5 (VulnCheck (NVD)); 3.1 7.3 (VulnCheck (NVD))",
+      "affected": "Operately 1.12.0 之前版本",
+      "fixed": "升級至 Operately 1.12.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck (NVD)"
+        },
+        {
+          "version": "3.1",
+          "score": 7.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck (NVD)"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "xss"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/160000/CVE-2026-161940",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-161940",
+          "upstream": "https://github.com/operately/operately/security/advisories/GHSA-2pgc-m54f-8hqw",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.12.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.5,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "source": "VulnCheck (NVD)",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.3,
+          "source": "VulnCheck (NVD)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.5 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "operately"
+    },
+    {
+      "id": "CVE-2026-161950",
+      "product": {
+        "en": "Twenty",
+        "zh-TW": "Twenty"
+      },
+      "score": "4.0 9.1 (VulnCheck (NVD)); 3.1 7.4 (VulnCheck (NVD))",
+      "affected": "Twenty 2.36.0 之前版本",
+      "fixed": "升級至 Twenty 2.36.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.1,
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck (NVD)"
+        },
+        {
+          "version": "3.1",
+          "score": 7.4,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck (NVD)"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/160000/CVE-2026-161950",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-161950",
+          "upstream": "https://github.com/twentyhq/twenty/security/advisories/GHSA-586f-gqvq-vgpw",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.36.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.1,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.1,
+          "source": "VulnCheck (NVD)",
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.4,
+          "source": "VulnCheck (NVD)",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.1 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "twenty"
+    },
+    {
+      "id": "CVE-2026-161952",
+      "product": {
+        "en": "Nebulynk",
+        "zh-TW": "Nebulynk"
+      },
+      "score": "4.0 8.6 (VulnCheck (NVD)); 3.1 7.2 (VulnCheck (NVD))",
+      "affected": "Nebulynk 0.8.6 之前版本",
+      "fixed": "升級至 Nebulynk 0.8.6",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck (NVD)"
+        },
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck (NVD)"
+        }
+      ],
+      "cwe": [
+        "CWE-269"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/160000/CVE-2026-161952",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-161952",
+          "upstream": "https://www.vulncheck.com/advisories/nebulynk-before-0.8.6-privilege-escalation-via-role-to-assign-in-post-invites",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.8.6"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "source": "VulnCheck (NVD)",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "source": "VulnCheck (NVD)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "nebulynk"
+    },
+    {
+      "id": "CVE-2026-161960",
+      "product": {
+        "en": "XWiki Feedback Form Application",
+        "zh-TW": "XWiki Feedback Form Application"
+      },
+      "score": "4.0 8.7 (XWiki CNA (NVD))",
+      "affected": "XWiki Feedback Form Application 2.1.0 之前版本（僅已手動安裝該擴充套件的實例）",
+      "fixed": "升級至 XWiki Feedback Form Application 2.1.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "XWiki CNA (NVD)"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-863"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/160000/CVE-2026-161960",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-161960",
+          "upstream": "https://github.com/xwiki-contrib/application-feedback-form/security/advisories/GHSA-r39q-cmjp-fjvj",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.1.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.7,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "XWiki CNA (NVD)",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.7 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "xwiki-feedback-form-application"
     },
     {
       "id": "CVE-2026-40217",
@@ -285024,6 +285417,94 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2026-161321",
+      "product": {
+        "en": "eProsima Fast DDS",
+        "zh-TW": "eProsima Fast DDS"
+      },
+      "score": "4.0 9.2 (GHSA (NVD))",
+      "affected": "eProsima Fast DDS 2.6.13、2.14.8、3.2.6、3.6.3 之前版本",
+      "fixed": "升級至 eProsima Fast DDS 2.6.13、2.14.8、3.2.6 或 3.6.3",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H",
+          "source": "GHSA (NVD)"
+        }
+      ],
+      "cwe": [
+        "CWE-617"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/160000/CVE-2026-161321",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-161321",
+          "upstream": "https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-6m2p-wjv5-386v",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.6.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.2,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "source": "GHSA (NVD)",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.2 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -430199,6 +430680,665 @@
       },
       "buildable": true,
       "env_ref": "tailwind-kinetica-npm"
+    },
+    {
+      "id": "CVE-2026-161937",
+      "product": {
+        "en": "Kitware MetaIO",
+        "zh-TW": "Kitware MetaIO"
+      },
+      "score": "4.0 8.5 (VulnCheck (NVD)); 3.1 7.8 (VulnCheck (NVD))",
+      "affected": "Kitware MetaIO commit 0202161 之前版本",
+      "fixed": "升級至 Kitware MetaIO commit 0202161 或更新版本",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck (NVD)"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck (NVD)"
+        }
+      ],
+      "cwe": [
+        "CWE-120"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/160000/CVE-2026-161937",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-161937",
+          "upstream": "https://www.vulncheck.com/advisories/kitware-metaio-before-commit-0202161-buffer-overflow-via-metaobject-m-read",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.5,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "source": "VulnCheck (NVD)",
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "VulnCheck (NVD)",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.5 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "kitware-metaio"
+    },
+    {
+      "id": "CVE-2026-161956",
+      "product": {
+        "en": "safehttpx",
+        "zh-TW": "safehttpx"
+      },
+      "score": "4.0 8.9 (VulnCheck (NVD)); 3.1 6.8 (VulnCheck (NVD))",
+      "affected": "safehttpx 0.1.8 之前版本，以及 0.2.0 至 0.2.1 之前版本",
+      "fixed": "升級至 safehttpx 0.1.8 或 0.2.1",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.9,
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N",
+          "source": "VulnCheck (NVD)"
+        },
+        {
+          "version": "3.1",
+          "score": 6.8,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N",
+          "source": "VulnCheck (NVD)"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "ssrf"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/160000/CVE-2026-161956",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-161956",
+          "upstream": "https://www.vulncheck.com/advisories/safehttpx-before-0.1.8-and-0.2.1-ssrf-via-is-public-ip-shared-address-space",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.2.0"
+            },
+            {
+              "fixed": "0.2.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.9,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.9,
+          "source": "VulnCheck (NVD)",
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N"
+        },
+        {
+          "version": "3.1",
+          "score": 6.8,
+          "source": "VulnCheck (NVD)",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "safehttpx"
+    },
+    {
+      "id": "GHSA-5p65-hm5x-chmv",
+      "product": {
+        "en": "gxinztech-baileys (npm)",
+        "zh-TW": "gxinztech-baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "gxinztech-baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/ghsa/GHSA-5p65-hm5x-chmv",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/gxinztech-baileys"
+      ],
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-5p65-hm5x-chmv",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "gxinztech-baileys-npm"
+    },
+    {
+      "id": "GHSA-5pcm-jfgf-hvcv",
+      "product": {
+        "en": "@xsat34/baileys (npm)",
+        "zh-TW": "@xsat34/baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "@xsat34/baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/ghsa/GHSA-5pcm-jfgf-hvcv",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40xsat34/baileys"
+      ],
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-5pcm-jfgf-hvcv",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "xsat34-baileys-npm"
+    },
+    {
+      "id": "GHSA-5rjp-5vfc-x5cx",
+      "product": {
+        "en": "cintaa-baileys (npm)",
+        "zh-TW": "cintaa-baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "cintaa-baileys 0.0.0-stage、1.0.0 至 1.0.8、1.0.10、2.0.0 至 2.0.2、3.0.0、3.5.0、3.5.2",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/ghsa/GHSA-5rjp-5vfc-x5cx",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/cintaa-baileys"
+      ],
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-5rjp-5vfc-x5cx",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.0"
+            },
+            {
+              "last_affected": "2.0.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "cintaa-baileys-npm"
+    },
+    {
+      "id": "GHSA-cj62-77f8-5j8p",
+      "product": {
+        "en": "Laravel Livewire",
+        "zh-TW": "Laravel Livewire"
+      },
+      "score": "unknown",
+      "affected": "Laravel Livewire 4.3.2 至 4.4.13（應用程式須有攻擊者可達、且使用 WithPagination 的元件；3.x 與 4.0.0 至 4.3.1 不受影響）",
+      "fixed": "升級至 Laravel Livewire 4.4.14 或更新版本",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-470",
+        "CWE-915"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/ghsa/GHSA-cj62-77f8-5j8p",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.3.2"
+            },
+            {
+              "last_affected": "4.4.13"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "last_affected": "4.3.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "curated public PoC/advisory meeting intake threshold",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "laravel-livewire"
+    },
+    {
+      "id": "GHSA-j7h4-rfc4-gp6p",
+      "product": {
+        "en": "@xsat34/libsignal (npm)",
+        "zh-TW": "@xsat34/libsignal (npm)"
+      },
+      "score": "unknown",
+      "affected": "@xsat34/libsignal >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/ghsa/GHSA-j7h4-rfc4-gp6p",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40xsat34/libsignal"
+      ],
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-j7h4-rfc4-gp6p",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "xsat34-libsignal-npm"
+    },
+    {
+      "id": "GHSA-mf5x-q2vr-q7v8",
+      "product": {
+        "en": "@xsat34/telekaf (npm)",
+        "zh-TW": "@xsat34/telekaf (npm)"
+      },
+      "score": "unknown",
+      "affected": "@xsat34/telekaf >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/ghsa/GHSA-mf5x-q2vr-q7v8",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40xsat34/telekaf"
+      ],
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-mf5x-q2vr-q7v8",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "xsat34-telekaf-npm"
     },
     {
       "id": "CVE-2026-118383",

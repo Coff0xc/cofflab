@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1499)
+# Runtime / Framework / Browser (1507)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1499)
+### Runtime / Framework / Browser (1507)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1505,3 +1505,11 @@
 | [GHSA-j7hw-f4v4-34wp](../entries/ghsa/GHSA-j7hw-f4v4-34wp) 🦠 📄 | @bmhlabs/postcss-motion-scale (npm) | unknown | @bmhlabs/postcss-motion-scale >= 0 | 無修復版 |
 | [GHSA-p8wx-cxm3-6wwx](../entries/ghsa/GHSA-p8wx-cxm3-6wwx) 🦠 📄 | tailwind-animora (npm) | unknown | tailwind-animora >= 0 | 無修復版 |
 | [GHSA-p9r3-7j7x-c8r6](../entries/ghsa/GHSA-p9r3-7j7x-c8r6) 🦠 📄 | tailwind-kinetica (npm) | unknown | tailwind-kinetica >= 0 | 無修復版 |
+| [CVE-2026-161937](../entries/2026/160000/CVE-2026-161937) 📄 | Kitware MetaIO | 4.0 8.5 (VulnCheck (NVD)); 3.1 7.8 (VulnCheck (NVD)) | Kitware MetaIO commit 0202161 之前版本 | 升級至 Kitware MetaIO commit 0202161 或更新版本 |
+| [CVE-2026-161956](../entries/2026/160000/CVE-2026-161956) 📄 | safehttpx | 4.0 8.9 (VulnCheck (NVD)); 3.1 6.8 (VulnCheck (NVD)) | safehttpx 0.1.8 之前版本，以及 0.2.0 至 0.2.1 之前版本 | 升級至 safehttpx 0.1.8 或 0.2.1 |
+| [GHSA-5p65-hm5x-chmv](../entries/ghsa/GHSA-5p65-hm5x-chmv) 🦠 📄 | gxinztech-baileys (npm) | unknown | gxinztech-baileys >= 0 | 無修復版 |
+| [GHSA-5pcm-jfgf-hvcv](../entries/ghsa/GHSA-5pcm-jfgf-hvcv) 🦠 📄 | @xsat34/baileys (npm) | unknown | @xsat34/baileys >= 0 | 無修復版 |
+| [GHSA-5rjp-5vfc-x5cx](../entries/ghsa/GHSA-5rjp-5vfc-x5cx) 🦠 📄 | cintaa-baileys (npm) | unknown | cintaa-baileys 0.0.0-stage、1.0.0 至 1.0.8、1.0.10、2.0.0 至 2.0.2、3.0.0、3.5.0、3.5.2 | 無修復版 |
+| [GHSA-cj62-77f8-5j8p](../entries/ghsa/GHSA-cj62-77f8-5j8p) 📄 | Laravel Livewire | unknown | Laravel Livewire 4.3.2 至 4.4.13（應用程式須有攻擊者可達、且使用 WithPagination 的元件；3.x 與 4.0.0 至 4.3.1 不受影響） | 升級至 Laravel Livewire 4.4.14 或更新版本 |
+| [GHSA-j7h4-rfc4-gp6p](../entries/ghsa/GHSA-j7h4-rfc4-gp6p) 🦠 📄 | @xsat34/libsignal (npm) | unknown | @xsat34/libsignal >= 0 | 無修復版 |
+| [GHSA-mf5x-q2vr-q7v8](../entries/ghsa/GHSA-mf5x-q2vr-q7v8) 🦠 📄 | @xsat34/telekaf (npm) | unknown | @xsat34/telekaf >= 0 | 無修復版 |

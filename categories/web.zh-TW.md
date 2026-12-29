@@ -1,8 +1,8 @@
-# Web / CMS（1130）
+# Web / CMS（1134）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1130)
+### Web / CMS (1134)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1136,3 +1136,7 @@
 | [CVE-2026-160368](../entries/2026/160000/CVE-2026-160368) 📄 | JoomVideos | 4.0 9.3 (Joomla (NVD)) | JoomVideos 1.0.0 至 6.1.7 | 升級至 JoomVideos 6.1.8 |
 | [CVE-2026-160370](../entries/2026/160000/CVE-2026-160370) 📄 | JoomVideos | 4.0 9.0 (Joomla (NVD)) | JoomVideos 1.0.0 至 6.1.8 | 升級至 JoomVideos 6.1.9 |
 | [CVE-2026-161909](../entries/2026/160000/CVE-2026-161909) 📄 | XWiki Blog Application | 4.0 8.7 (XWiki CNA (NVD)) | XWiki Blog Application 6.2-milestone-2 至 9.15.11 之前（僅已手動安裝該擴充套件的實例） | 升級至 XWiki Blog Application 9.15.11 |
+| [CVE-2026-161940](../entries/2026/160000/CVE-2026-161940) 📄 | Operately | 4.0 8.5 (VulnCheck (NVD)); 3.1 7.3 (VulnCheck (NVD)) | Operately 1.12.0 之前版本 | 升級至 Operately 1.12.0 |
+| [CVE-2026-161950](../entries/2026/160000/CVE-2026-161950) 📄 | Twenty | 4.0 9.1 (VulnCheck (NVD)); 3.1 7.4 (VulnCheck (NVD)) | Twenty 2.36.0 之前版本 | 升級至 Twenty 2.36.0 |
+| [CVE-2026-161952](../entries/2026/160000/CVE-2026-161952) 📄 | Nebulynk | 4.0 8.6 (VulnCheck (NVD)); 3.1 7.2 (VulnCheck (NVD)) | Nebulynk 0.8.6 之前版本 | 升級至 Nebulynk 0.8.6 |
+| [CVE-2026-161960](../entries/2026/160000/CVE-2026-161960) 📄 | XWiki Feedback Form Application | 4.0 8.7 (XWiki CNA (NVD)) | XWiki Feedback Form Application 2.1.0 之前版本（僅已手動安裝該擴充套件的實例） | 升級至 XWiki Feedback Form Application 2.1.0 |
