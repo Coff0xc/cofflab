@@ -1,8 +1,8 @@
-# Web / CMS (1144)
+# Web / CMS (1148)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1144)
+### Web / CMS (1148)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1150,3 +1150,7 @@
 | [CVE-2026-162005](../entries/2026/160000/CVE-2026-162005) 📄 | pygeoapi | 4.0 8.7 (VulnCheck (NVD)); 3.1 7.5 (VulnCheck (NVD)) | pygeoapi 0.25.0 之前 | 升級至 pygeoapi 0.25.0 |
 | [CVE-2020-15175](../entries/2020/010000/CVE-2020-15175) 🔥 📄 | GLPI | 3.1 9.1 (NVD); 3.1 7.4 (GHSA) | GLPI 9.5.2 之前（GHSA 載 >= 0.70） | 升級至 GLPI 9.5.2（或更新版本） |
 | [CVE-2026-52728](../entries/2026/050000/CVE-2026-52728) 🔥 📄 | GenericObject plugin for GLPI | 4.0 8.9 (GHSA) | GenericObject 2.12.0 至 2.14.14（相容 GLPI 10 的版本，GHSA 口徑） | 升級至 GenericObject 2.14.15 |
+| [CVE-2026-162056](../entries/2026/160000/CVE-2026-162056) 📄 | PGYER CodeFever | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | CodeFever commit 665d40d 之前 | 升級至含 commit 665d40d 的版本（版號未載明） |
+| [CVE-2026-162058](../entries/2026/160000/CVE-2026-162058) 📄 | Nebulynk | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | Nebulynk 0.8.6 之前 | 升級至 Nebulynk 0.8.6 |
+| [CVE-2026-162062](../entries/2026/160000/CVE-2026-162062) 📄 | Krayin CRM | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Krayin CRM 2.2.9 之前 | 升級至 Krayin CRM 2.2.9 |
+| [CVE-2026-162078](../entries/2026/160000/CVE-2026-162078) 📄 | UVdesk core-framework | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | UVdesk core-framework 1.1.7 及之前 | 修復 commit 37ecb62 已有、修復版號未載明（NVD 口徑） |

@@ -1,8 +1,8 @@
-# AI / LLM (244)
+# AI / LLM (249)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### AI / LLM (244)
+### AI / LLM (249)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -250,3 +250,8 @@
 | [CVE-2026-161562](../entries/2026/160000/CVE-2026-161562) 📄 | ModelScope | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | ModelScope 1.40.3 及之前版本 | 通告未載明修復版 |
 | [CVE-2026-161564](../entries/2026/160000/CVE-2026-161564) 📄 | SpeechBrain | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | SpeechBrain 1.1.2 及之前版本 | 通告未載明修復版 |
 | [CVE-2026-82515](../entries/2026/080000/CVE-2026-82515) 📄 | Pulumi MCP Server | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | @pulumi/mcp-server 0.1.6 至 0.3.0 之前 | 升級至 @pulumi/mcp-server 0.3.0 |
+| [CVE-2026-162051](../entries/2026/160000/CVE-2026-162051) 📄 | NocoBase @nocobase/plugin-ai | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | @nocobase/plugin-ai 2.1.0 至 2.2.66 之前 | 升級至 NocoBase 2.2.66 |
+| [CVE-2026-162059](../entries/2026/160000/CVE-2026-162059) 📄 | Skyvern | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Skyvern 1.0.60 之前 | 升級至 Skyvern 1.0.60 |
+| [CVE-2026-162065](../entries/2026/160000/CVE-2026-162065) 📄 | jiuwenswarm (JiuwenBox) | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | jiuwenswarm 0.2.11 及之前（JiuwenBox 沙箱伺服器） | 修復版未載明（NVD／VulnCheck 口徑，issue #7736） |
+| [CVE-2026-162076](../entries/2026/160000/CVE-2026-162076) 📄 | Rasa | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Rasa 3.6.21 及之前 | 修復版未載明（NVD／VulnCheck 口徑，issue #13185） |
+| [CVE-2026-162081](../entries/2026/160000/CVE-2026-162081) 📄 | CoAI | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | CoAI 4.0.0 及之前 | 修復版未載明（NVD／VulnCheck 口徑，issue #423） |

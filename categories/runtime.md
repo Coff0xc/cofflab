@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1522)
+# Runtime / Framework / Browser (1528)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1522)
+### Runtime / Framework / Browser (1528)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1528,3 +1528,9 @@
 | [GHSA-hvf4-44wr-hpj5](../entries/ghsa/GHSA-hvf4-44wr-hpj5) 🦠 📄 | babel-plugin-import-billd (npm) | unknown | babel-plugin-import-billd >= 0 | 無修復版 |
 | [GHSA-rq5m-q5cc-99w4](../entries/ghsa/GHSA-rq5m-q5cc-99w4) 🦠 📄 | sanka-baileyss (npm) | unknown | sanka-baileyss >= 0 | 無修復版 |
 | [GHSA-xm8v-6chf-8r4v](../entries/ghsa/GHSA-xm8v-6chf-8r4v) 🦠 📄 | billd-html-webpack-plugin (npm) | unknown | billd-html-webpack-plugin >= 0 | 無修復版 |
+| [CVE-2026-160792](../entries/2026/160000/CVE-2026-160792) 📄 | NUglify | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | NUglify 1.24.2 之前 | 升級至 NUglify 1.24.2 |
+| [CVE-2026-160793](../entries/2026/160000/CVE-2026-160793) 📄 | NUglify | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | NUglify 1.24.2 之前 | 升級至 NUglify 1.24.2 |
+| [CVE-2026-160794](../entries/2026/160000/CVE-2026-160794) 📄 | NUglify | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | NUglify 1.24.2 之前 | 升級至 NUglify 1.24.2 |
+| [CVE-2026-162050](../entries/2026/160000/CVE-2026-162050) 📄 | dj-rest-auth | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | dj-rest-auth 7.2.0 至 7.3.2 之前 | 升級至 dj-rest-auth 7.3.2 |
+| [CVE-2026-162052](../entries/2026/160000/CVE-2026-162052) 📄 | Logseq | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Logseq 2.0.4 及之前 | 修復版未載明（NVD／VulnCheck 口徑，issue #13777） |
+| [CVE-2026-162082](../entries/2026/160000/CVE-2026-162082) 📄 | gh-dash | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | gh-dash 4.28.1 及之前 | 修復版未載明（NVD／VulnCheck 口徑，issue #968） |

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4848 entries, 4939 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4864 entries, 4955 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9380,6 +9380,18 @@ CVE-2026-160785
 CVE-2026-160790
   sources/vulncheck-advisory-160790  license unknown
                                 https://www.vulncheck.com/advisories/mikopbx-2026.11.1-unauthenticated-path-traversal-via-cdr-v2-playback-endpoint
+CVE-2026-160792
+  sources/vulncheck-advisory-160792  license unknown
+                                https://www.vulncheck.com/advisories/nuglify-before-1.24.2-regular-expression-denial-of-service-in-cssscanner-sass-source-directive-regex
+CVE-2026-160793
+  sources/vulncheck-advisory-160793  license unknown
+                                https://www.vulncheck.com/advisories/nuglify-before-1.24.2-uncontrolled-recursion-in-css-parser-causes-process-crash
+CVE-2026-160794
+  sources/vulncheck-advisory-160794  license unknown
+                                https://www.vulncheck.com/advisories/nuglify-before-1.24.2-uncontrolled-recursion-in-javascript-parser-causes-process-crash
+CVE-2026-160795
+  sources/vulncheck-advisory-160795  license unknown
+                                https://www.vulncheck.com/advisories/sope-through-5.12.14-unauthenticated-path-traversal-file-read-via-woresourcerequesthandler
 CVE-2026-160819
   sources/xwiki-platform-wikimanager-rce-160819  license unknown
                                 https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-4q5f-cqm8-gc83
@@ -9692,6 +9704,45 @@ CVE-2026-162003
 CVE-2026-162005
   sources/vulncheck-advisory-162005  license unknown
                                 https://www.vulncheck.com/advisories/pygeoapi-before-0.25.0-sql-injection-via-property-filter-name-in-ogrprovider
+CVE-2026-162050
+  sources/vulncheck-advisory-162050  license unknown
+                                https://www.vulncheck.com/advisories/dj-rest-auth-7.2.0-before-7.3.2-totp-code-replay-via-totp-validate-code
+CVE-2026-162051
+  sources/vulncheck-advisory-162051  license unknown
+                                https://www.vulncheck.com/advisories/nocobase-plugin-ai-2.1.0-before-2.2.66-privilege-escalation-via-aiworkflowtasks-create
+CVE-2026-162052
+  sources/vulncheck-advisory-162052  license unknown
+                                https://www.vulncheck.com/advisories/logseq-through-2.0.4-exposed-dangerous-method-via-sci-call-api-in-query-views
+CVE-2026-162056
+  sources/vulncheck-advisory-162056  license unknown
+                                https://www.vulncheck.com/advisories/pgyer-codefever-before-commit-665d40d-os-command-injection-via-commitlist
+CVE-2026-162058
+  sources/vulncheck-advisory-162058  license unknown
+                                https://www.vulncheck.com/advisories/nebulynk-before-0.8.6-two-factor-authentication-bypass-via-post-authentication
+CVE-2026-162059
+  sources/vulncheck-advisory-162059  license unknown
+                                https://www.vulncheck.com/advisories/skyvern-before-1.0.60-arbitrary-file-read-and-write-via-uploaded-scripts
+CVE-2026-162061
+  sources/vulncheck-advisory-162061  license unknown
+                                https://www.vulncheck.com/advisories/s3proxy-4.2.0-before-4.4.0-denial-of-service-via-unbounded-aws-chunked-trailers
+CVE-2026-162062
+  sources/vulncheck-advisory-162062  license unknown
+                                https://www.vulncheck.com/advisories/krayin-crm-before-2.2.9-password-reset-poisoning-via-host-header
+CVE-2026-162065
+  sources/vulncheck-advisory-162065  license unknown
+                                https://www.vulncheck.com/advisories/jiuwenswarm-through-0.2.11-missing-authentication-via-jiuwenbox-sandbox-management-api
+CVE-2026-162076
+  sources/vulncheck-advisory-162076  license unknown
+                                https://www.vulncheck.com/advisories/rasa-through-3.6.21-path-traversal-via-model-server-filename-header
+CVE-2026-162078
+  sources/vulncheck-advisory-162078  license unknown
+                                https://www.vulncheck.com/advisories/uvdesk-core-framework-through-1.1.7-path-traversal-via-microsoft-365-email-attachment-filename
+CVE-2026-162081
+  sources/vulncheck-advisory-162081  license unknown
+                                https://www.vulncheck.com/advisories/coai-through-4.0.0-improper-certificate-validation-via-newclient-in-utils-net-go
+CVE-2026-162082
+  sources/vulncheck-advisory-162082  license unknown
+                                https://www.vulncheck.com/advisories/gh-dash-through-4.28.1-os-command-injection-via-issuetitle-in-custom-keybindings
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v
@@ -14714,9 +14765,6 @@ d-link-dap-1350-2026-unauth-root-rce
 discourse-mcp-2026-dns-rebinding
   sources/hackerone-report      license unknown
                                 https://bugbounty.wiki/r/discourse-dns-rebinding-in-discourse-mcp-allows-use-of-server-held-discourse-api
-mailcow-sogo-2026-unauthenticated-file-read
-  sources/mailcow-release-2026-12b  license unknown
-                                https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b
 microsoft-power-bi-report-server-2026-viewstate-rce
   sources/zscaler-threatlabz    license unknown
                                 https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack

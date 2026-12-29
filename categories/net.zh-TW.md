@@ -1,8 +1,8 @@
-# 網路與安全（1150）
+# 網路與安全（1151）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1150)
+### 網路與安全 (1151)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1143,7 +1143,6 @@
 | [CVE-2026-147839](../entries/2026/140000/CVE-2026-147839) 📄 | Velociraptor | 3.1 8.8 (Rapid7) | Rapid7 Velociraptor（Linux）0.77.6 之前版本，且使用 certs 認證器（預設不受影響，通告原文） | 升級至 Velociraptor 0.77.6 或更新版本（通告載影響 0.77.6 之前；修復提交 3c47ef8d） |
 | [CVE-2026-161359](../entries/2026/160000/CVE-2026-161359) 📄 | Papercut SMTP | 3.1 7.5 (VulnCheck); 4.0 8.7 (VulnCheck) | Papercut SMTP 8.0.0 至 8.1.2 之前版本（NVD／VulnCheck 記錄原文；與 PaperCut NG/MF 列印產品無關） | 升級至 Papercut SMTP 8.1.2（修復提交 af6282290056a00f076a8df33ebd6d6b3f7ebdb0） |
 | [CVE-2026-156984](../entries/2026/150000/CVE-2026-156984) 📄 | Velociraptor | 3.1 9.6 (Rapid7) | Velociraptor 0.77.6 之前版本（廠商通告原文，lessThan 0.77.6） | 升級至 Velociraptor 0.77.6（2026-12-22 發布；修復提交 0fd40593a8e2a6d8271c04937938a275cfafa6d8） |
-| [mailcow-sogo-2026-unauthenticated-file-read](../entries/misc/mailcow-sogo-2026-unauthenticated-file-read) 🔥 📄 | mailcow (SOGo) | unknown | 啟用 SOGo（預設）的 mailcow 2026-12b 之前版本（含 2026-12、2026-12a；SOGo 5.12.14 映像 ghcr.io/mailcow/sogo:5.12.14-1） | 升級至 mailcow 2026-12b（sogo 映像 5.12.14-2、dovecot 映像 2.3.21.1-7；2026-12-28 發布） |
 | [CVE-2026-160237](../entries/2026/160000/CVE-2026-160237) 📄 | PwnDrop | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | PwnDrop 1.0.1 及之前版本（NVD 記錄原文，through 1.0.1） | 未公佈修復版本（上游 issue kgretzky/pwndrop#56 追蹤中，2026-12-29 查） |
 | [CVE-2026-126983](../entries/2026/120000/CVE-2026-126983) 🔥 📄 | Windows SMB 3.1.1 / Samba | 3.1 7.4 (Red Hat) | Windows 11 23H2 至 26H2、Windows Server 2022 與 2025（含 Server Core）；Samba 4.15.0 起未修復版本（僅協商 AES-GMAC 簽名之工作階段受影響） | Samba 升級至 4.23.14、4.24.10 或 4.25.3；Windows 尚無修復更新（Microsoft ADV260003，2026-12-23，更新開發中） |
 | [CVE-2026-161548](../entries/2026/160000/CVE-2026-161548) 📄 | REDCELL | 4.0 9.0 (VulnCheck); 3.1 8.3 (VulnCheck) | REDCELL 0.23.0 之前版本 | 升級至 REDCELL 0.23.0 並更換資料庫密碼 |
@@ -1156,3 +1155,5 @@
 | [CVE-2026-73687](../entries/2026/070000/CVE-2026-73687) 📄 | Xorcom CompletePBX | 4.0 8.7 (VulnCheck (NVD)); 3.1 7.5 (VulnCheck (NVD)) | Xorcom CompletePBX 5.4.1 之前 | 升級至 Xorcom CompletePBX 5.4.1 |
 | [CVE-2026-149358](../entries/2026/140000/CVE-2026-149358) 🔥 📄 | CAREL boss Supervisors | unknown | CAREL boss Supervisors（受影響版本以廠商通告 202673 為準，本輪未直讀 PDF、缺口保留） | 依廠商通告 202673 處置（修復版號本輪未直讀、缺口保留） |
 | [CVE-2026-161499](../entries/2026/160000/CVE-2026-161499) 📄 | Netis WF2419E | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Netis WF2419E 2.2.40982／3.2.40537 | 修復版未載明（廠商經聯繫未回應，VulDB／NVD 口徑） |
+| [CVE-2026-160795](../entries/2026/160000/CVE-2026-160795) 🔥 📄 | SOPE (SOGo) / mailcow | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SOPE 5.12.14 及之前（SOGo 應用伺服器框架）；啟用 SOGo（預設）的 mailcow 2026-12b 之前版本（含 2026-12／2026-12a） | mailcow 升級至 2026-12b（sogo 映像 5.12.14-2、2026-12-28 發布）；SOPE 修復 commit 3f9f2e9 已有，上游 SOGo 含修復發行版未載明 |
+| [CVE-2026-162061](../entries/2026/160000/CVE-2026-162061) 📄 | S3Proxy | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | S3Proxy 4.2.0 至 4.4.0 之前 | 升級至 S3Proxy 4.4.0 |
