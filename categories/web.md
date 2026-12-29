@@ -1,8 +1,8 @@
-# Web / CMS (1112)
+# Web / CMS (1114)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1112)
+### Web / CMS (1114)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1118,3 +1118,5 @@
 | [CVE-2026-161467](../entries/2026/160000/CVE-2026-161467) 📄 | MeetingHub | 4.0 8.7 (TWCERT/CC); 3.1 7.5 (TWCERT/CC) | MeetingHub v2.1 | 升級至 MeetingHub v2.2 或之後版本 |
 | [CVE-2026-161468](../entries/2026/160000/CVE-2026-161468) 📄 | MeetingHub | 4.0 8.7 (TWCERT/CC); 3.1 7.5 (TWCERT/CC) | MeetingHub v2.1 | 升級至 MeetingHub v2.2 或之後版本 |
 | [CVE-2026-161469](../entries/2026/160000/CVE-2026-161469) 📄 | MeetingHub | 4.0 9.3 (TWCERT/CC); 3.1 9.8 (TWCERT/CC) | MeetingHub v2.1 | 升級至 MeetingHub v2.2 或之後版本 |
+| [CVE-2026-159708](../entries/2026/150000/CVE-2026-159708) 📄 | ContentBuilder NG (Joomla extension) | 4.0 8.7 (Joomla (security@joomla.org)) | ContentBuilder NG 6.1.10 至 6.1.22.5 | 升級至 ContentBuilder NG 6.1.23 |
+| [CVE-2026-161483](../entries/2026/160000/CVE-2026-161483) 📄 | XWiki Platform | 4.0 8.6 (XWiki CNA (NVD)) | XWiki Platform 2.6-rc-1 至修復版之前（CKEditor.ContentSheet 向量較新） | 升級至 XWiki 16.10.18、17.10.10、18.4.2 或 18.5.0-rc-1 |

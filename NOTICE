@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4758 entries, 4849 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4764 entries, 4855 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9002,6 +9002,9 @@ CVE-2026-158544
 CVE-2026-158545
   sources/vuldb-advisory        license unknown
                                 https://vuldb.com/vuln/464286
+CVE-2026-158640
+  sources/nvd-record-158640     license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-158640
 CVE-2026-158813
   sources/advisory              license unknown
                                 https://github.com/milvus-io/milvus/security/advisories/GHSA-v48h-wg8v-4qxq
@@ -9035,6 +9038,9 @@ CVE-2026-159421
 CVE-2026-15969
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-fpcf-r8v9-57v9
+CVE-2026-159708
+  sources/nvd-record-159708     license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-159708
 CVE-2026-15976
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-f4vj-wx52-xw47
@@ -9521,6 +9527,18 @@ CVE-2026-161362
 CVE-2026-161408
   sources/nvd-record-161408     license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-161408
+CVE-2026-161467
+  sources/twcert-advisory-161467  license unknown
+                                https://www.twcert.org.tw/en/cp-139-11635-2d6bd-2.html
+CVE-2026-161468
+  sources/twcert-advisory-161468  license unknown
+                                https://www.twcert.org.tw/en/cp-139-11635-2d6bd-2.html
+CVE-2026-161469
+  sources/twcert-advisory-161469  license unknown
+                                https://www.twcert.org.tw/en/cp-139-11635-2d6bd-2.html
+CVE-2026-161483
+  sources/ghsa-advisory-161483  license unknown
+                                https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-w93w-vrx9-fcvg
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v
