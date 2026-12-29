@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-jxg7-r9gv-v33w",
+  "published": "2026-12-29",
+  "vendor": "npm",
+  "product": "mzazibaileys (npm)",
+  "affected": "mzazibaileys >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-jxg7-r9gv-v33w"
+  ],
+  "summary": "Malware in mzazibaileys (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
