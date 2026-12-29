@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4743 entries, 4834 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4749 entries, 4840 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -8873,6 +8873,9 @@ CVE-2026-156939
 CVE-2026-156952
   sources/semantic-mediawiki-ghsa  license unknown
                                 https://github.com/SemanticMediaWiki/SemanticMediaWiki/security/advisories/GHSA-wfh3-jq6q-369q
+CVE-2026-156984
+  sources/rapid7-advisory-156984  license unknown
+                                http://docs.velociraptor.app/announcements/advisories/cve-2026-156984
 CVE-2026-157027
   sources/ghsa-advisory         license unknown
                                 https://github.com/ardoviniandrea/ViniPlay/security/advisories/GHSA-xvhh-w5pr-jqc5
@@ -9008,6 +9011,12 @@ CVE-2026-159153
 CVE-2026-159194
   sources/codeberg-advisory     license unknown
                                 https://social.anoxinon.de/@Codeberg/117831508891479730
+CVE-2026-159417
+  sources/vulncheck-advisory-159417  license unknown
+                                https://www.vulncheck.com/advisories/convex-auth-before-0.0.99-account-takeover-via-phone-sign-in-provider
+CVE-2026-159421
+  sources/vulncheck-advisory-159421  license unknown
+                                https://www.vulncheck.com/advisories/convex-auth-0.0.25-before-0.0.98-account-takeover-via-verification-code-brute-force
 CVE-2026-15969
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-fpcf-r8v9-57v9
@@ -9047,6 +9056,9 @@ CVE-2026-160207
 CVE-2026-160222
   sources/daq-tools-kotori-eval-injection-http-export  license unknown
                                 https://github.com/daq-tools/kotori/issues/318
+CVE-2026-160237
+  sources/vulncheck-advisory-160237  license unknown
+                                https://www.vulncheck.com/advisories/pwndrop-through-1.0.1-missing-authorization-via-webdav-put-file-truncation
 CVE-2026-160242
   sources/xuedugu-golife-carex-ble-oob-write-160242  license unknown
                                 https://github.com/XueDugu/golife-carex-cmd215-oob-write
@@ -9488,6 +9500,9 @@ CVE-2026-161361
 CVE-2026-161362
   sources/vulncheck-advisory-161362  license unknown
                                 https://www.vulncheck.com/advisories/langroid-0.65.7-before-0.70.6-incorrect-authorization-via-tasktool-sub-agent-tool-enablement
+CVE-2026-161408
+  sources/nvd-record-161408     license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-161408
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v
@@ -14402,6 +14417,9 @@ d-link-dap-1350-2026-unauth-root-rce
 discourse-mcp-2026-dns-rebinding
   sources/hackerone-report      license unknown
                                 https://bugbounty.wiki/r/discourse-dns-rebinding-in-discourse-mcp-allows-use-of-server-held-discourse-api
+mailcow-sogo-2026-unauthenticated-file-read
+  sources/mailcow-release-2026-12b  license unknown
+                                https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b
 microsoft-power-bi-report-server-2026-viewstate-rce
   sources/zscaler-threatlabz    license unknown
                                 https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack

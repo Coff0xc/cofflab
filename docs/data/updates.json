@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-29T04:42:30Z",
+  "generated": "2026-12-29T05:47:13Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -10814,7 +10814,11 @@
         "CVE-2026-161359",
         "CVE-2026-161361",
         "CVE-2026-156984",
-        "mailcow-sogo-2026-unauthenticated-file-read"
+        "mailcow-sogo-2026-unauthenticated-file-read",
+        "CVE-2026-161408",
+        "CVE-2026-160237",
+        "CVE-2026-159417",
+        "CVE-2026-159421"
       ],
       "state_flipped": [],
       "new_kev": []

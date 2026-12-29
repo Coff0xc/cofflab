@@ -1,8 +1,8 @@
-# Web / CMS (1101)
+# Web / CMS (1102)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1101)
+### Web / CMS (1102)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1107,3 +1107,4 @@
 | [CVE-2026-161355](../entries/2026/160000/CVE-2026-161355) 📄 | Tunarr | 3.1 8.6 (VulnCheck); 4.0 9.2 (VulnCheck) | Tunarr 2026.12.1 之前版本（NVD／VulnCheck 記錄原文） | 升級至 Tunarr 2026.12.1（修復提交 5abe0e6c9b56e894330b494988e5f613b402a378） |
 | [CVE-2026-161356](../entries/2026/160000/CVE-2026-161356) 📄 | DRYTRIX TimeTracker | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | DRYTRIX TimeTracker 5.20.0 至 5.23.0 之前版本，且 AUTH_METHOD 為 saml（NVD／VulnCheck 記錄原文） | 升級至 DRYTRIX TimeTracker 5.23.0（修復提交 c5ff0eba3b770070373bc4e57034aa13863e65b2） |
 | [CVE-2026-161360](../entries/2026/160000/CVE-2026-161360) 📄 | 2FAuth | 3.1 8.1 (VulnCheck); 4.0 8.6 (VulnCheck) | 2FAuth 9.0.1 至 9.0.2 之前版本（NVD／VulnCheck 記錄原文） | 升級至 2FAuth 9.0.2（修復提交 7b2f59fabcb7f0daa14a4bbab0a5f8de9268d6ab） |
+| [CVE-2026-161408](../entries/2026/160000/CVE-2026-161408) 📄 | Koillection | 3.1 8.7 (MITRE) | Koillection 1.9.0 之前版本（NVD 記錄原文） | 升級至 Koillection 1.9.0（修復提交 8b9dc96a306860b1dc51220c64db8545aa89c63b） |
