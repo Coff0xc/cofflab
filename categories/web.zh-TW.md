@@ -1,8 +1,8 @@
-# Web / CMS（1119）
+# Web / CMS（1122）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1119)
+### Web / CMS (1122)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1125,3 +1125,6 @@
 | [CVE-2026-161567](../entries/2026/160000/CVE-2026-161567) 📄 | Magic | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Magic 24.5.10 之前版本 | 升級至 Magic 24.5.10 |
 | [CVE-2026-161571](../entries/2026/160000/CVE-2026-161571) 📄 | Manage My Damn Life | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Manage My Damn Life 0.11.1 之前版本（通告載明 0.10.5 起） | 升級至 Manage My Damn Life 0.11.1 |
 | [CVE-2026-161577](../entries/2026/160000/CVE-2026-161577) 📄 | XWiki Platform | 4.0 8.7 (XWiki CNA (NVD)) | XWiki Standard 3.1-milestone-1 起至修復版之前版本 | 升級至 XWiki 16.10.18、17.10.9 或 18.4.0 |
+| [CVE-2026-113588](../entries/2026/110000/CVE-2026-113588) 📄 | REDCap | 4.0 9.2 (CERT.PL) | REDCap 17.5.1 之前版本 | 升級至 REDCap 17.5.1 |
+| [CVE-2026-113590](../entries/2026/110000/CVE-2026-113590) 📄 | REDCap | 4.0 8.7 (CERT.PL) | REDCap 17.5.1 之前版本 | 升級至 REDCap 17.5.1 |
+| [CVE-2026-133670](../entries/2026/130000/CVE-2026-133670) 📄 | Windu CMS | 4.0 9.2 (CERT.PL) | Windu CMS 5.0.12 之前版本 | 升級至 Windu CMS 5.0.12 |

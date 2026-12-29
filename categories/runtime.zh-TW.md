@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1487）
+# 運行環境 / 框架 / 瀏覽器（1494）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1487)
+### 運行環境 / 框架 / 瀏覽器 (1494)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1493,3 +1493,10 @@
 | [GHSA-j246-q6mf-3m2m](../entries/ghsa/GHSA-j246-q6mf-3m2m) 🦠 📄 | pixel-shell-assets-c5ee22 (npm) | unknown | pixel-shell-assets-c5ee22 = 1.0.0 | 無修復版 |
 | [CVE-2026-161543](../entries/2026/160000/CVE-2026-161543) 📄 | cbitstruct | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | cbitstruct 1.2.2 之前版本 | 升級至 cbitstruct 1.2.2 |
 | [CVE-2026-161565](../entries/2026/160000/CVE-2026-161565) 📄 | OCELOT | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | OCELOT 26.6.1 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-161865](../entries/2026/160000/CVE-2026-161865) 📄 | FFmpeg | 4.0 8.5 (NVD CNA); 3.1 7.8 (NVD CNA) | FFmpeg 0.11 至 9.1 | 通告未載明修復版（修復提交 9ae1aef33624 已公開） |
+| [CVE-2026-161866](../entries/2026/160000/CVE-2026-161866) 📄 | FFmpeg | 4.0 8.5 (NVD CNA); 3.1 7.8 (NVD CNA) | FFmpeg 3.1 至 9.1 | 通告未載明修復版（修復提交 b6671d0c1de8 已公開） |
+| [GHSA-f3xp-6frf-56gh](../entries/ghsa/GHSA-f3xp-6frf-56gh) 🦠 📄 | animatecss-tailwind-presets (npm) | unknown | animatecss-tailwind-presets >= 0 | 無修復版 |
+| [GHSA-g4xf-c64w-m9vh](../entries/ghsa/GHSA-g4xf-c64w-m9vh) 🦠 📄 | tailwind-kinetics (npm) | unknown | tailwind-kinetics >= 0 | 無修復版 |
+| [GHSA-m8xq-mf3g-93hw](../entries/ghsa/GHSA-m8xq-mf3g-93hw) 🦠 📄 | motion-helpers-compat (npm) | unknown | motion-helpers-compat >= 0 | 無修復版 |
+| [GHSA-q34f-vgj9-wh8h](../entries/ghsa/GHSA-q34f-vgj9-wh8h) 🦠 📄 | bfin-utils (npm) | unknown | bfin-utils >= 0 | 無修復版 |
+| [GHSA-x65h-p2jq-w9jr](../entries/ghsa/GHSA-x65h-p2jq-w9jr) 🦠 📄 | animatecss-tailwind-keyframes (npm) | unknown | animatecss-tailwind-keyframes >= 0 | 無修復版 |
