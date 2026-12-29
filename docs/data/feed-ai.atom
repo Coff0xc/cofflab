@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-29T12:44:41Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-29T14:43:23Z</updated>
+<entry><title>CVE-2026-82515 Pulumi MCP Server</title><id>urn:cofflab:CVE-2026-82515</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-82515"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-161564 SpeechBrain</title><id>urn:cofflab:CVE-2026-161564</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-161564"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-161562 ModelScope</title><id>urn:cofflab:CVE-2026-161562</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-161562"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-161558 Gmail-MCP-Server</title><id>urn:cofflab:CVE-2026-161558</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-161558"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>GHSA-pwmf-wpm2-3jgm @zebbern/hacktricks-mcp (npm)</title><id>urn:cofflab:GHSA-pwmf-wpm2-3jgm</id><updated>2026-12-13T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-pwmf-wpm2-3jgm"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-997x-r2vh-w8r5 zotero-mcp-server (PyPI)</title><id>urn:cofflab:GHSA-997x-r2vh-w8r5</id><updated>2026-12-13T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-997x-r2vh-w8r5"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-151063 SD.Next</title><id>urn:cofflab:CVE-2026-151063</id><updated>2026-12-13T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-151063"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
-<entry><title>CVE-2026-150649 Letta</title><id>urn:cofflab:CVE-2026-150649</id><updated>2026-12-12T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-150649"/><summary>KEV=False wild=False repro=Full priority=P2</summary></entry>
 </feed>

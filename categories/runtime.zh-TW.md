@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1494）
+# 運行環境 / 框架 / 瀏覽器（1499）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1494)
+### 運行環境 / 框架 / 瀏覽器 (1499)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1500,3 +1500,8 @@
 | [GHSA-m8xq-mf3g-93hw](../entries/ghsa/GHSA-m8xq-mf3g-93hw) 🦠 📄 | motion-helpers-compat (npm) | unknown | motion-helpers-compat >= 0 | 無修復版 |
 | [GHSA-q34f-vgj9-wh8h](../entries/ghsa/GHSA-q34f-vgj9-wh8h) 🦠 📄 | bfin-utils (npm) | unknown | bfin-utils >= 0 | 無修復版 |
 | [GHSA-x65h-p2jq-w9jr](../entries/ghsa/GHSA-x65h-p2jq-w9jr) 🦠 📄 | animatecss-tailwind-keyframes (npm) | unknown | animatecss-tailwind-keyframes >= 0 | 無修復版 |
+| [CVE-2026-161886](../entries/2026/160000/CVE-2026-161886) 📄 | Jimp | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Jimp 2.4.0 之前版本 | 升級至 Jimp 2.4.0 |
+| [GHSA-ghp8-jwvj-g3rm](../entries/ghsa/GHSA-ghp8-jwvj-g3rm) 🦠 📄 | tailwindcss-motion-extras (npm) | unknown | tailwindcss-motion-extras >= 0 | 無修復版 |
+| [GHSA-j7hw-f4v4-34wp](../entries/ghsa/GHSA-j7hw-f4v4-34wp) 🦠 📄 | @bmhlabs/postcss-motion-scale (npm) | unknown | @bmhlabs/postcss-motion-scale >= 0 | 無修復版 |
+| [GHSA-p8wx-cxm3-6wwx](../entries/ghsa/GHSA-p8wx-cxm3-6wwx) 🦠 📄 | tailwind-animora (npm) | unknown | tailwind-animora >= 0 | 無修復版 |
+| [GHSA-p9r3-7j7x-c8r6](../entries/ghsa/GHSA-p9r3-7j7x-c8r6) 🦠 📄 | tailwind-kinetica (npm) | unknown | tailwind-kinetica >= 0 | 無修復版 |

@@ -1,8 +1,8 @@
-# AI / LLM（243）
+# AI / LLM（244）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (243)
+### AI / LLM (244)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -249,3 +249,4 @@
 | [CVE-2026-161558](../entries/2026/160000/CVE-2026-161558) 📄 | Gmail-MCP-Server | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Gmail-MCP-Server 1.1.10 至 1.1.11 | 通告未載明修復版 |
 | [CVE-2026-161562](../entries/2026/160000/CVE-2026-161562) 📄 | ModelScope | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | ModelScope 1.40.3 及之前版本 | 通告未載明修復版 |
 | [CVE-2026-161564](../entries/2026/160000/CVE-2026-161564) 📄 | SpeechBrain | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | SpeechBrain 1.1.2 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-82515](../entries/2026/080000/CVE-2026-82515) 📄 | Pulumi MCP Server | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | @pulumi/mcp-server 0.1.6 至 0.3.0 之前 | 升級至 @pulumi/mcp-server 0.3.0 |

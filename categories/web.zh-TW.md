@@ -1,8 +1,8 @@
-# Web / CMS（1122）
+# Web / CMS（1127）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1122)
+### Web / CMS (1127)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1128,3 +1128,8 @@
 | [CVE-2026-113588](../entries/2026/110000/CVE-2026-113588) 📄 | REDCap | 4.0 9.2 (CERT.PL) | REDCap 17.5.1 之前版本 | 升級至 REDCap 17.5.1 |
 | [CVE-2026-113590](../entries/2026/110000/CVE-2026-113590) 📄 | REDCap | 4.0 8.7 (CERT.PL) | REDCap 17.5.1 之前版本 | 升級至 REDCap 17.5.1 |
 | [CVE-2026-133670](../entries/2026/130000/CVE-2026-133670) 📄 | Windu CMS | 4.0 9.2 (CERT.PL) | Windu CMS 5.0.12 之前版本 | 升級至 Windu CMS 5.0.12 |
+| [CVE-2026-160366](../entries/2026/160000/CVE-2026-160366) 📄 | Phoca Restaurant Menu | 4.0 8.6 (Joomla (NVD)) | Phoca Restaurant Menu 1.1.1 至 6.1.0 | 升級至 Phoca Restaurant Menu 6.1.1 |
+| [CVE-2026-161884](../entries/2026/160000/CVE-2026-161884) 📄 | vutuv | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | vutuv 7.76.0（commit e85a67df 之前） | 升級至 commit e85a67df 之後版本（通告未載明版號） |
+| [CVE-2026-161903](../entries/2026/160000/CVE-2026-161903) 📄 | XWiki Platform | 4.0 9.3 (XWiki CNA (NVD)) | XWiki Standard 3.0-milestone-1 起全部版本 | 升級至 XWiki 16.10.18／17.10.9／18.4.0 |
+| [CVE-2026-161905](../entries/2026/160000/CVE-2026-161905) 📄 | XWiki Platform | 4.0 8.6 (XWiki CNA (NVD)) | XWiki 2.4-milestone-2 起全部版本 | 升級至 XWiki 16.10.18／17.10.9／18.4.0 |
+| [CVE-2026-161908](../entries/2026/160000/CVE-2026-161908) 📄 | XWiki Platform | 4.0 9.3 (XWiki CNA (NVD)) | XWiki 13.2-rc-1 起全部版本 | 升級至 XWiki 16.10.18／17.10.9／18.4.0 |
