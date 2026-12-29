@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-29T17:41:25Z",
-  "kev_catalog_version": "2026.12.28",
-  "entries": 4844,
+  "generated": "2026-12-29T18:46:44Z",
+  "kev_catalog_version": "2026.12.29",
+  "entries": 4848,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 2.0,
-    "kev_disclosed_to_added_n": 1870,
-    "kev_population": 1870,
+    "kev_disclosed_to_added_median_days": 1.5,
+    "kev_disclosed_to_added_n": 1874,
+    "kev_population": 1874,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 182,
-    "wild_population": 1840,
-    "wild_missing_dates": 1658
+    "wild_population": 1843,
+    "wild_missing_dates": 1661
   },
   "items": [
     {
@@ -119217,13 +119217,14 @@
       "review_executed": false,
       "repro": "Partial",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": true,
       "malware": false,
       "code_available": false,
       "epss": null,
       "tags": [
         "web",
+        "kev",
         "in-the-wild",
         "rce"
       ],
@@ -119241,8 +119242,8 @@
       "updated": "2026-12-28",
       "timeline": {
         "disclosed": "2026-12-21",
-        "kev_added": null,
-        "kev_due": null,
+        "kev_added": "2026-12-29",
+        "kev_due": "2027-01-01",
         "wild_first_reported": "2026-12-19",
         "patch_available": null,
         "ingested": "2026-12-22"
@@ -119278,7 +119279,7 @@
         }
       ],
       "priority": "P1",
-      "rationale": "confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
@@ -124445,6 +124446,208 @@
       },
       "buildable": true,
       "env_ref": "pygeoapi"
+    },
+    {
+      "id": "CVE-2020-15175",
+      "product": {
+        "en": "GLPI",
+        "zh-TW": "GLPI"
+      },
+      "score": "3.1 9.1 (NVD); 3.1 7.4 (GHSA)",
+      "affected": "GLPI 9.5.2 之前（GHSA 載 >= 0.70）",
+      "fixed": "升級至 GLPI 9.5.2（或更新版本）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 7.4,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-552"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2020/010000/CVE-2020-15175",
+      "mitigation": {
+        "patch": "升級 GLPI 至 9.5.2 或更新版本；CISA KEV 整改期限 2027-01-01。",
+        "workaround": "未升級前確認 files 目錄 .htaccess 存在且 Web 伺服器拒絕直接存取 /files/，並使既有管理員工作階段失效、重新登入。",
+        "detection": "查 files 目錄 .htaccess 是否遺失，稽核 pluginimage.send.php 異常參數請求與 /files/ 下工作階段、日誌檔案的未認證讀取；未見廠商公開 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": "2026-12-29",
+        "kev_due": "2027-01-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-15175",
+          "upstream": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.5.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.4,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.1 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "glpi"
+    },
+    {
+      "id": "CVE-2026-52728",
+      "product": {
+        "en": "GenericObject plugin for GLPI",
+        "zh-TW": "GenericObject plugin for GLPI"
+      },
+      "score": "4.0 8.9 (GHSA)",
+      "affected": "GenericObject 2.12.0 至 2.14.14（相容 GLPI 10 的版本，GHSA 口徑）",
+      "fixed": "升級至 GenericObject 2.14.15",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.9,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-78",
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/050000/CVE-2026-52728",
+      "mitigation": {
+        "patch": "升級 GenericObject 至 2.14.15；CISA KEV 整改期限 2027-01-01。",
+        "workaround": "未升級前收回非必要帳號對 GenericObject 物件類型的 UPDATE 權限，或停用該外掛；GLPI 管理介面限制於可信網路。",
+        "detection": "稽核產生的語系 PHP 檔有無異常注入程式碼，查物件類型重新命名與語系檔產生前後的存取日誌；未見廠商公開 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": "2026-12-29",
+        "kev_due": "2027-01-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-52728",
+          "upstream": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.12.0"
+            },
+            {
+              "last_affected": "2.14.14"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.9,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.9,
+          "source": "GHSA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "genericobject-plugin-for-glpi"
     },
     {
       "id": "CVE-2026-40217",
@@ -286589,6 +286792,186 @@
       ],
       "priority": "P3",
       "rationale": "CVSS 8.7 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-149358",
+      "product": {
+        "en": "CAREL boss Supervisors",
+        "zh-TW": "CAREL boss Supervisors"
+      },
+      "score": "unknown",
+      "affected": "CAREL boss Supervisors（受影響版本以廠商通告 202673 為準，本輪未直讀 PDF、缺口保留）",
+      "fixed": "依廠商通告 202673 處置（修復版號本輪未直讀、缺口保留）",
+      "category": "net",
+      "cvss": [],
+      "cwe": [
+        "CWE-1391"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/140000/CVE-2026-149358",
+      "mitigation": {
+        "patch": "依 CAREL 通告 202673 升級或處置（修復版號本輪未直讀 PDF、缺口保留）；CISA KEV 整改期限 2027-01-01。",
+        "workaround": "未處置前把 boss Supervisors Web 管理介面限制於可信管理網路、禁止網際網路直接存取；可變更者立即更換內建特權帳號憑證。",
+        "detection": "稽核內建特權帳號登入與設定點、排程、警報的異常變更，盤點可自不可信網路觸及管理介面的設備；未見廠商公開 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": "2026-12-29",
+        "kev_due": "2027-01-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "carel-advisory-149358",
+          "upstream": "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-161499",
+      "product": {
+        "en": "Netis WF2419E",
+        "zh-TW": "Netis WF2419E"
+      },
+      "score": "3.1 9.9 (VulDB); 4.0 8.6 (VulDB)",
+      "affected": "Netis WF2419E 2.2.40982／3.2.40537",
+      "fixed": "修復版未載明（廠商經聯繫未回應，VulDB／NVD 口徑）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/160000/CVE-2026-161499",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "vuldb-advisory-161499",
+          "upstream": "https://vuldb.com/vuln/466603",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.2.40982"
+            },
+            {
+              "last_affected": "2.2.40982"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.2.40537"
+            },
+            {
+              "last_affected": "3.2.40537"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "VulDB",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "source": "VulDB",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.9 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

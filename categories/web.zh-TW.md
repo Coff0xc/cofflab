@@ -1,8 +1,8 @@
-# Web / CMS（1142）
+# Web / CMS（1144）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1142)
+### Web / CMS (1144)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1148,3 +1148,5 @@
 | [CVE-2026-162000](../entries/2026/160000/CVE-2026-162000) 📄 | upload-server-1 | 3.1 9.8 (VulnCheck (NVD)); 4.0 9.3 (VulnCheck (NVD)) | upload-server-1 3.0.0 及之前 | 修復版未載明 |
 | [CVE-2026-162003](../entries/2026/160000/CVE-2026-162003) 📄 | HentaiPark | 4.0 9.3 (VulnCheck (NVD)); 3.1 9.1 (VulnCheck (NVD)) | HentaiPark 0.14.5 至 0.17.3 之前（Web 建置 API 伺服器） | 升級至 HentaiPark 0.17.3 |
 | [CVE-2026-162005](../entries/2026/160000/CVE-2026-162005) 📄 | pygeoapi | 4.0 8.7 (VulnCheck (NVD)); 3.1 7.5 (VulnCheck (NVD)) | pygeoapi 0.25.0 之前 | 升級至 pygeoapi 0.25.0 |
+| [CVE-2020-15175](../entries/2020/010000/CVE-2020-15175) 🔥 📄 | GLPI | 3.1 9.1 (NVD); 3.1 7.4 (GHSA) | GLPI 9.5.2 之前（GHSA 載 >= 0.70） | 升級至 GLPI 9.5.2（或更新版本） |
+| [CVE-2026-52728](../entries/2026/050000/CVE-2026-52728) 🔥 📄 | GenericObject plugin for GLPI | 4.0 8.9 (GHSA) | GenericObject 2.12.0 至 2.14.14（相容 GLPI 10 的版本，GHSA 口徑） | 升級至 GenericObject 2.14.15 |

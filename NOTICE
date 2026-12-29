@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4844 entries, 4935 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4848 entries, 4939 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1860,6 +1860,9 @@ CVE-2020-14883
 CVE-2020-15069
   sources/sophos-xg-cve-2020-15069  license unknown
                                 https://community.sophos.com/b/security-blog/posts/advisory-buffer-overflow-vulnerability-in-user-portal
+CVE-2020-15175
+  sources/ghsa-advisory-15175   license unknown
+                                https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp
 CVE-2020-15415
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-65hg-r7rx-55rg
@@ -8285,6 +8288,9 @@ CVE-2026-149308
 CVE-2026-149309
   sources/vuldb-advisory        license unknown
                                 https://vuldb.com/vuln/455780
+CVE-2026-149358
+  sources/carel-advisory-149358  license unknown
+                                https://cmslr.carel.com/documents/d/global/202673_security_advisory
 CVE-2026-149399
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-wvfp-f327-rhwh
@@ -9581,6 +9587,9 @@ CVE-2026-161483
 CVE-2026-161496
   sources/ghsa-advisory-161496  license unknown
                                 https://github.com/xwiki-contrib/application-blog/security/advisories/GHSA-924h-hrq7-pwv5
+CVE-2026-161499
+  sources/vuldb-advisory-161499  license unknown
+                                https://vuldb.com/vuln/466603
 CVE-2026-161543
   sources/vulncheck-advisory-161543  license unknown
                                 https://www.vulncheck.com/advisories/cbitstruct-before-1.2.2-out-of-bounds-read-and-write-via-bit-offset
@@ -10424,6 +10433,9 @@ CVE-2026-50522
 CVE-2026-50751
   sources/checkpoint-advisory   license unknown
                                 https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol
+CVE-2026-52728
+  sources/ghsa-advisory-52728   license unknown
+                                https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5
 CVE-2026-5281
   sources/google-chrome-releases  license unknown
                                 https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html

@@ -1,8 +1,8 @@
-# 網路與安全（1148）
+# 網路與安全（1150）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1148)
+### 網路與安全 (1150)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1154,3 +1154,5 @@
 | [CVE-2026-73684](../entries/2026/070000/CVE-2026-73684) 📄 | Xorcom CompletePBX | 3.1 8.8 (VulnCheck (NVD)); 4.0 8.7 (VulnCheck (NVD)) | Xorcom CompletePBX 5.4.1 之前 | 升級至 Xorcom CompletePBX 5.4.1 |
 | [CVE-2026-73685](../entries/2026/070000/CVE-2026-73685) 📄 | Xorcom CompletePBX | 4.0 8.6 (VulnCheck (NVD)); 3.1 7.2 (VulnCheck (NVD)) | Xorcom CompletePBX 5.4.1 之前 | 升級至 Xorcom CompletePBX 5.4.1 |
 | [CVE-2026-73687](../entries/2026/070000/CVE-2026-73687) 📄 | Xorcom CompletePBX | 4.0 8.7 (VulnCheck (NVD)); 3.1 7.5 (VulnCheck (NVD)) | Xorcom CompletePBX 5.4.1 之前 | 升級至 Xorcom CompletePBX 5.4.1 |
+| [CVE-2026-149358](../entries/2026/140000/CVE-2026-149358) 🔥 📄 | CAREL boss Supervisors | unknown | CAREL boss Supervisors（受影響版本以廠商通告 202673 為準，本輪未直讀 PDF、缺口保留） | 依廠商通告 202673 處置（修復版號本輪未直讀、缺口保留） |
+| [CVE-2026-161499](../entries/2026/160000/CVE-2026-161499) 📄 | Netis WF2419E | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Netis WF2419E 2.2.40982／3.2.40537 | 修復版未載明（廠商經聯繫未回應，VulDB／NVD 口徑） |
