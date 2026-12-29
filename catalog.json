@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-29T10:46:23Z",
+  "generated": "2026-12-29T11:40:51Z",
   "kev_catalog_version": "2026.12.28",
-  "entries": 4764,
+  "entries": 4765,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1870,
@@ -121830,6 +121830,95 @@
       },
       "buildable": true,
       "env_ref": "xwiki-platform"
+    },
+    {
+      "id": "CVE-2026-161496",
+      "product": {
+        "en": "XWiki Blog Application",
+        "zh-TW": "XWiki Blog Application"
+      },
+      "score": "4.0 8.6 (XWiki CNA (NVD))",
+      "affected": "XWiki Blog Application 9.4 至 9.15.10 之前（須手動安裝，非預設內建）",
+      "fixed": "升級至 Blog Application 9.15.10",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "XWiki CNA (NVD)"
+        }
+      ],
+      "cwe": [
+        "CWE-95"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/160000/CVE-2026-161496",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-161496",
+          "upstream": "https://github.com/xwiki-contrib/application-blog/security/advisories/GHSA-924h-hrq7-pwv5",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.4"
+            },
+            {
+              "fixed": "9.15.10"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "source": "XWiki CNA (NVD)",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "xwiki-blog-application"
     },
     {
       "id": "CVE-2026-40217",
