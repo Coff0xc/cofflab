@@ -1,8 +1,8 @@
-# 網路與安全（1136）
+# 網路與安全（1138）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1136)
+### 網路與安全 (1138)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1142,3 +1142,5 @@
 | [CVE-2026-160790](../entries/2026/160000/CVE-2026-160790) 🔥 📄 | MikoPBX | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | MikoPBX 2026.11.1 及之前版本 | 含上游修復提交 8ff1d52a（2026-12-23）之版本；NVD 未載發行版號。 |
 | [CVE-2026-147839](../entries/2026/140000/CVE-2026-147839) 📄 | Velociraptor | 3.1 8.8 (Rapid7) | Rapid7 Velociraptor（Linux）0.77.6 之前版本，且使用 certs 認證器（預設不受影響，通告原文） | 升級至 Velociraptor 0.77.6 或更新版本（通告載影響 0.77.6 之前；修復提交 3c47ef8d） |
 | [CVE-2026-161359](../entries/2026/160000/CVE-2026-161359) 📄 | Papercut SMTP | 3.1 7.5 (VulnCheck); 4.0 8.7 (VulnCheck) | Papercut SMTP 8.0.0 至 8.1.2 之前版本（NVD／VulnCheck 記錄原文；與 PaperCut NG/MF 列印產品無關） | 升級至 Papercut SMTP 8.1.2（修復提交 af6282290056a00f076a8df33ebd6d6b3f7ebdb0） |
+| [CVE-2026-156984](../entries/2026/150000/CVE-2026-156984) 📄 | Velociraptor | 3.1 9.6 (Rapid7) | Velociraptor 0.77.6 之前版本（廠商通告原文，lessThan 0.77.6） | 升級至 Velociraptor 0.77.6（2026-12-22 發布；修復提交 0fd40593a8e2a6d8271c04937938a275cfafa6d8） |
+| [mailcow-sogo-2026-unauthenticated-file-read](../entries/misc/mailcow-sogo-2026-unauthenticated-file-read) 🔥 📄 | mailcow (SOGo) | unknown | 啟用 SOGo（預設）的 mailcow 2026-12b 之前版本（含 2026-12、2026-12a；SOGo 5.12.14 映像 ghcr.io/mailcow/sogo:5.12.14-1） | 升級至 mailcow 2026-12b（sogo 映像 5.12.14-2、dovecot 映像 2.3.21.1-7；2026-12-28 發布） |

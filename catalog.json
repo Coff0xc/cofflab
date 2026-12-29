@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-29T02:44:21Z",
+  "generated": "2026-12-29T04:42:30Z",
   "kev_catalog_version": "2026.12.28",
-  "entries": 4743,
+  "entries": 4745,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1870,
@@ -10,8 +10,8 @@
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16,
     "wild_reported_to_ingested_n": 181,
-    "wild_population": 1838,
-    "wild_missing_dates": 1657
+    "wild_population": 1839,
+    "wild_missing_dates": 1658
   },
   "items": [
     {
@@ -280936,6 +280936,161 @@
       ],
       "priority": "P3",
       "rationale": "CVSS 8.7 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-156984",
+      "product": {
+        "en": "Velociraptor",
+        "zh-TW": "Velociraptor"
+      },
+      "score": "3.1 9.6 (Rapid7)",
+      "affected": "Velociraptor 0.77.6 之前版本（廠商通告原文，lessThan 0.77.6）",
+      "fixed": "升級至 Velociraptor 0.77.6（2026-12-22 發布；修復提交 0fd40593a8e2a6d8271c04937938a275cfafa6d8）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "source": "Rapid7"
+        }
+      ],
+      "cwe": [
+        "CWE-79",
+        "CWE-117"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "xss"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/150000/CVE-2026-156984",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-25",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "rapid7-advisory-156984",
+          "upstream": "http://docs.velociraptor.app/announcements/advisories/cve-2026-156984",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.77.6"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "source": "Rapid7",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "mailcow-sogo-2026-unauthenticated-file-read",
+      "product": {
+        "en": "mailcow (SOGo)",
+        "zh-TW": "mailcow (SOGo)"
+      },
+      "score": "unknown",
+      "affected": "啟用 SOGo（預設）的 mailcow 2026-12b 之前版本（含 2026-12、2026-12a；SOGo 5.12.14 映像 ghcr.io/mailcow/sogo:5.12.14-1）",
+      "fixed": "升級至 mailcow 2026-12b（sogo 映像 5.12.14-2、dovecot 映像 2.3.21.1-7；2026-12-28 發布）",
+      "category": "net",
+      "cvss": [],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/misc/mailcow-sogo-2026-unauthenticated-file-read",
+      "mitigation": {
+        "patch": "在 mailcow-dockerized 目錄執行 ./update.sh 升級至 2026-12b（唯一含修復版本）；若 mailcow.conf 手動設定 DOVECOT_MASTER_PASS，升級後須更換該密碼並 docker compose up -d 套用（mailcow 2026-12b 發行說明，2026-12-28）。",
+        "workaround": "無法立即升級時二選一後 docker compose restart：在 mailcow.conf 設 SKIP_SOGO=y 並 docker compose up -d（停用 webmail、CalDAV/CardDAV 與 ActiveSync）；或建立 data/conf/nginx/site.sogo-workaround.custom 寫入廠商三條 nginx 規則（阻擋反斜線、路徑穿越與編碼斜線的 request_uri，規則原文見發行說明）。",
+        "detection": "廠商未公布 IOC 與受害規模，無公開資料；查 nginx 存取日誌中未認證且 request_uri 含 %5c、%252f、%252e 等編碼穿越特徵的 SOGo 請求，並稽核 Dovecot master 登入是否來自 localhost／SOGo 容器以外來源（識別方向依廠商 workaround 規則整理，非廠商 IOC 原文）。"
+      },
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": "2026-12-28",
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "mailcow-release-2026-12b",
+          "upstream": "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

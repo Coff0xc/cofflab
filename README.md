@@ -66,7 +66,7 @@ they are not repeated here by hand.
 
 - [Web / CMS (1101)](categories/web.md)
 - [AI / LLM (237)](categories/ai.md)
-- [Network & Security (1136)](categories/net.md)
+- [Network & Security (1138)](categories/net.md)
 - [Runtime / Framework / Browser (1482)](categories/runtime.md)
 - [Database (91)](categories/db.md)
 - [OS / System / DevOps (696)](categories/os.md)
