@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-vcr7-9m4q-fhcv",
+  "published": "2026-12-30T12:59:41Z",
+  "summary": "Malware in amber-otter-helper",
+  "cwe": [
+    "CWE-506"
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "amber-otter-helper"
+      },
+      "vulnerable_version_range": ">= 0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-vcr7-9m4q-fhcv"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
