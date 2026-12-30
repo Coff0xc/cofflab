@@ -1,8 +1,8 @@
-# Network & Security (1166)
+# Network & Security (1168)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1166)
+### Network & Security (1168)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1172,3 +1172,5 @@
 | [CVE-2026-89016](../entries/2026/080000/CVE-2026-89016) 📄 | DrayTek VigorAP 805 / 905 / 962C (DrayOS5) | 4.0 8.6 (VulnCheck); 3.1 7.2 (VulnCheck) | DrayTek VigorAP 805、905、962C 運行 DrayOS5 韌體 5.1.2 之前 | 升級至 DrayOS5 韌體 5.1.2 |
 | [CVE-2026-162150](../entries/2026/160000/CVE-2026-162150) 📄 | Vigil | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Vigil 1.26.0 至 1.29.2 之前 | 升級至 Vigil 1.29.2 |
 | [CVE-2026-161531](../entries/2026/160000/CVE-2026-161531) 📄 | TRENDnet TEW-673GRU | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-673GRU 1.00B40 | 無修復版（產品 2012 年已 EOL，廠商確認不修補） |
+| [CVE-2026-161538](../entries/2026/160000/CVE-2026-161538) 📄 | Star Micronics TSP100 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Star Micronics TSP100 至 20261202 | 未載明（廠商未回應揭露） |
+| [CVE-2026-161581](../entries/2026/160000/CVE-2026-161581) 📄 | Mercury B360G | 3.1 10.0 (VulDB); 4.0 10.0 (VulDB) | Mercury B360G 1.0.5 Build 20241220 Rel.16619 | 未載明（廠商未回應揭露） |

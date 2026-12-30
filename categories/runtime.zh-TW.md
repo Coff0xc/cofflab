@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1559）
+# 運行環境 / 框架 / 瀏覽器（1573）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1559)
+### 運行環境 / 框架 / 瀏覽器 (1573)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1565,3 +1565,17 @@
 | [GHSA-rrp4-294j-5pgv](../entries/ghsa/GHSA-rrp4-294j-5pgv) 🦠 📄 | @itsliam/ciellevip01 (npm) | unknown | @itsliam/ciellevip01 >= 0 | 無修復版 |
 | [GHSA-w4g6-7m9h-4hgg](../entries/ghsa/GHSA-w4g6-7m9h-4hgg) 🦠 📄 | @lendtod/baileys (npm) | unknown | @lendtod/baileys = 0.1.5 | 無修復版 |
 | [GHSA-xppj-93g8-9vp5](../entries/ghsa/GHSA-xppj-93g8-9vp5) 🦠 📄 | @minatotechx/minato-baileys (npm) | unknown | @minatotechx/minato-baileys = 0.1.0、= 0.1.1 | 無修復版 |
+| [GHSA-48r7-mch7-j93x](../entries/ghsa/GHSA-48r7-mch7-j93x) 🦠 📄 | opnqsqqq (npm) | unknown | opnqsqqq >= 0 | 無修復版 |
+| [GHSA-4p2p-4gwh-4mgx](../entries/ghsa/GHSA-4p2p-4gwh-4mgx) 🦠 📄 | @zahidtechx/awan-baileys (npm) | unknown | @zahidtechx/awan-baileys = 1.0.3、= 1.0.4 | 無修復版 |
+| [GHSA-6hq3-xr24-56q2](../entries/ghsa/GHSA-6hq3-xr24-56q2) 🦠 📄 | ucm-portal (npm) | unknown | ucm-portal = 1.0.1 | 無修復版 |
+| [GHSA-6j46-hh23-882f](../entries/ghsa/GHSA-6j46-hh23-882f) 🦠 📄 | npmkoopxxxz (npm) | unknown | npmkoopxxxz >= 0 | 無修復版 |
+| [GHSA-7m4r-4m3m-6gm8](../entries/ghsa/GHSA-7m4r-4m3m-6gm8) 🦠 📄 | bender-i2l-loader (npm) | unknown | bender-i2l-loader >= 0 | 無修復版 |
+| [GHSA-7mw9-pcgx-mcxp](../entries/ghsa/GHSA-7mw9-pcgx-mcxp) 🦠 📄 | user-profile-api-client (npm) | unknown | user-profile-api-client = 1.0.0 | 無修復版 |
+| [GHSA-833x-q95j-27r3](../entries/ghsa/GHSA-833x-q95j-27r3) 🦠 📄 | nulxzy (npm) | unknown | nulxzy = 1.0.1 | 無修復版 |
+| [GHSA-8crf-6pg9-jjmw](../entries/ghsa/GHSA-8crf-6pg9-jjmw) 🦠 📄 | opnqqqqqq (npm) | unknown | opnqqqqqq >= 0 | 無修復版 |
+| [GHSA-9wjv-wg7f-73g9](../entries/ghsa/GHSA-9wjv-wg7f-73g9) 🦠 📄 | @xiven/baileys (npm) | unknown | @xiven/baileys = 1.1.0 | 無修復版 |
+| [GHSA-cxvr-fxgx-p8x4](../entries/ghsa/GHSA-cxvr-fxgx-p8x4) 🦠 📄 | opnxxxxxxxxxxxxxxx (npm) | unknown | opnxxxxxxxxxxxxxxx >= 0 | 無修復版 |
+| [GHSA-hq8x-cvc4-hhv7](../entries/ghsa/GHSA-hq8x-cvc4-hhv7) 🦠 📄 | npmkoopwwww (npm) | unknown | npmkoopwwww >= 0 | 無修復版 |
+| [GHSA-j547-gv39-c4mj](../entries/ghsa/GHSA-j547-gv39-c4mj) 🦠 📄 | opnqxxxxq (npm) | unknown | opnqxxxxq >= 0 | 無修復版 |
+| [GHSA-qq3g-7pxm-qv7x](../entries/ghsa/GHSA-qq3g-7pxm-qv7x) 🦠 📄 | @rosyn/whats (npm) | unknown | @rosyn/whats = 0.1.10 | 無修復版 |
+| [GHSA-w9w8-r886-xm46](../entries/ghsa/GHSA-w9w8-r886-xm46) 🦠 📄 | npmkoopxxx (npm) | unknown | npmkoopxxx >= 0 | 無修復版 |
