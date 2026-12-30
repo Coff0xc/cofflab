@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 4987 entries, 5078 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 4996 entries, 5087 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -12594,6 +12594,9 @@ GHSA-29m9-j7j4-rvhw
 GHSA-2cmg-2xpg-jcrf
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-2cmg-2xpg-jcrf
+GHSA-2f2j-vpx6-qvjj
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-2f2j-vpx6-qvjj
 GHSA-2f79-64cw-mcw3
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-2f79-64cw-mcw3
@@ -12909,6 +12912,9 @@ GHSA-4vhx-6c2m-55hv
 GHSA-4w6r-jfmq-59wv
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-4w6r-jfmq-59wv
+GHSA-4w8f-p2x7-jx27
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-4w8f-p2x7-jx27
 GHSA-4wfv-j39c-m2mg
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4wfv-j39c-m2mg
@@ -13278,6 +13284,9 @@ GHSA-7m66-hr32-j8qm
 GHSA-7mw9-pcgx-mcxp
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-7mw9-pcgx-mcxp
+GHSA-7p4v-mg52-fcqx
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-7p4v-mg52-fcqx
 GHSA-7p5p-ghm7-fchg
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7p5p-ghm7-fchg
@@ -13716,9 +13725,15 @@ GHSA-cj62-77f8-5j8p
 GHSA-cj7j-87g6-9h4w
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-cj7j-87g6-9h4w
+GHSA-cjm6-c7wx-xfrh
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-cjm6-c7wx-xfrh
 GHSA-cjw4-8x6v-rh38
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-cjw4-8x6v-rh38
+GHSA-cm49-8jcj-pm4g
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-cm49-8jcj-pm4g
 GHSA-cm4v-qm97-f262
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-cm4v-qm97-f262
@@ -14385,6 +14400,9 @@ GHSA-mvj9-v8wm-6grv
 GHSA-mw67-cwjc-2qq5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-mw67-cwjc-2qq5
+GHSA-mx29-vmmg-mmhj
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-mx29-vmmg-mmhj
 GHSA-mx42-mr2h-rhhj
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-mx42-mr2h-rhhj
@@ -14433,6 +14451,9 @@ GHSA-pcff-wg2w-62gj
 GHSA-pcw7-g2rc-hvjh
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-pcw7-g2rc-hvjh
+GHSA-pf93-7fv6-c6jr
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-pf93-7fv6-c6jr
 GHSA-pghm-7jq7-9438
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-pghm-7jq7-9438
@@ -14754,6 +14775,9 @@ GHSA-rwvx-m6pq-9hhq
 GHSA-rxgr-jgf7-rfvp
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-rxgr-jgf7-rfvp
+GHSA-rxx8-6qm2-jhxc
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-rxx8-6qm2-jhxc
 GHSA-rxxh-6vjg-g4p5
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-rxxh-6vjg-g4p5
@@ -15000,6 +15024,9 @@ GHSA-wxf5-8phr-vj53
 GHSA-wxg9-8g75-vv5h
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-wxg9-8g75-vv5h
+GHSA-x222-xghc-654v
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-x222-xghc-654v
 GHSA-x2f8-2fvp-pff8
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-x2f8-2fvp-pff8

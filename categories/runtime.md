@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1606)
+# Runtime / Framework / Browser (1614)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1606)
+### Runtime / Framework / Browser (1614)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1612,3 +1612,11 @@
 | [CVE-2026-155623](../entries/2026/150000/CVE-2026-155623) 📄 | Template Toolkit (Template::Directive, Perl) | 3.1 8.8 (NVD) | Template Toolkit 3.107 之前 | 升級至 Template Toolkit 3.107 |
 | [CVE-2026-155624](../entries/2026/150000/CVE-2026-155624) 📄 | Template Toolkit (Template::Plugin::Filter, Perl) | 3.1 8.8 (NVD) | Template Toolkit 3.107 之前 | 升級至 Template Toolkit 3.107 |
 | [CVE-2026-160199](../entries/2026/160000/CVE-2026-160199) 📄 | iTerm2 | 4.0 8.6 (NVD) | iTerm2 3.5.0beta6 至 3.7.11 之前 | 升級至 iTerm2 3.7.11（或 3.7.11beta2） |
+| [GHSA-2f2j-vpx6-qvjj](../entries/ghsa/GHSA-2f2j-vpx6-qvjj) 🦠 📄 | @stainn/baileys (npm) | unknown | @stainn/baileys = 0.1.0 | 無修復版 |
+| [GHSA-4w8f-p2x7-jx27](../entries/ghsa/GHSA-4w8f-p2x7-jx27) 🦠 📄 | fca-zynx (npm) | unknown | fca-zynx = 1.0.0、fca-zynx = 1.0.1 | 無修復版 |
+| [GHSA-7p4v-mg52-fcqx](../entries/ghsa/GHSA-7p4v-mg52-fcqx) 🦠 📄 | recursiveai-cli (PyPI) | unknown | recursiveai-cli = 99.0.0 | 無修復版 |
+| [GHSA-cjm6-c7wx-xfrh](../entries/ghsa/GHSA-cjm6-c7wx-xfrh) 🦠 📄 | reelpull (PyPI) | unknown | reelpull = 0.1.0、reelpull = 0.1.1 | 無修復版 |
+| [GHSA-cm49-8jcj-pm4g](../entries/ghsa/GHSA-cm49-8jcj-pm4g) 🦠 📄 | recursive-common (PyPI) | unknown | recursive-common = 99.0.0 | 無修復版 |
+| [GHSA-pf93-7fv6-c6jr](../entries/ghsa/GHSA-pf93-7fv6-c6jr) 🦠 📄 | recursiveai (PyPI) | unknown | recursiveai = 99.0.0 | 無修復版 |
+| [GHSA-rxx8-6qm2-jhxc](../entries/ghsa/GHSA-rxx8-6qm2-jhxc) 🦠 📄 | tenpureto (PyPI) | unknown | tenpureto = 99.0.0 | 無修復版 |
+| [GHSA-x222-xghc-654v](../entries/ghsa/GHSA-x222-xghc-654v) 🦠 📄 | userhunt (PyPI) | unknown | userhunt = 0.1.0、userhunt = 0.1.1 | 無修復版 |
