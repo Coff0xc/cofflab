@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-r7q4-f7pp-jgwp",
+  "published": "2026-12-30T12:59:40Z",
+  "summary": "Malware in quiet-pine-helper",
+  "cwe": [
+    "CWE-506"
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "quiet-pine-helper"
+      },
+      "vulnerable_version_range": ">= 0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-r7q4-f7pp-jgwp"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
