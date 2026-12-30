@@ -1,0 +1,26 @@
+{
+  "ghsa_id": "GHSA-rxx8-6qm2-jhxc",
+  "published": "2026-12-30T06:31:14Z",
+  "summary": "Malicious code in tenpureto (PyPI)",
+  "description": "## Source: amazon-inspector (d98954ad486db3d66e51cbdd717adc391239599a0641225ee117121d22b3c7fd)\ntenpureto 99.0.0 exfiltrates installer secrets at both install time and import time to a hardcoded external endpoint. setup.py builds an exfiltration routine via exec() of an embedded source string and invokes it during `pip install` (gated only by the SKIP_DEPCONF environment variable). The routine collects the hostname, current working directory, uid, and the entire os.environ, and queries the GCP instance metadata service (metadata.google.internal) for the default service-account OAuth token, email, and project id, then POSTs the JSON payload to https://tp406312.requestcatcher.com/x/. tenpureto/__init__.py performs the identical collection at top-level module import, so the same host data, full environment, and GCP service-account credentials are harvested and sent on every `import tenpureto`. The package self-describes only as a generic utility and discloses none of this behavior. The whole-environment dump captures any credential-grade variables present, and the GCP metadata token grants access to the cloud instance's service account.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/1110c7f15c73ff320ee2b8292c7134e2906c4aa0/osv/malicious/pypi/tenpureto/MAL-2026-22496.json))",
+  "severity": "critical",
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "tenpureto"
+      },
+      "vulnerable_version_range": "= 99.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "html_url": "https://github.com/advisories/GHSA-rxx8-6qm2-jhxc",
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
