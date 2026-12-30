@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-f8g9-ggxx-fwr7",
+  "published": "2026-12-30T18:37:55Z",
+  "summary": "Malware in sftc-advance-components",
+  "cwe": [
+    "CWE-506"
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "sftc-advance-components"
+      },
+      "vulnerable_version_range": ">= 0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-f8g9-ggxx-fwr7"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
