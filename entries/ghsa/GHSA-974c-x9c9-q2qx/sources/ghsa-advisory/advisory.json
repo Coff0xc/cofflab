@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-974c-x9c9-q2qx",
+  "published": "2026-12-30T12:59:41Z",
+  "summary": "Malware in amber-otter-helper.remote",
+  "cwe": [
+    "CWE-506"
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "amber-otter-helper.remote"
+      },
+      "vulnerable_version_range": ">= 0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-974c-x9c9-q2qx"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
