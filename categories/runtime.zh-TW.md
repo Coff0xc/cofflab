@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1655）
+# 運行環境 / 框架 / 瀏覽器（1679）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1655)
+### 運行環境 / 框架 / 瀏覽器 (1679)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1661,3 +1661,27 @@
 | [GHSA-x6p3-v86j-wrfc](../entries/ghsa/GHSA-x6p3-v86j-wrfc) 🦠 📄 | by-idb (npm) | unknown | by-idb >= 0 | 無修復版 |
 | [GHSA-x7fg-987r-9p5j](../entries/ghsa/GHSA-x7fg-987r-9p5j) 🦠 📄 | tdhg-demp (npm) | unknown | tdhg-demp >= 0 | 無修復版 |
 | [GHSA-xfm8-p7h9-4455](../entries/ghsa/GHSA-xfm8-p7h9-4455) 🦠 📄 | fcw-dashboard-components (npm) | unknown | fcw-dashboard-components >= 0 | 無修復版 |
+| [CVE-2026-110272](../entries/2026/110000/CVE-2026-110272) 📄 | Mojo::Message::Request (Mojolicious, Perl) | 3.1 9.8 (CISA-ADP) | Mojolicious 9.51 之前（Mojo::Message::Request） | 升級至 Mojolicious 9.51 |
+| [CVE-2026-132406](../entries/2026/130000/CVE-2026-132406) 📄 | Safari / WebKit | 3.1 8.8 (CISA-ADP) | Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.3 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／macOS Golden Gate 27.3／visionOS 27.3 |
+| [CVE-2026-132415](../entries/2026/130000/CVE-2026-132415) 📄 | Safari / WebKit | 3.1 8.8 (CISA-ADP) | Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.3 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／macOS Golden Gate 27.3／visionOS 27.3 |
+| [CVE-2026-160253](../entries/2026/160000/CVE-2026-160253) 📄 | Mojolicious (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.56 之前 | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160256](../entries/2026/160000/CVE-2026-160256) 📄 | Mojo::URL (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::URL） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160258](../entries/2026/160000/CVE-2026-160258) 📄 | Mojo::UserAgent (Mojolicious, Perl) | 3.1 9.3 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::UserAgent） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160261](../entries/2026/160000/CVE-2026-160261) 📄 | Mojo::UserAgent (Mojolicious, Perl) | 3.1 9.8 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::UserAgent） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160279](../entries/2026/160000/CVE-2026-160279) 📄 | Mojo::DOM (Mojolicious, Perl) | 3.1 8.6 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::DOM） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160283](../entries/2026/160000/CVE-2026-160283) 📄 | Mojo::Content (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::Content） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160288](../entries/2026/160000/CVE-2026-160288) 📄 | Mojo::UserAgent (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::UserAgent） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160289](../entries/2026/160000/CVE-2026-160289) 📄 | Mojo::UserAgent (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.31 至 9.56 之前（Mojo::UserAgent） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160302](../entries/2026/160000/CVE-2026-160302) 📄 | Mojo::Server (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 8.72 至 9.56 之前（Mojo::Server） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160305](../entries/2026/160000/CVE-2026-160305) 📄 | Mojolicious::Plugin::DefaultHelpers (Mojolicious, Perl) | 3.1 9.8 (CISA-ADP) | Mojolicious 8.18 至 9.56 之前（DefaultHelpers 代理輔助函式） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160322](../entries/2026/160000/CVE-2026-160322) 📄 | Mojo::IOLoop::Server (Mojolicious, Perl) | 3.1 9.8 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::IOLoop::Server） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160334](../entries/2026/160000/CVE-2026-160334) 📄 | Mojo::UserAgent (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::UserAgent） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160338](../entries/2026/160000/CVE-2026-160338) 📄 | Mojolicious::Command::Author::generate::dockerfile (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 8.65 至 9.56 之前（dockerfile 產生命令） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160427](../entries/2026/160000/CVE-2026-160427) 📄 | Mojo::UserAgent::CookieJar (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::UserAgent::CookieJar） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160431](../entries/2026/160000/CVE-2026-160431) 📄 | Mojo::Message::Request (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::Message::Request） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160432](../entries/2026/160000/CVE-2026-160432) 📄 | Mojo::Message::Request (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::Message::Request） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160433](../entries/2026/160000/CVE-2026-160433) 📄 | Mojo::Message::Request (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.51 至 9.56 之前（Mojo::Message::Request） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160434](../entries/2026/160000/CVE-2026-160434) 📄 | Mojolicious::Routes::Pattern (Mojolicious, Perl) | 3.1 9.8 (CISA-ADP) | Mojolicious 9.56 之前（Mojolicious::Routes::Pattern） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160435](../entries/2026/160000/CVE-2026-160435) 📄 | Mojo::Date (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::Date） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160437](../entries/2026/160000/CVE-2026-160437) 📄 | Mojo::UserAgent (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::UserAgent） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-160443](../entries/2026/160000/CVE-2026-160443) 📄 | Mojolicious::Plugin::DefaultHelpers (Mojolicious, Perl) | 3.1 9.8 (CISA-ADP) | Mojolicious 8.18 至 9.56 之前（DefaultHelpers 代理輔助函式） | 升級至 Mojolicious 9.56 |

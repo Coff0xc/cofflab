@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-30T19:42:35Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-30T20:44:35Z</updated>
 <entry><title>CVE-2026-94182 PaperCut NG/MF</title><id>urn:cofflab:CVE-2026-94182</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-94182"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2026-82030 Invoice Ninja</title><id>urn:cofflab:CVE-2026-82030</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-82030"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-64625 AVideo</title><id>urn:cofflab:CVE-2026-64625</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-64625"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
+<entry><title>CVE-2026-59712 Leantime</title><id>urn:cofflab:CVE-2026-59712</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-59712"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162660 DoliMods FileManager</title><id>urn:cofflab:CVE-2026-162660</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162660"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162589 SOGo</title><id>urn:cofflab:CVE-2026-162589</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162589"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162585 Ycode</title><id>urn:cofflab:CVE-2026-162585</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162585"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2026-159840 12 Step Meeting List (WordPress plugin)</title><id>urn:cofflab:CVE-2026-159840</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-159840"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-159708 ContentBuilder NG (Joomla extension)</title><id>urn:cofflab:CVE-2026-159708</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-159708"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-156698 Fabrik</title><id>urn:cofflab:CVE-2026-156698</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-156698"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
-<entry><title>CVE-2026-155583 Fabrik</title><id>urn:cofflab:CVE-2026-155583</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-155583"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 </feed>

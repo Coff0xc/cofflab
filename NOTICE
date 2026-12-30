@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5123 entries, 5215 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5148 entries, 5240 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -5336,6 +5336,9 @@ CVE-2026-110264
 CVE-2026-110271
   sources/metacpan-advisory-110271  license unknown
                                 https://metacpan.org/release/SRI/Mojolicious-9.51/changes
+CVE-2026-110272
+  sources/metacpan-advisory-110272  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.51/changes
 CVE-2026-110355
   sources/rcesecurity-imperia-cms-ssti-advisory  license unknown
                                 https://www.rcesecurity.com/advisories/cve-2026-110355/
@@ -6665,6 +6668,12 @@ CVE-2026-132232
 CVE-2026-132234
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-132406
+  sources/apple-advisory-132406  license unknown
+                                https://support.apple.com/en-us/150141
+CVE-2026-132415
+  sources/apple-advisory-132415  license unknown
+                                https://support.apple.com/en-us/150141
 CVE-2026-13249
   sources/murrez-poc            MIT  Copyright (c) 2026 yoyo <#
                                 https://github.com/murrez/CVE-2026-13249
@@ -9346,9 +9355,39 @@ CVE-2026-160237
 CVE-2026-160242
   sources/xuedugu-golife-carex-ble-oob-write-160242  license unknown
                                 https://github.com/XueDugu/golife-carex-cmd215-oob-write
+CVE-2026-160253
+  sources/metacpan-advisory-160253  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160256
+  sources/metacpan-advisory-160256  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160258
+  sources/metacpan-advisory-160258  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160261
+  sources/metacpan-advisory-160261  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160279
+  sources/metacpan-advisory-160279  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160283
+  sources/metacpan-advisory-160283  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160288
+  sources/metacpan-advisory-160288  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160289
+  sources/metacpan-advisory-160289  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
 CVE-2026-1603
   sources/ivanti-epm-2026-02-advisory  license unknown
                                 https://hub.ivanti.com/s/article/Security-Advisory-EPM-February-2026-for-EPM-2024?language=en_US
+CVE-2026-160302
+  sources/metacpan-advisory-160302  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160305
+  sources/metacpan-advisory-160305  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
 CVE-2026-160307
   sources/easypanel-containershell-missing-authorization-160307  license unknown
                                 https://vuldb.com/vuln/465578
@@ -9367,9 +9406,18 @@ CVE-2026-160317
 CVE-2026-160320
   sources/qiyou-iyouinstaller-jywinring0-access-control-160320  license unknown
                                 https://vuldb.com/vuln/465587
+CVE-2026-160322
+  sources/metacpan-advisory-160322  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
 CVE-2026-160325
   sources/easypanel-wordpress-wpcli-command-injection-160325  license unknown
                                 https://vuldb.com/vuln/465591
+CVE-2026-160334
+  sources/metacpan-advisory-160334  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160338
+  sources/metacpan-advisory-160338  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
 CVE-2026-160357
   sources/hitachi-hcp-mqe-search-auth-bypass-160357  license unknown
                                 https://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?solutionid=261228141630363&page=1&position=1&q=CVE-2026-160357&isfavorite=false
@@ -9409,6 +9457,30 @@ CVE-2026-160420
 CVE-2026-160421
   sources/soapyremote-empty-channels-divide-by-zero-160421  license unknown
                                 https://www.vulncheck.com/advisories/soapyremote-before-0.5.5-divide-by-zero-via-empty-stream-channel-list
+CVE-2026-160427
+  sources/metacpan-advisory-160427  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160431
+  sources/metacpan-advisory-160431  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160432
+  sources/metacpan-advisory-160432  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160433
+  sources/metacpan-advisory-160433  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160434
+  sources/metacpan-advisory-160434  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160435
+  sources/metacpan-advisory-160435  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160437
+  sources/metacpan-advisory-160437  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
+CVE-2026-160443
+  sources/metacpan-advisory-160443  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.56/changes
 CVE-2026-160445
   sources/mouthful-oauth-only-password-login-bypass-160445  license unknown
                                 https://www.vulncheck.com/advisories/mouthful-1.1.1-through-1.2.0-authentication-bypass-via-password-login-on-oauth-only-instances
@@ -11189,6 +11261,9 @@ CVE-2026-59567
 CVE-2026-59568
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-59568
+CVE-2026-59712
+  sources/vulncheck-advisory-59712  license unknown
+                                https://www.vulncheck.com/advisories/leantime-credential-disclosure-via-unauthenticated-json-rpc-users-getuser-method
 CVE-2026-59726
   sources/exploitdb-52705       license unknown
                                 https://www.exploit-db.com/exploits/52705
