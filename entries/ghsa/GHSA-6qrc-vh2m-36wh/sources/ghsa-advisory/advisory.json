@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-6qrc-vh2m-36wh",
+  "published": "2026-12-30T18:37:54Z",
+  "summary": "Malware in ug-env-switch-ball",
+  "cwe": [
+    "CWE-506"
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "ug-env-switch-ball"
+      },
+      "vulnerable_version_range": ">= 0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-6qrc-vh2m-36wh"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
