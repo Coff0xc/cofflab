@@ -1,8 +1,8 @@
-# 網路與安全（1168）
+# 網路與安全（1171）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1168)
+### 網路與安全 (1171)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1174,3 +1174,6 @@
 | [CVE-2026-161531](../entries/2026/160000/CVE-2026-161531) 📄 | TRENDnet TEW-673GRU | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-673GRU 1.00B40 | 無修復版（產品 2012 年已 EOL，廠商確認不修補） |
 | [CVE-2026-161538](../entries/2026/160000/CVE-2026-161538) 📄 | Star Micronics TSP100 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Star Micronics TSP100 至 20261202 | 未載明（廠商未回應揭露） |
 | [CVE-2026-161581](../entries/2026/160000/CVE-2026-161581) 📄 | Mercury B360G | 3.1 10.0 (VulDB); 4.0 10.0 (VulDB) | Mercury B360G 1.0.5 Build 20241220 Rel.16619 | 未載明（廠商未回應揭露） |
+| [CVE-2026-155693](../entries/2026/150000/CVE-2026-155693) 📄 | Meta proxygen | 3.1 9.8 (NVD) | proxygen v2026.12.28.00 之前 | 升級至 proxygen v2026.12.28.00 或更新版本 |
+| [CVE-2026-61395](../entries/2026/060000/CVE-2026-61395) 📄 | Nokia CMM | 3.1 9.8 (NVD) | CMM25.7.0.15／CMM26.7.0.4 之前 | 升級至 CMM25.7.0.15／CMM26.7.0.4 或更新版本 |
+| [CVE-2026-89170](../entries/2026/080000/CVE-2026-89170) 📄 | Nokia NCOM | 3.1 8.8 (NVD) | Nokia NCOM 24 FP3 | 依 Nokia 通告升級（修復版本通告未載明於 NVD 記錄） |

@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（696）
+# 作業系統 / 系統 / DevOps（697）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (696)
+### 作業系統 / 系統 / DevOps (697)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -702,3 +702,4 @@
 | [CVE-2026-161180](../entries/2026/160000/CVE-2026-161180) 📄 | Borg Backup Server | 3.1 9.9 (GHSA) | Borg Backup Server 2.94.1 之前版本。 | 2.94.1。 |
 | [CVE-2026-120029](../entries/2026/120000/CVE-2026-120029) 📄 | Zephyr RTOS | 3.1 8.8 (Zephyr Project) | Zephyr v4.5.0 起 header-only ring buffer（未啟用 CONFIG_RING_BUFFER_LARGE 時索引為 16 位元）、CONFIG_USERSPACE 系統。 | 修復提交 587cf2d64f666b55da5a2f1a714c8183d85e55e9（verifier 拒絕超過 RING_BUFFER_MAX_SIZE 之 buffer_size），修復版本 NVD 記錄未載。 |
 | [CVE-2026-160357](../entries/2026/160000/CVE-2026-160357) 📄 | Hitachi Content Platform (HCP) | 4.0 9.3 (Hitachi Vantara) | Hitachi Content Platform（HCP）metadata query（MQE Search）介面，NVD 記錄未載受影響版本範圍。 | NVD 記錄未載修復版本，依廠商通告為準。 |
+| [CVE-2027-20602](../entries/2027/020000/CVE-2027-20602) 📄 | MediaTek wlan | 3.1 8.8 (NVD) | MediaTek wlan（受影響晶片與版本見廠商 2026 年 12 月安全公告） | 套用 MediaTek 修補 WCNCR00561357 |

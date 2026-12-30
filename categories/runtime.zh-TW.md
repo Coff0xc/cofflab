@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1579）
+# 運行環境 / 框架 / 瀏覽器（1601）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1579)
+### 運行環境 / 框架 / 瀏覽器 (1601)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1585,3 +1585,25 @@
 | [CVE-2026-155554](../entries/2026/150000/CVE-2026-155554) 📄 | Template Toolkit (Template::Stash::XS, Perl) | 3.1 9.1 (NVD) | Template Toolkit 3.107 之前（Template::Stash::XS） | 升級至 Template Toolkit 3.107 |
 | [CVE-2026-155555](../entries/2026/150000/CVE-2026-155555) 📄 | Template Toolkit (Template::Stash::XS, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Stash::XS） | 升級至 Template Toolkit 3.107 |
 | [CVE-2026-155605](../entries/2026/150000/CVE-2026-155605) 📄 | Template Toolkit (Template::Provider, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Provider） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-110271](../entries/2026/110000/CVE-2026-110271) 📄 | Mojo::Server::Daemon (Mojolicious, Perl) | 3.1 9.1 (NVD) | Mojolicious 9.51 之前（Mojo::Server::Daemon） | 升級至 Mojolicious 9.51 |
+| [CVE-2026-135274](../entries/2026/130000/CVE-2026-135274) 📄 | Apache Karaf | 3.1 9.1 (NVD) | Apache Karaf（受影響版本通告未逐一載明，4.4.14／4.5.1 之前） | 升級至 Apache Karaf 4.4.14 或 4.5.1 |
+| [CVE-2026-135460](../entries/2026/130000/CVE-2026-135460) 📄 | Apache HttpClient | 3.1 9.1 (NVD) | Apache HttpClient 5.6 至 5.6.5、5.7.0-alpha1 至 5.7.0-beta1 | 升級至 Apache HttpClient 5.6.6 |
+| [CVE-2026-136273](../entries/2026/130000/CVE-2026-136273) 📄 | Mojo::UserAgent (Mojolicious, Perl) | 3.1 9.8 (NVD) | Mojolicious 9.54 之前（Mojo::UserAgent） | 升級至 Mojolicious 9.54 |
+| [CVE-2026-151086](../entries/2026/150000/CVE-2026-151086) 📄 | Apache Perl | 3.1 9.8 (NVD) | Apache Perl 1.99_11 至 2.0.14 | 升級至 Apache Perl 2.0.15 |
+| [CVE-2026-154397](../entries/2026/150000/CVE-2026-154397) 📄 | Apache Perl | 3.1 9.8 (NVD) | Apache Perl 1.99_09 至 2.0.14 | 升級至 Apache Perl 2.0.15 |
+| [CVE-2026-155543](../entries/2026/150000/CVE-2026-155543) 📄 | Template Toolkit (Template::Stash::Context, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Stash::Context） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155545](../entries/2026/150000/CVE-2026-155545) 📄 | Template Toolkit (Template::Plugin::Datafile, Perl) | 3.1 9.1 (NVD) | Template Toolkit 3.107 之前（Template::Plugin::Datafile） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155547](../entries/2026/150000/CVE-2026-155547) 📄 | Template Toolkit (Template::Document, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Document） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155550](../entries/2026/150000/CVE-2026-155550) 📄 | Template Toolkit (Template::Directive, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Directive） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155553](../entries/2026/150000/CVE-2026-155553) 📄 | Template Toolkit (Template::Filters, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Filters） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155556](../entries/2026/150000/CVE-2026-155556) 📄 | Template Toolkit (Template::Context, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Context） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155561](../entries/2026/150000/CVE-2026-155561) 📄 | Template Toolkit (Template::Namespace::Constants, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Namespace::Constants） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155563](../entries/2026/150000/CVE-2026-155563) 📄 | Template Toolkit (Template::Stash, Perl) | 3.1 9.1 (NVD) | Template Toolkit 3.107 之前（Template::Stash） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155567](../entries/2026/150000/CVE-2026-155567) 📄 | Template Toolkit (Template::Directive, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Directive） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155601](../entries/2026/150000/CVE-2026-155601) 📄 | Template Toolkit (Template::Directive, Perl) | 3.1 9.1 (NVD) | Template Toolkit 3.107 之前（Template::Directive） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155603](../entries/2026/150000/CVE-2026-155603) 📄 | Template Toolkit (Template::Plugins, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Plugins） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155606](../entries/2026/150000/CVE-2026-155606) 📄 | Template Toolkit (Template::Directive, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Directive） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155610](../entries/2026/150000/CVE-2026-155610) 📄 | Template Toolkit (Template::Parser, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Parser） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155611](../entries/2026/150000/CVE-2026-155611) 📄 | Template Toolkit (Template::VMethods, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::VMethods） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155614](../entries/2026/150000/CVE-2026-155614) 📄 | Template Toolkit (Template::Filters, Perl) | 3.1 9.1 (NVD) | Template Toolkit 3.107 之前（Template::Filters） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155617](../entries/2026/150000/CVE-2026-155617) 📄 | Template Toolkit (Template::Plugin::Dumper, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Plugin::Dumper） | 升級至 Template Toolkit 3.107 |

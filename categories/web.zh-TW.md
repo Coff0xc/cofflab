@@ -1,8 +1,8 @@
-# Web / CMS（1153）
+# Web / CMS（1155）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1153)
+### Web / CMS (1155)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1159,3 +1159,5 @@
 | [CVE-2026-162152](../entries/2026/160000/CVE-2026-162152) 📄 | HasteHealth | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | HasteHealth 0.135.1 之前 | 升級至 HasteHealth 0.135.1 |
 | [CVE-2026-162288](../entries/2026/160000/CVE-2026-162288) 📄 | Krayin CRM (krayin/laravel-crm) | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Krayin CRM 2.2.8 之前 | 升級至 Krayin CRM 2.2.8 |
 | [CVE-2023-54432](../entries/2023/050000/CVE-2023-54432) 📄 | PGYER CodeFever | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | PGYER CodeFever commit 21078db 之前 | commit 21078db（正式版號未載明） |
+| [CVE-2026-128840](../entries/2026/120000/CVE-2026-128840) 📄 | Apache Answer | 3.1 9.1 (NVD) | Apache Answer 2.0.3 及之前 | 升級至 Apache Answer 2.0.4 |
+| [CVE-2026-156475](../entries/2026/150000/CVE-2026-156475) 📄 | Apache Answer | 3.1 9.8 (NVD) | Apache Answer 2.0.3 及之前 | 升級至 Apache Answer 2.0.4 |
