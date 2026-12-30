@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1679）
+# 運行環境 / 框架 / 瀏覽器（1684）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1679)
+### 運行環境 / 框架 / 瀏覽器 (1684)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1685,3 +1685,8 @@
 | [CVE-2026-160435](../entries/2026/160000/CVE-2026-160435) 📄 | Mojo::Date (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::Date） | 升級至 Mojolicious 9.56 |
 | [CVE-2026-160437](../entries/2026/160000/CVE-2026-160437) 📄 | Mojo::UserAgent (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::UserAgent） | 升級至 Mojolicious 9.56 |
 | [CVE-2026-160443](../entries/2026/160000/CVE-2026-160443) 📄 | Mojolicious::Plugin::DefaultHelpers (Mojolicious, Perl) | 3.1 9.8 (CISA-ADP) | Mojolicious 8.18 至 9.56 之前（DefaultHelpers 代理輔助函式） | 升級至 Mojolicious 9.56 |
+| [CVE-2026-132512](../entries/2026/130000/CVE-2026-132512) 📄 | Safari / WebKit | 3.1 8.8 (CISA-ADP) | Safari／iOS／iPadOS／macOS Golden Gate／tvOS／visionOS／watchOS／HomeView 27.3 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／macOS Golden Gate 27.3／tvOS 27.3／visionOS 27.3／watchOS 27.3／HomeView 27.3 |
+| [CVE-2026-132517](../entries/2026/130000/CVE-2026-132517) 📄 | Safari / WebKit | 3.1 8.8 (CISA-ADP) | Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.3 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／macOS Golden Gate 27.3／visionOS 27.3 |
+| [CVE-2026-132519](../entries/2026/130000/CVE-2026-132519) 📄 | Safari / WebKit | 3.1 8.8 (CISA-ADP) | Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.3 之前／iPadOS 26.7.4 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／iPadOS 26.7.4／macOS Golden Gate 27.3／visionOS 27.3 |
+| [CVE-2026-132520](../entries/2026/130000/CVE-2026-132520) 📄 | Safari / WebKit | 3.1 8.8 (CISA-ADP) | Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.3 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／macOS Golden Gate 27.3／visionOS 27.3 |
+| [CVE-2026-146561](../entries/2026/140000/CVE-2026-146561) 📄 | Mojo::Content::MultiPart (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::Content::MultiPart） | 升級至 Mojolicious 9.56 |

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-30T20:44:35Z",
+  "generated": "2026-12-30T21:41:53Z",
   "kev_catalog_version": "2026.12.30",
-  "entries": 5148,
+  "entries": 5159,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1882,
@@ -157788,6 +157788,435 @@
       "env_ref": "langfuse"
     },
     {
+      "id": "GHSA-6pvf-cjqp-gf2p",
+      "product": {
+        "en": "rabby-mcp (PyPI)",
+        "zh-TW": "rabby-mcp (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "rabby-mcp = 0.1.0",
+      "fixed": "無修復版",
+      "category": "ai",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "malware"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/ghsa/GHSA-6pvf-cjqp-gf2p",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/rabby-mcp"
+      ],
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-6pvf-cjqp-gf2p",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.1.0"
+            },
+            {
+              "last_affected": "0.1.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "rabby-mcp-pypi"
+    },
+    {
+      "id": "GHSA-9c57-mq7m-pf4w",
+      "product": {
+        "en": "metamask-mcp (PyPI)",
+        "zh-TW": "metamask-mcp (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "metamask-mcp = 0.1.0, = 0.1.1",
+      "fixed": "無修復版",
+      "category": "ai",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "malware"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/ghsa/GHSA-9c57-mq7m-pf4w",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/metamask-mcp"
+      ],
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-9c57-mq7m-pf4w",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.1.0"
+            },
+            {
+              "last_affected": "0.1.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.1.1"
+            },
+            {
+              "last_affected": "0.1.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "metamask-mcp-pypi"
+    },
+    {
+      "id": "GHSA-h5ww-7748-p628",
+      "product": {
+        "en": "okx-mcp (PyPI)",
+        "zh-TW": "okx-mcp (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "okx-mcp = 0.1.0",
+      "fixed": "無修復版",
+      "category": "ai",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "malware"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/ghsa/GHSA-h5ww-7748-p628",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/okx-mcp"
+      ],
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-h5ww-7748-p628",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.1.0"
+            },
+            {
+              "last_affected": "0.1.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okx-mcp-pypi"
+    },
+    {
+      "id": "GHSA-qjgr-6f7f-j87q",
+      "product": {
+        "en": "phantom-mcp (PyPI)",
+        "zh-TW": "phantom-mcp (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "phantom-mcp = 0.1.0",
+      "fixed": "無修復版",
+      "category": "ai",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "malware"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/ghsa/GHSA-qjgr-6f7f-j87q",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/phantom-mcp"
+      ],
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-qjgr-6f7f-j87q",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.1.0"
+            },
+            {
+              "last_affected": "0.1.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "phantom-mcp-pypi"
+    },
+    {
+      "id": "GHSA-vrcp-gq53-36x5",
+      "product": {
+        "en": "ishanx-helper (PyPI)",
+        "zh-TW": "ishanx-helper (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "ishanx-helper = 1.0.1, = 1.0.0, = 1.0.2, = 1.0.3",
+      "fixed": "無修復版",
+      "category": "ai",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "malware"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/ghsa/GHSA-vrcp-gq53-36x5",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/ishanx-helper"
+      ],
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-vrcp-gq53-36x5",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.1"
+            },
+            {
+              "last_affected": "1.0.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.2"
+            },
+            {
+              "last_affected": "1.0.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.3"
+            },
+            {
+              "last_affected": "1.0.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ishanx-helper-pypi"
+    },
+    {
       "id": "CVE-2026-95645",
       "product": {
         "en": "ManageEngine DDI Central",
@@ -299359,6 +299788,82 @@
       ],
       "priority": "P2",
       "rationale": "CVSS 9.1 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2024-3596",
+      "product": {
+        "en": "RADIUS Protocol (RFC 2865)",
+        "zh-TW": "RADIUS Protocol (RFC 2865)"
+      },
+      "score": "3.1 9.0 (NVD)",
+      "affected": "使用 MD5 Response Authenticator 的 RADIUS（RFC 2865）部署",
+      "fixed": "遷移至 RADIUS over TLS（RadSec）或 Message-Authenticator 保護（見 IETF 草案）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-354"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2024/000000/CVE-2024-3596",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2024-07-09",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "blastradius-advisory-3596",
+          "upstream": "https://www.blastradius.fail/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.0 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
@@ -459824,6 +460329,458 @@
       },
       "buildable": true,
       "env_ref": "mojolicious-plugin-defaulthelpers-mojolicious-perl"
+    },
+    {
+      "id": "CVE-2026-132512",
+      "product": {
+        "en": "Safari / WebKit",
+        "zh-TW": "Safari / WebKit"
+      },
+      "score": "3.1 8.8 (CISA-ADP)",
+      "affected": "Safari／iOS／iPadOS／macOS Golden Gate／tvOS／visionOS／watchOS／HomeView 27.3 之前",
+      "fixed": "Safari 27.3／iOS 27.3／iPadOS 27.3／macOS Golden Gate 27.3／tvOS 27.3／visionOS 27.3／watchOS 27.3／HomeView 27.3",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/130000/CVE-2026-132512",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-14",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "apple-advisory-132512",
+          "upstream": "https://support.apple.com/en-us/150141",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "27.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "CISA-ADP",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "safari-webkit"
+    },
+    {
+      "id": "CVE-2026-132517",
+      "product": {
+        "en": "Safari / WebKit",
+        "zh-TW": "Safari / WebKit"
+      },
+      "score": "3.1 8.8 (CISA-ADP)",
+      "affected": "Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.3 之前",
+      "fixed": "Safari 27.3／iOS 27.3／iPadOS 27.3／macOS Golden Gate 27.3／visionOS 27.3",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP"
+        }
+      ],
+      "cwe": [
+        "CWE-843"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/130000/CVE-2026-132517",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-14",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "apple-advisory-132517",
+          "upstream": "https://support.apple.com/en-us/150141",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "27.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "CISA-ADP",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "safari-webkit"
+    },
+    {
+      "id": "CVE-2026-132519",
+      "product": {
+        "en": "Safari / WebKit",
+        "zh-TW": "Safari / WebKit"
+      },
+      "score": "3.1 8.8 (CISA-ADP)",
+      "affected": "Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.3 之前／iPadOS 26.7.4 之前",
+      "fixed": "Safari 27.3／iOS 27.3／iPadOS 27.3／iPadOS 26.7.4／macOS Golden Gate 27.3／visionOS 27.3",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/130000/CVE-2026-132519",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-14",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "apple-advisory-132519",
+          "upstream": "https://support.apple.com/en-us/150141",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "27.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "26.7.4"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "CISA-ADP",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "safari-webkit"
+    },
+    {
+      "id": "CVE-2026-132520",
+      "product": {
+        "en": "Safari / WebKit",
+        "zh-TW": "Safari / WebKit"
+      },
+      "score": "3.1 8.8 (CISA-ADP)",
+      "affected": "Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.3 之前",
+      "fixed": "Safari 27.3／iOS 27.3／iPadOS 27.3／macOS Golden Gate 27.3／visionOS 27.3",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/130000/CVE-2026-132520",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-14",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "apple-advisory-132520",
+          "upstream": "https://support.apple.com/en-us/150141",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "27.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "CISA-ADP",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "safari-webkit"
+    },
+    {
+      "id": "CVE-2026-146561",
+      "product": {
+        "en": "Mojo::Content::MultiPart (Mojolicious, Perl)",
+        "zh-TW": "Mojo::Content::MultiPart (Mojolicious, Perl)"
+      },
+      "score": "3.1 9.1 (CISA-ADP)",
+      "affected": "Mojolicious 9.56 之前（Mojo::Content::MultiPart）",
+      "fixed": "升級至 Mojolicious 9.56",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+          "source": "CISA-ADP"
+        }
+      ],
+      "cwe": [
+        "CWE-770"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "dos"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/140000/CVE-2026-146561",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "metacpan-advisory-146561",
+          "upstream": "https://metacpan.org/release/SRI/Mojolicious-9.56/changes",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.56"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "CISA-ADP",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.1 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "mojo-content-multipart-mojolicious-perl"
     },
     {
       "id": "CVE-2026-118383",

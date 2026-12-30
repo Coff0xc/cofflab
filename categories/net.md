@@ -1,8 +1,8 @@
-# Network & Security (1194)
+# Network & Security (1195)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1194)
+### Network & Security (1195)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1200,3 +1200,4 @@
 | [CVE-2026-71999](../entries/2026/070000/CVE-2026-71999) 📄 | Robustel M1200 | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Robustel M1200 韌體 5.3.7 之前 | 5.3.7 |
 | [CVE-2026-162192](../entries/2026/160000/CVE-2026-162192) 📄 | Tenda AC6 | 4.0 8.5 (VulDB); 3.1 9.1 (VulDB) | Tenda AC6 15.03.05.19／15.03.05.20 | 通告未載明修復版 |
 | [CVE-2026-162663](../entries/2026/160000/CVE-2026-162663) 📄 | Aralez | 3.1 9.1 (VulnCheck) | Aralez < 0.96.2 | 0.96.2 |
+| [CVE-2024-3596](../entries/2024/000000/CVE-2024-3596) 📄 | RADIUS Protocol (RFC 2865) | 3.1 9.0 (NVD) | 使用 MD5 Response Authenticator 的 RADIUS（RFC 2865）部署 | 遷移至 RADIUS over TLS（RadSec）或 Message-Authenticator 保護（見 IETF 草案） |

@@ -1,8 +1,8 @@
-# AI / LLM（271）
+# AI / LLM（276）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (271)
+### AI / LLM (276)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -277,3 +277,8 @@
 | [CVE-2026-162535](../entries/2026/160000/CVE-2026-162535) 📄 | Piflow | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Piflow 2.0.0 至 2.0.1 | 通告未載明修復版 |
 | [CVE-2026-162579](../entries/2026/160000/CVE-2026-162579) 📄 | Dograh | 4.0 8.8 (VulnCheck); 3.1 9.4 (VulnCheck) | Dograh 1.56.0 之前 | 1.56.0 |
 | [CVE-2026-160460](../entries/2026/160000/CVE-2026-160460) 📄 | Langfuse | 4.0 9.4 (NVD) | Langfuse 3.140.0 至 3.227.2、4.0.0 至 4.105.0 | 3.227.3／4.106.0 |
+| [GHSA-6pvf-cjqp-gf2p](../entries/ghsa/GHSA-6pvf-cjqp-gf2p) 🦠 📄 | rabby-mcp (PyPI) | unknown | rabby-mcp = 0.1.0 | 無修復版 |
+| [GHSA-9c57-mq7m-pf4w](../entries/ghsa/GHSA-9c57-mq7m-pf4w) 🦠 📄 | metamask-mcp (PyPI) | unknown | metamask-mcp = 0.1.0, = 0.1.1 | 無修復版 |
+| [GHSA-h5ww-7748-p628](../entries/ghsa/GHSA-h5ww-7748-p628) 🦠 📄 | okx-mcp (PyPI) | unknown | okx-mcp = 0.1.0 | 無修復版 |
+| [GHSA-qjgr-6f7f-j87q](../entries/ghsa/GHSA-qjgr-6f7f-j87q) 🦠 📄 | phantom-mcp (PyPI) | unknown | phantom-mcp = 0.1.0 | 無修復版 |
+| [GHSA-vrcp-gq53-36x5](../entries/ghsa/GHSA-vrcp-gq53-36x5) 🦠 📄 | ishanx-helper (PyPI) | unknown | ishanx-helper = 1.0.1, = 1.0.0, = 1.0.2, = 1.0.3 | 無修復版 |
