@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-30T06:44:28Z",
+  "generated": "2026-12-30T07:45:58Z",
   "kev_catalog_version": "2026.12.29",
-  "entries": 4996,
+  "entries": 4997,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 1.5,
     "kev_disclosed_to_added_n": 1874,
@@ -552019,6 +552019,105 @@
       ],
       "priority": "P3",
       "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-160458",
+      "product": {
+        "en": "Cinc Server oc-id",
+        "zh-TW": "Cinc Server oc-id"
+      },
+      "score": "3.1 9.8 (Cinc)",
+      "affected": "Cinc Server 14.14.1 至 15.10.136 之前；Progress Chef Infra Server 12.1.0 至 15.10.137 亦受影響",
+      "fixed": "升級至 Cinc Server 15.10.136；Progress Chef Infra Server 尚無已知修復版",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Cinc"
+        }
+      ],
+      "cwe": [
+        "CWE-1394"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/160000/CVE-2026-160458",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "cinc-advisory-160458",
+          "upstream": "https://cinc.sh/blog/2026/12/cve-2026-160458-oc-id-links/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "14.14.1"
+            },
+            {
+              "fixed": "15.10.136"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.1.0"
+            },
+            {
+              "last_affected": "15.10.137"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Cinc",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

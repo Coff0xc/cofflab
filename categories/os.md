@@ -1,8 +1,8 @@
-# OS / System / DevOps (697)
+# OS / System / DevOps (698)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (697)
+### OS / System / DevOps (698)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -703,3 +703,4 @@
 | [CVE-2026-120029](../entries/2026/120000/CVE-2026-120029) 📄 | Zephyr RTOS | 3.1 8.8 (Zephyr Project) | Zephyr v4.5.0 起 header-only ring buffer（未啟用 CONFIG_RING_BUFFER_LARGE 時索引為 16 位元）、CONFIG_USERSPACE 系統。 | 修復提交 587cf2d64f666b55da5a2f1a714c8183d85e55e9（verifier 拒絕超過 RING_BUFFER_MAX_SIZE 之 buffer_size），修復版本 NVD 記錄未載。 |
 | [CVE-2026-160357](../entries/2026/160000/CVE-2026-160357) 📄 | Hitachi Content Platform (HCP) | 4.0 9.3 (Hitachi Vantara) | Hitachi Content Platform（HCP）metadata query（MQE Search）介面，NVD 記錄未載受影響版本範圍。 | NVD 記錄未載修復版本，依廠商通告為準。 |
 | [CVE-2027-20602](../entries/2027/020000/CVE-2027-20602) 📄 | MediaTek wlan | 3.1 8.8 (NVD) | MediaTek wlan（受影響晶片與版本見廠商 2026 年 12 月安全公告） | 套用 MediaTek 修補 WCNCR00561357 |
+| [CVE-2026-160458](../entries/2026/160000/CVE-2026-160458) 📄 | Cinc Server oc-id | 3.1 9.8 (Cinc) | Cinc Server 14.14.1 至 15.10.136 之前；Progress Chef Infra Server 12.1.0 至 15.10.137 亦受影響 | 升級至 Cinc Server 15.10.136；Progress Chef Infra Server 尚無已知修復版 |
