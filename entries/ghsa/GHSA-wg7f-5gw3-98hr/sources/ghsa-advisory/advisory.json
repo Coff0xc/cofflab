@@ -1,0 +1,18 @@
+{
+  "id": "GHSA-wg7f-5gw3-98hr",
+  "type": "malware",
+  "published": "2026-12-30T18:43:07Z",
+  "package": {
+    "ecosystem": "npm",
+    "name": "by-browser-detector"
+  },
+  "vulnerable_version_range": ">= 0",
+  "first_patched_version": null,
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-wg7f-5gw3-98hr"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; PoC code not included."
+}
