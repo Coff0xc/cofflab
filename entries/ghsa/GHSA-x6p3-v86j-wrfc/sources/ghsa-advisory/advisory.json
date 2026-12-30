@@ -1,0 +1,18 @@
+{
+  "id": "GHSA-x6p3-v86j-wrfc",
+  "type": "malware",
+  "published": "2026-12-30T18:43:08Z",
+  "package": {
+    "ecosystem": "npm",
+    "name": "by-idb"
+  },
+  "vulnerable_version_range": ">= 0",
+  "first_patched_version": null,
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-x6p3-v86j-wrfc"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; PoC code not included."
+}
