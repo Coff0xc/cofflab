@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-30T12:43:21Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-30T14:39:57Z</updated>
 <entry><title>CVE-2026-89170 Nokia NCOM</title><id>urn:cofflab:CVE-2026-89170</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-89170"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-61395 Nokia CMM</title><id>urn:cofflab:CVE-2026-61395</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-61395"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
+<entry><title>CVE-2026-162528 MiroTalk SFU</title><id>urn:cofflab:CVE-2026-162528</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162528"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162487 COPA-DATA zenon</title><id>urn:cofflab:CVE-2026-162487</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162487"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-162486 COPA-DATA zenon</title><id>urn:cofflab:CVE-2026-162486</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162486"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162485 COPA-DATA zenon</title><id>urn:cofflab:CVE-2026-162485</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162485"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2021-35395 Realtek AP-Router SDK</title><id>urn:cofflab:CVE-2021-35395</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-35395"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2021-35394 Realtek Jungle SDK</title><id>urn:cofflab:CVE-2021-35394</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-35394"/><summary>KEV=True wild=True repro=No target priority=P0</summary></entry>
 <entry><title>CVE-2021-35211 SolarWinds Serv-U</title><id>urn:cofflab:CVE-2021-35211</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-35211"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2021-31755 Tenda AC11</title><id>urn:cofflab:CVE-2021-31755</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-31755"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>

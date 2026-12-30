@@ -1,8 +1,8 @@
-# Web / CMS（1183）
+# Web / CMS（1186）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1183)
+### Web / CMS (1186)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1189,3 +1189,6 @@
 | [CVE-2026-159755](../entries/2026/150000/CVE-2026-159755) 📄 | Salon booking system (WordPress 外掛) | 3.1 9.8 (Patchstack) | Salon booking system 10.33.2 及之前版本 | 通告未載明修復版 |
 | [CVE-2026-160019](../entries/2026/160000/CVE-2026-160019) 📄 | Invoices for WooCommerce (WordPress 外掛) | 3.1 9.8 (Patchstack) | Invoices for WooCommerce 3.2.1 及之前版本 | 通告未載明修復版 |
 | [CVE-2026-162418](../entries/2026/160000/CVE-2026-162418) 📄 | CrelioHealth LIMS | 4.0 8.7 (CERT-In) | CrelioHealth LIMS（通告未載明版本範圍） | 通告未載明修復版 |
+| [CVE-2026-162530](../entries/2026/160000/CVE-2026-162530) 📄 | FeatBit | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | FeatBit 5.3.1 至 6.1.6 之前版本 | 升級至 6.1.6 |
+| [CVE-2026-162531](../entries/2026/160000/CVE-2026-162531) 📄 | OpenGRC | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | OpenGRC 1.1.0 之前版本 | 升級至 1.1.0 |
+| [CVE-2026-162538](../entries/2026/160000/CVE-2026-162538) 📄 | Formbricks | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Formbricks 4.7.0 之前版本 | 升級至 4.7.0 |

@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（700）
+# 作業系統 / 系統 / DevOps（701）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (700)
+### 作業系統 / 系統 / DevOps (701)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -706,3 +706,4 @@
 | [CVE-2026-160458](../entries/2026/160000/CVE-2026-160458) 📄 | Cinc Server oc-id | 3.1 9.8 (Cinc) | Cinc Server 14.14.1 至 15.10.136 之前；Progress Chef Infra Server 12.1.0 至 15.10.137 亦受影響 | 升級至 Cinc Server 15.10.136；Progress Chef Infra Server 尚無已知修復版 |
 | [CVE-2026-136270](../entries/2026/130000/CVE-2026-136270) | GNU C Library | 3.1 7.8 (glibc) | glibc 2.2 至 2.44；Wakefield 公開技術另需 2020 年字元集解析改動或其下游回移植、已安裝翻譯檔，以及會輸出翻譯訊息的 setuid 程式 | 上游修復提交 360590d3（隨 glibc 2.45 發布）；各發行版已回移植，例：Ubuntu 24.04 libc6 2.39-0ubuntu8.13、Debian 12 glibc 2.36-9+deb12u15、RHEL 9 glibc 2.34-290.el9_9.2 |
 | [CVE-2026-162399](../entries/2026/160000/CVE-2026-162399) 📄 | resource-agents redis resource agent | 3.1 9.8 (Red Hat) | resource-agents 的 redis resource agent（通告未載明受影響版本範圍） | 通告未載明修復版 |
+| [CVE-2026-162492](../entries/2026/160000/CVE-2026-162492) 📄 | Jpom | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Jpom 2.11.17 之前版本 | 升級至 2.11.17 |

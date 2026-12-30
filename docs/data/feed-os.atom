@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab os entries</title><id>urn:cofflab:feed:cofflab os entries</id><updated>2026-12-30T10:47:20Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab os entries</title><id>urn:cofflab:feed:cofflab os entries</id><updated>2026-12-30T14:39:57Z</updated>
 <entry><title>CVE-2027-20602 MediaTek wlan</title><id>urn:cofflab:CVE-2027-20602</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2027-20602"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2026-162492 Jpom</title><id>urn:cofflab:CVE-2026-162492</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162492"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162399 resource-agents redis resource agent</title><id>urn:cofflab:CVE-2026-162399</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162399"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-160458 Cinc Server oc-id</title><id>urn:cofflab:CVE-2026-160458</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160458"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-136270 GNU C Library</title><id>urn:cofflab:CVE-2026-136270</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-136270"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2019-2215 Android (Linux kernel Binder driver)</title><id>urn:cofflab:CVE-2019-2215</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-2215"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2019-15752 Docker Desktop Community Edition</title><id>urn:cofflab:CVE-2019-15752</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-15752"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2019-1458 Windows (Win32k)</title><id>urn:cofflab:CVE-2019-1458</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-1458"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2019-13272 Linux kernel</title><id>urn:cofflab:CVE-2019-13272</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-13272"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>
