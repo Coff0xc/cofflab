@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-30T09:40:48Z",
+  "generated": "2026-12-30T10:47:20Z",
   "kev_catalog_version": "2026.12.29",
-  "entries": 5013,
+  "entries": 5025,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 1.5,
     "kev_disclosed_to_added_n": 1874,
@@ -126504,6 +126504,806 @@
       },
       "buildable": true,
       "env_ref": "smart-manager-wordpress-plugin"
+    },
+    {
+      "id": "CVE-2026-152317",
+      "product": {
+        "en": "RealHomes (WordPress theme)",
+        "zh-TW": "RealHomes (WordPress 主題)"
+      },
+      "score": "3.1 8.8 (Patchstack)",
+      "affected": "RealHomes 5.1.0 之前版本",
+      "fixed": "升級至 5.1.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "deserialization"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/150000/CVE-2026-152317",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-152317",
+          "upstream": "https://patchstack.com/database/wordpress/theme/realhomes/vulnerability/wordpress-realhomes-theme-5-1-0-php-object-injection-vulnerability?_s_id=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.1.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "realhomes-wordpress-theme"
+    },
+    {
+      "id": "CVE-2026-157155",
+      "product": {
+        "en": "Update URLs (WordPress plugin)",
+        "zh-TW": "Update URLs (WordPress 外掛)"
+      },
+      "score": "3.1 9.8 (Patchstack)",
+      "affected": "Update URLs 1.5.6 之前版本",
+      "fixed": "升級至 1.5.6",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "deserialization"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/150000/CVE-2026-157155",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-157155",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/update-urls/vulnerability/wordpress-update-urls-quick-and-easy-way-to-search-old-links-and-replace-them-with-new-links-in-wordpress-plugin-1-5-6-php-object-injection-vulnerability?_s_id=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.5.6"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "update-urls-wordpress-plugin"
+    },
+    {
+      "id": "CVE-2026-158502",
+      "product": {
+        "en": "PeproDev Ultimate Invoice (WordPress plugin)",
+        "zh-TW": "PeproDev Ultimate Invoice (WordPress 外掛)"
+      },
+      "score": "3.1 9.8 (Patchstack)",
+      "affected": "PeproDev Ultimate Invoice 3.2.56 及之前版本",
+      "fixed": "通告未載明修復版",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "deserialization"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/150000/CVE-2026-158502",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-158502",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/pepro-ultimate-invoice/vulnerability/wordpress-peprodev-ultimate-invoice-plugin-3-2-56-php-object-injection-vulnerability?_s_id=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "3.2.56"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "peprodev-ultimate-invoice-wordpress-plugin"
+    },
+    {
+      "id": "CVE-2026-158972",
+      "product": {
+        "en": "WordLift (WordPress plugin)",
+        "zh-TW": "WordLift (WordPress 外掛)"
+      },
+      "score": "3.1 9.8 (Patchstack)",
+      "affected": "WordLift 3.54.20 及之前版本",
+      "fixed": "通告未載明修復版",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-266"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/150000/CVE-2026-158972",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-158972",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/wordlift/vulnerability/wordpress-wordlift-plugin-3-54-20-privilege-escalation-vulnerability?_s_id=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "3.54.20"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "wordlift-wordpress-plugin"
+    },
+    {
+      "id": "CVE-2026-159305",
+      "product": {
+        "en": "JobBoardWP (WordPress plugin)",
+        "zh-TW": "JobBoardWP (WordPress 外掛)"
+      },
+      "score": "3.1 9.3 (Patchstack)",
+      "affected": "JobBoardWP 1.3.7 及之前版本",
+      "fixed": "通告未載明修復版",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "sqli"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/150000/CVE-2026-159305",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-159305",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/jobboardwp/vulnerability/wordpress-jobboardwp-job-board-listings-and-submissions-plugin-1-3-7-sql-injection-vulnerability?_s_id=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.3.7"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "jobboardwp-wordpress-plugin"
+    },
+    {
+      "id": "CVE-2026-159389",
+      "product": {
+        "en": "ShortPixel Image Optimizer (WordPress plugin)",
+        "zh-TW": "ShortPixel Image Optimizer (WordPress 外掛)"
+      },
+      "score": "3.1 9.9 (Patchstack)",
+      "affected": "ShortPixel Image Optimizer 6.6.3 及之前版本",
+      "fixed": "通告未載明修復版",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/150000/CVE-2026-159389",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-159389",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/shortpixel-image-optimiser/vulnerability/wordpress-shortpixel-image-optimizer-plugin-6-6-3-remote-code-execution-rce-vulnerability?_s_id=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "6.6.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "shortpixel-image-optimizer-wordpress-plugin"
+    },
+    {
+      "id": "CVE-2026-159678",
+      "product": {
+        "en": "Podlove Podcast Publisher (WordPress plugin)",
+        "zh-TW": "Podlove Podcast Publisher (WordPress 外掛)"
+      },
+      "score": "3.1 9.3 (Patchstack)",
+      "affected": "Podlove Podcast Publisher 4.5.10 及之前版本",
+      "fixed": "通告未載明修復版",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "sqli"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/150000/CVE-2026-159678",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-159678",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/podlove-podcasting-plugin-for-wordpress/vulnerability/wordpress-podlove-podcast-publisher-plugin-4-5-10-sql-injection-vulnerability?_s_id=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "4.5.10"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "podlove-podcast-publisher-wordpress-plugin"
+    },
+    {
+      "id": "CVE-2026-159725",
+      "product": {
+        "en": "Groundhogg (WordPress plugin)",
+        "zh-TW": "Groundhogg (WordPress 外掛)"
+      },
+      "score": "3.1 9.3 (Patchstack)",
+      "affected": "Groundhogg 4.14.3 及之前版本",
+      "fixed": "通告未載明修復版",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "sqli"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/150000/CVE-2026-159725",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-159725",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/groundhogg/vulnerability/wordpress-groundhogg-plugin-4-14-3-sql-injection-vulnerability?_s_id=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "4.14.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "groundhogg-wordpress-plugin"
+    },
+    {
+      "id": "CVE-2026-159748",
+      "product": {
+        "en": "Locatoraid Store Locator (WordPress plugin)",
+        "zh-TW": "Locatoraid Store Locator (WordPress 外掛)"
+      },
+      "score": "3.1 9.3 (Patchstack)",
+      "affected": "Locatoraid Store Locator 3.9.77 及之前版本",
+      "fixed": "通告未載明修復版",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "sqli"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/150000/CVE-2026-159748",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-159748",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/locatoraid/vulnerability/wordpress-locatoraid-store-locator-plugin-3-9-77-sql-injection-vulnerability?_s_id=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "3.9.77"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "locatoraid-store-locator-wordpress-plugin"
     },
     {
       "id": "CVE-2026-40217",
@@ -293370,6 +294170,95 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2026-162121",
+      "product": {
+        "en": "Mercury MAC1200R",
+        "zh-TW": "Mercury MAC1200R"
+      },
+      "score": "4.0 9.3 (VulDB); 3.1 10.0 (VulDB)",
+      "affected": "Mercury MAC1200R 2.0_150228／2.0_161124",
+      "fixed": "通告未載明修復版（廠商未回應揭露）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/160000/CVE-2026-162121",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "vuldb-advisory-162121",
+          "upstream": "https://vuldb.com/vuln/467222",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "VulDB",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "VulDB",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -448204,6 +449093,107 @@
       "env_ref": "fastfetch-pypi"
     },
     {
+      "id": "CVE-2026-162122",
+      "product": {
+        "en": "SUCHAI Flight Software",
+        "zh-TW": "SUCHAI Flight Software"
+      },
+      "score": "4.0 9.3 (VulDB); 3.1 10.0 (VulDB)",
+      "affected": "SUCHAI Flight Software 3.0.0.rc-2 及之前版本",
+      "fixed": "通告未載明修復版（廠商未回應揭露）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/160000/CVE-2026-162122",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "vuldb-advisory-162122",
+          "upstream": "https://vuldb.com/vuln/467223",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "3.0.0.rc-2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "VulDB",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "VulDB",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "suchai-flight-software"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -553601,6 +554591,83 @@
       ],
       "priority": "P3",
       "rationale": "curated public PoC/advisory meeting intake threshold",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-162399",
+      "product": {
+        "en": "resource-agents redis resource agent",
+        "zh-TW": "resource-agents redis resource agent"
+      },
+      "score": "3.1 9.8 (Red Hat)",
+      "affected": "resource-agents 的 redis resource agent（通告未載明受影響版本範圍）",
+      "fixed": "通告未載明修復版",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Red Hat"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "rce"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/160000/CVE-2026-162399",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "redhat-advisory-162399",
+          "upstream": "https://access.redhat.com/security/cve/CVE-2026-162399",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Red Hat",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

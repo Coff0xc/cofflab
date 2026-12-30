@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1615)
+# Runtime / Framework / Browser (1616)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1615)
+### Runtime / Framework / Browser (1616)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1621,3 +1621,4 @@
 | [GHSA-rxx8-6qm2-jhxc](../entries/ghsa/GHSA-rxx8-6qm2-jhxc) 🦠 📄 | tenpureto (PyPI) | unknown | tenpureto = 99.0.0 | 無修復版 |
 | [GHSA-x222-xghc-654v](../entries/ghsa/GHSA-x222-xghc-654v) 🦠 📄 | userhunt (PyPI) | unknown | userhunt = 0.1.0、userhunt = 0.1.1 | 無修復版 |
 | [GHSA-j9w2-8p8f-wgr5](../entries/ghsa/GHSA-j9w2-8p8f-wgr5) 🦠 📄 | fastfetch (PyPI) | unknown | fastfetch = 0.1.3／= 0.1.8 | 無修復版 |
+| [CVE-2026-162122](../entries/2026/160000/CVE-2026-162122) 📄 | SUCHAI Flight Software | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | SUCHAI Flight Software 3.0.0.rc-2 及之前版本 | 通告未載明修復版（廠商未回應揭露） |

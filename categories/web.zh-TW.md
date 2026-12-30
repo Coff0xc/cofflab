@@ -1,8 +1,8 @@
-# Web / CMS（1164）
+# Web / CMS（1173）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1164)
+### Web / CMS (1173)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1170,3 +1170,12 @@
 | [CVE-2026-159735](../entries/2026/150000/CVE-2026-159735) 📄 | DirectoryPress (WordPress 外掛) | 3.1 9.3 (Patchstack) | DirectoryPress 至 3.7.1 版 | 通告未載明修復版 |
 | [CVE-2026-159752](../entries/2026/150000/CVE-2026-159752) 📄 | Parabola (WordPress 主題) | 3.1 9.3 (Patchstack) | Parabola 至 2.4.3 版 | 通告未載明修復版 |
 | [CVE-2026-159891](../entries/2026/150000/CVE-2026-159891) 📄 | Smart Manager (WordPress 外掛) | 3.1 8.5 (Patchstack) | Smart Manager 9.5.0 之前版本 | 升級至 9.5.0 |
+| [CVE-2026-152317](../entries/2026/150000/CVE-2026-152317) 📄 | RealHomes (WordPress 主題) | 3.1 8.8 (Patchstack) | RealHomes 5.1.0 之前版本 | 升級至 5.1.0 |
+| [CVE-2026-157155](../entries/2026/150000/CVE-2026-157155) 📄 | Update URLs (WordPress 外掛) | 3.1 9.8 (Patchstack) | Update URLs 1.5.6 之前版本 | 升級至 1.5.6 |
+| [CVE-2026-158502](../entries/2026/150000/CVE-2026-158502) 📄 | PeproDev Ultimate Invoice (WordPress 外掛) | 3.1 9.8 (Patchstack) | PeproDev Ultimate Invoice 3.2.56 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-158972](../entries/2026/150000/CVE-2026-158972) 📄 | WordLift (WordPress 外掛) | 3.1 9.8 (Patchstack) | WordLift 3.54.20 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-159305](../entries/2026/150000/CVE-2026-159305) 📄 | JobBoardWP (WordPress 外掛) | 3.1 9.3 (Patchstack) | JobBoardWP 1.3.7 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-159389](../entries/2026/150000/CVE-2026-159389) 📄 | ShortPixel Image Optimizer (WordPress 外掛) | 3.1 9.9 (Patchstack) | ShortPixel Image Optimizer 6.6.3 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-159678](../entries/2026/150000/CVE-2026-159678) 📄 | Podlove Podcast Publisher (WordPress 外掛) | 3.1 9.3 (Patchstack) | Podlove Podcast Publisher 4.5.10 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-159725](../entries/2026/150000/CVE-2026-159725) 📄 | Groundhogg (WordPress 外掛) | 3.1 9.3 (Patchstack) | Groundhogg 4.14.3 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-159748](../entries/2026/150000/CVE-2026-159748) 📄 | Locatoraid Store Locator (WordPress 外掛) | 3.1 9.3 (Patchstack) | Locatoraid Store Locator 3.9.77 及之前版本 | 通告未載明修復版 |

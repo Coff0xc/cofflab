@@ -1,8 +1,8 @@
-# 網路與安全（1174）
+# 網路與安全（1175）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1174)
+### 網路與安全 (1175)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1180,3 +1180,4 @@
 | [CVE-2026-162355](../entries/2026/160000/CVE-2026-162355) 📄 | UniFi OS | 3.1 9.6 (Ubiquiti) | UniFi OS 6.1.12 及更早（Cloud Keys／Cloud Gateways／Dream Machines／Dream Routers／Dream Wall／Enterprise Firewalls／NVR／NAS）；Express 7 5.2.17 及更早；UniFi OS Server 6.0.24 及更早 | 升級至 UniFi OS 6.1.13（Express 7 升 5.2.18、UniFi OS Server 升 6.0.27） |
 | [CVE-2026-162356](../entries/2026/160000/CVE-2026-162356) 📄 | UniFi OS | 3.1 9.6 (Ubiquiti) | UniFi OS 6.1.12 及更早（Cloud Keys／Cloud Gateways／Dream Machines／Dream Routers／Dream Wall／Enterprise Firewalls／NVR／NAS）；Express 7 5.2.17 及更早；UniFi OS Server 6.0.24 及更早 | 升級至 UniFi OS 6.1.13（Express 7 升 5.2.18、UniFi OS Server 升 6.0.27） |
 | [CVE-2026-162357](../entries/2026/160000/CVE-2026-162357) 📄 | UniFi OS | 3.1 9.0 (Ubiquiti) | UniFi OS 6.1.12 及更早（Cloud Keys／Cloud Gateways／Dream Machines／Dream Routers／Dream Wall／Enterprise Firewalls／NVR／NAS）；Express 7 5.2.17 及更早；UniFi OS Server 6.0.24 及更早 | 升級至 UniFi OS 6.1.13（Express 7 升 5.2.18、UniFi OS Server 升 6.0.27） |
+| [CVE-2026-162121](../entries/2026/160000/CVE-2026-162121) 📄 | Mercury MAC1200R | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Mercury MAC1200R 2.0_150228／2.0_161124 | 通告未載明修復版（廠商未回應揭露） |
