@@ -1,0 +1,18 @@
+{
+  "id": "GHSA-x7fg-987r-9p5j",
+  "type": "malware",
+  "published": "2026-12-30T18:44:52Z",
+  "package": {
+    "ecosystem": "npm",
+    "name": "tdhg-demp"
+  },
+  "vulnerable_version_range": ">= 0",
+  "first_patched_version": null,
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-x7fg-987r-9p5j"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; PoC code not included."
+}
