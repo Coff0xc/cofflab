@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1684)
+# Runtime / Framework / Browser (1685)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1684)
+### Runtime / Framework / Browser (1685)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1690,3 +1690,4 @@
 | [CVE-2026-132519](../entries/2026/130000/CVE-2026-132519) 📄 | Safari / WebKit | 3.1 8.8 (CISA-ADP) | Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.3 之前／iPadOS 26.7.4 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／iPadOS 26.7.4／macOS Golden Gate 27.3／visionOS 27.3 |
 | [CVE-2026-132520](../entries/2026/130000/CVE-2026-132520) 📄 | Safari / WebKit | 3.1 8.8 (CISA-ADP) | Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.3 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／macOS Golden Gate 27.3／visionOS 27.3 |
 | [CVE-2026-146561](../entries/2026/140000/CVE-2026-146561) 📄 | Mojo::Content::MultiPart (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::Content::MultiPart） | 升級至 Mojolicious 9.56 |
+| [GHSA-6x4v-445f-mwh8](../entries/ghsa/GHSA-6x4v-445f-mwh8) 🦠 📄 | supermap-plugin (npm) | unknown | supermap-plugin = 1.1.4, = 1.1.5 | 無修復版 |
