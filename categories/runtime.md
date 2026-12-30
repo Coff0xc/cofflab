@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1649)
+# Runtime / Framework / Browser (1655)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1649)
+### Runtime / Framework / Browser (1655)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1655,3 +1655,9 @@
 | [GHSA-6qrc-vh2m-36wh](../entries/ghsa/GHSA-6qrc-vh2m-36wh) 🦠 📄 | ug-env-switch-ball (npm) | unknown | ug-env-switch-ball >= 0 | 無修復版 |
 | [GHSA-8244-9r4x-jr93](../entries/ghsa/GHSA-8244-9r4x-jr93) 🦠 📄 | paasprint-sdk (npm) | unknown | paasprint-sdk >= 0 | 無修復版 |
 | [GHSA-f8g9-ggxx-fwr7](../entries/ghsa/GHSA-f8g9-ggxx-fwr7) 🦠 📄 | sftc-advance-components (npm) | unknown | sftc-advance-components >= 0 | 無修復版 |
+| [GHSA-j5rx-m2wr-w8gc](../entries/ghsa/GHSA-j5rx-m2wr-w8gc) 🦠 📄 | by-sensors (npm) | unknown | by-sensors >= 0 | 無修復版 |
+| [GHSA-m9rm-6hf4-4rr2](../entries/ghsa/GHSA-m9rm-6hf4-4rr2) 🦠 📄 | user-journey-tracker (npm) | unknown | user-journey-tracker >= 0 | 無修復版 |
+| [GHSA-wg7f-5gw3-98hr](../entries/ghsa/GHSA-wg7f-5gw3-98hr) 🦠 📄 | by-browser-detector (npm) | unknown | by-browser-detector >= 0 | 無修復版 |
+| [GHSA-x6p3-v86j-wrfc](../entries/ghsa/GHSA-x6p3-v86j-wrfc) 🦠 📄 | by-idb (npm) | unknown | by-idb >= 0 | 無修復版 |
+| [GHSA-x7fg-987r-9p5j](../entries/ghsa/GHSA-x7fg-987r-9p5j) 🦠 📄 | tdhg-demp (npm) | unknown | tdhg-demp >= 0 | 無修復版 |
+| [GHSA-xfm8-p7h9-4455](../entries/ghsa/GHSA-xfm8-p7h9-4455) 🦠 📄 | fcw-dashboard-components (npm) | unknown | fcw-dashboard-components >= 0 | 無修復版 |

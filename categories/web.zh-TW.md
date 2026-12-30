@@ -1,8 +1,8 @@
-# Web / CMS（1200）
+# Web / CMS（1202）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1200)
+### Web / CMS (1202)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1206,3 +1206,5 @@
 | [CVE-2026-94182](../entries/2026/090000/CVE-2026-94182) 🔥 📄 | PaperCut NG/MF | 4.0 9.3 (PaperCut) | PaperCut NG/MF 26.0.7 之前與 25.x 25.0.14 之前（廠商公告原文）；PaperCut Pocket、Hive 不受影響 | 升級至 26.0.7 或 25.0.14（廠商公告原文）；現行公告建議直接升 26.0.8／25.0.15 |
 | [CVE-2026-160799](../entries/2026/160000/CVE-2026-160799) 📄 | Krayin CRM | 4.0 8.5 (VulnCheck); 3.1 8.1 (VulnCheck) | Krayin CRM 2.2.9 之前 | 2.2.9 |
 | [CVE-2026-82030](../entries/2026/080000/CVE-2026-82030) 📄 | Invoice Ninja | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | Invoice Ninja 至 5.14.3 | 通告未載明修復版 |
+| [CVE-2026-162660](../entries/2026/160000/CVE-2026-162660) 📄 | DoliMods FileManager | 3.1 8.8 (VulnCheck) | DoliMods FileManager <= 6.0.1 | 未公開（修復 commit 067b44f） |
+| [CVE-2026-64625](../entries/2026/060000/CVE-2026-64625) 📄 | AVideo | 3.1 9.8 (GHSA) | AVideo <= 29.0 | 29.1.0 |
