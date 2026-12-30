@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-g6ww-wpw7-27c7",
+  "published": "2026-12-30T16:29:09Z",
+  "summary": "Malware in @semi-bot/semi-theme-vtest1798559758",
+  "cwe": [
+    "CWE-506"
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@semi-bot/semi-theme-vtest1798559758"
+      },
+      "vulnerable_version_range": "= 1.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-g6ww-wpw7-27c7"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
