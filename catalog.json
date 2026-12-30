@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-30T22:41:22Z",
+  "generated": "2026-12-30T23:42:23Z",
   "kev_catalog_version": "2026.12.30",
-  "entries": 5160,
+  "entries": 5162,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1882,
@@ -460869,6 +460869,173 @@
       },
       "buildable": true,
       "env_ref": "supermap-plugin-npm"
+    },
+    {
+      "id": "CVE-2026-162791",
+      "product": {
+        "en": "Puma",
+        "zh-TW": "Puma"
+      },
+      "score": "4.0 8.7 (GHSA)",
+      "affected": "Puma 7.2.2 之前及 8.0.0 至 8.0.3 之前",
+      "fixed": "升級至 Puma 7.2.2 或 8.0.3",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-400",
+        "CWE-779"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "dos"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/160000/CVE-2026-162791",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-162791",
+          "upstream": "https://github.com/puma/puma/security/advisories/GHSA-rf6g-xhmp-gm7v",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "fixed": "8.0.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.7,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "GHSA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.7 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "puma"
+    },
+    {
+      "id": "GHSA-97h3-pwwp-vjwc",
+      "product": {
+        "en": "dsh-codex-style-computer-use (npm)",
+        "zh-TW": "dsh-codex-style-computer-use (npm)"
+      },
+      "score": "unknown",
+      "affected": "dsh-codex-style-computer-use = 2.2.6",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/ghsa/GHSA-97h3-pwwp-vjwc",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/dsh-codex-style-computer-use"
+      ],
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-97h3-pwwp-vjwc",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.2.6"
+            },
+            {
+              "last_affected": "2.2.6"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "dsh-codex-style-computer-use-npm"
     },
     {
       "id": "CVE-2026-118383",
