@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1574）
+# 運行環境 / 框架 / 瀏覽器（1579）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1574)
+### 運行環境 / 框架 / 瀏覽器 (1579)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1580,3 +1580,8 @@
 | [GHSA-qq3g-7pxm-qv7x](../entries/ghsa/GHSA-qq3g-7pxm-qv7x) 🦠 📄 | @rosyn/whats (npm) | unknown | @rosyn/whats = 0.1.10 | 無修復版 |
 | [GHSA-w9w8-r886-xm46](../entries/ghsa/GHSA-w9w8-r886-xm46) 🦠 📄 | npmkoopxxx (npm) | unknown | npmkoopxxx >= 0 | 無修復版 |
 | [CVE-2026-160917](../entries/2026/160000/CVE-2026-160917) 📄 | Net::SAML2 (Perl) | 3.1 9.8 (NVD) | Net::SAML2 0.86 至 0.91 之前（Response 部分加密且呼叫設有 key_file 時） | 升級至 Net::SAML2 0.91 |
+| [CVE-2026-155549](../entries/2026/150000/CVE-2026-155549) 📄 | Template Toolkit (Template::VMethods, Perl) | 3.1 9.1 (NVD) | Template Toolkit 3.107 之前（Template::VMethods） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155551](../entries/2026/150000/CVE-2026-155551) 📄 | Template Toolkit (Template::Stash::XS, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Stash::XS） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155554](../entries/2026/150000/CVE-2026-155554) 📄 | Template Toolkit (Template::Stash::XS, Perl) | 3.1 9.1 (NVD) | Template Toolkit 3.107 之前（Template::Stash::XS） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155555](../entries/2026/150000/CVE-2026-155555) 📄 | Template Toolkit (Template::Stash::XS, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Stash::XS） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155605](../entries/2026/150000/CVE-2026-155605) 📄 | Template Toolkit (Template::Provider, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Provider） | 升級至 Template Toolkit 3.107 |

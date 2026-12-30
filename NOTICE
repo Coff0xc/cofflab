@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 4947 entries, 5038 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 4952 entries, 5043 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -8660,12 +8660,27 @@ CVE-2026-155390
 CVE-2026-155441
   sources/mit-krb5-advisory     license unknown
                                 https://web.mit.edu/kerberos/krb5-1.22/krb5-1.22.5.html
+CVE-2026-155549
+  sources/ghsa-advisory-155549  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-43f3-qr9f-qr93
+CVE-2026-155551
+  sources/ghsa-advisory-155551  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-5p7c-r7cm-5pjm
+CVE-2026-155554
+  sources/ghsa-advisory-155554  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-746p-x5x2-r4wx
+CVE-2026-155555
+  sources/ghsa-advisory-155555  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-7f4v-2965-p478
 CVE-2026-155580
   sources/joomla-advisory-155580  license unknown
                                 https://fabrikar.com/kunena/important-announcements/62-security-annoucement-fabrik-v4-7-11-v5-6-1
 CVE-2026-155583
   sources/joomla-advisory-155583  license unknown
                                 https://fabrikar.com/kunena/important-announcements/62-security-annoucement-fabrik-v4-7-11-v5-6-1
+CVE-2026-155605
+  sources/ghsa-advisory-155605  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-jxpg-wpfc-wgcx
 CVE-2026-155619
   sources/ghsa-advisory-155619  license unknown
                                 https://github.com/cpan-authors/Template2/security/advisories/GHSA-whhm-pm88-c24p

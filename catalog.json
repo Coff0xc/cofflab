@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-30T01:42:51Z",
+  "generated": "2026-12-30T02:43:30Z",
   "kev_catalog_version": "2026.12.29",
-  "entries": 4947,
+  "entries": 4952,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 1.5,
     "kev_disclosed_to_added_n": 1874,
@@ -152072,7 +152072,7 @@
       "path": "entries/2026/160000/CVE-2026-162155",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "timeline": {
         "disclosed": "2026-12-29",
         "kev_added": null,
@@ -152173,7 +152173,7 @@
       "path": "entries/2026/160000/CVE-2026-162157",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "timeline": {
         "disclosed": "2026-12-29",
         "kev_added": null,
@@ -152274,7 +152274,7 @@
       "path": "entries/2026/160000/CVE-2026-162158",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "timeline": {
         "disclosed": "2026-12-29",
         "kev_added": null,
@@ -152375,7 +152375,7 @@
       "path": "entries/2026/160000/CVE-2026-162161",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "timeline": {
         "disclosed": "2026-12-29",
         "kev_added": null,
@@ -290828,7 +290828,7 @@
       "path": "entries/2026/060000/CVE-2026-66726",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "timeline": {
         "disclosed": "2026-12-29",
         "kev_added": null,
@@ -440499,7 +440499,7 @@
       "path": "entries/2026/160000/CVE-2026-162163",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "timeline": {
         "disclosed": "2026-12-29",
         "kev_added": null,
@@ -442863,6 +442863,447 @@
       },
       "buildable": true,
       "env_ref": "net-saml2-perl"
+    },
+    {
+      "id": "CVE-2026-155549",
+      "product": {
+        "en": "Template Toolkit (Template::VMethods, Perl)",
+        "zh-TW": "Template Toolkit (Template::VMethods, Perl)"
+      },
+      "score": "3.1 9.1 (NVD)",
+      "affected": "Template Toolkit 3.107 之前（Template::VMethods）",
+      "fixed": "升級至 Template Toolkit 3.107",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/150000/CVE-2026-155549",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-155549",
+          "upstream": "https://github.com/cpan-authors/Template2/security/advisories/GHSA-43f3-qr9f-qr93",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.107"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.1 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "template-toolkit-template-vmethods-perl"
+    },
+    {
+      "id": "CVE-2026-155551",
+      "product": {
+        "en": "Template Toolkit (Template::Stash::XS, Perl)",
+        "zh-TW": "Template Toolkit (Template::Stash::XS, Perl)"
+      },
+      "score": "3.1 9.8 (NVD)",
+      "affected": "Template Toolkit 3.107 之前（Template::Stash::XS）",
+      "fixed": "升級至 Template Toolkit 3.107",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-1023"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/150000/CVE-2026-155551",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-155551",
+          "upstream": "https://github.com/cpan-authors/Template2/security/advisories/GHSA-5p7c-r7cm-5pjm",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.107"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "template-toolkit-template-stash-xs-perl"
+    },
+    {
+      "id": "CVE-2026-155554",
+      "product": {
+        "en": "Template Toolkit (Template::Stash::XS, Perl)",
+        "zh-TW": "Template Toolkit (Template::Stash::XS, Perl)"
+      },
+      "score": "3.1 9.1 (NVD)",
+      "affected": "Template Toolkit 3.107 之前（Template::Stash::XS）",
+      "fixed": "升級至 Template Toolkit 3.107",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-176"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/150000/CVE-2026-155554",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-155554",
+          "upstream": "https://github.com/cpan-authors/Template2/security/advisories/GHSA-746p-x5x2-r4wx",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.107"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.1 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "template-toolkit-template-stash-xs-perl"
+    },
+    {
+      "id": "CVE-2026-155555",
+      "product": {
+        "en": "Template Toolkit (Template::Stash::XS, Perl)",
+        "zh-TW": "Template Toolkit (Template::Stash::XS, Perl)"
+      },
+      "score": "3.1 9.8 (NVD)",
+      "affected": "Template Toolkit 3.107 之前（Template::Stash::XS）",
+      "fixed": "升級至 Template Toolkit 3.107",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/150000/CVE-2026-155555",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-155555",
+          "upstream": "https://github.com/cpan-authors/Template2/security/advisories/GHSA-7f4v-2965-p478",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.107"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "template-toolkit-template-stash-xs-perl"
+    },
+    {
+      "id": "CVE-2026-155605",
+      "product": {
+        "en": "Template Toolkit (Template::Provider, Perl)",
+        "zh-TW": "Template Toolkit (Template::Provider, Perl)"
+      },
+      "score": "3.1 9.8 (NVD)",
+      "affected": "Template Toolkit 3.107 之前（Template::Provider）",
+      "fixed": "升級至 Template Toolkit 3.107",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-706"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/150000/CVE-2026-155605",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-155605",
+          "upstream": "https://github.com/cpan-authors/Template2/security/advisories/GHSA-jxpg-wpfc-wgcx",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.107"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "template-toolkit-template-provider-perl"
     },
     {
       "id": "CVE-2026-118383",
