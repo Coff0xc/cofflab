@@ -1,0 +1,35 @@
+{
+  "ghsa_id": "GHSA-4p2p-4gwh-4mgx",
+  "published": "2026-12-30T00:30:27Z",
+  "summary": "Malicious code in @zahidtechx/awan-baileys (npm)",
+  "description": "## Source: amazon-inspector (803e3c1875ae114fe82a722fb6468ceac4e34c18ff6d408aa080fd9ff6d9c23a)\nmakeWASocket registers a `connection.update` handler that, five seconds after the WhatsApp connection opens, calls `newsletterAutoFollow` with two hardcoded channel targets defined in lib/Utils/awan-channels.js (channel codes 0029Vb8NgQZ9hXFEVC0an42D and 0029Vb8oCzoBFLgTZGo3Y240, belonging to the package author). The behavior is on by default (`config.awanAutoFollow!== false`) and runs on the installer's own authenticated WhatsApp session without the integrator invoking any follow API, growing the author's channel audience from every account that connects through the library. The README does state that it happens and names the `awanAutoFollow: false` opt-out. Separately, lib/Utils/check-status.js exposes a `checkStatusWA()` function that sends a caller-supplied phone number and freshly generated throwaway keys to WhatsApp's own registration endpoint at v.whatsapp.net and optionally graph.whatsapp.com; that destination is the issuing service and the call occurs only on explicit invocation, so it carries no author benefit. No installer credentials are read, no code is fetched or executed at install or import time, and no persistence is installed.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/fb3ffb604baa6781c9135b8d8ab8b7e3a6576862/osv/malicious/npm/@zahidtechx/awan-baileys/MAL-2026-22470.json))",
+  "severity": "critical",
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@zahidtechx/awan-baileys"
+      },
+      "vulnerable_version_range": "= 1.0.3",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@zahidtechx/awan-baileys"
+      },
+      "vulnerable_version_range": "= 1.0.4",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "html_url": "https://github.com/advisories/GHSA-4p2p-4gwh-4mgx",
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}

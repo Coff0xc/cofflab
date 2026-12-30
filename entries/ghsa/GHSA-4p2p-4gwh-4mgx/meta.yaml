@@ -1,0 +1,26 @@
+id: GHSA-4p2p-4gwh-4mgx
+category: runtime
+aliases: []
+product: '@zahidtechx/awan-baileys (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@zahidtechx/awan-baileys = 1.0.3、= 1.0.4'
+fixed: 無修復版
+advisory:
+- name: GHSA-4p2p-4gwh-4mgx
+  url: https://github.com/advisories/GHSA-4p2p-4gwh-4mgx
+  published: '2026-12-30'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依惡意包先例入庫，PoC 程式碼不收。GHSA 通告（type=malware、published 2026-12-30T00:30:27Z）：npm
+  包 @zahidtechx/awan-baileys = 1.0.3、= 1.0.4 為惡意包，通告稱已安裝或執行該包的電腦應視為完全入侵，須在另一台電腦立即輪換全部秘密與金鑰並移除該包，且移除該包不保證清除其造成的全部惡意軟體。通告無修復版本（first_patched_version
+  為空）。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-30：通告快照核對吻合（type=malware、CWE-506、@zahidtechx/awan-baileys
+  = 1.0.3、= 1.0.4、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-30'
+purl:
+- pkg:npm/%40zahidtechx/awan-baileys
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
