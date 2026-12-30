@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 4946 entries, 5037 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 4947 entries, 5038 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9488,6 +9488,9 @@ CVE-2026-160912
 CVE-2026-160913
   sources/rdiffweb-fstat-symlink-following-160913  license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-160913
+CVE-2026-160917
+  sources/oss-security-advisory-160917  license unknown
+                                http://www.openwall.com/lists/oss-security/2026/12/29/2
 CVE-2026-160920
   sources/xwiki-oidc-consent-delete-idor-160920  license unknown
                                 https://github.com/xwiki-contrib/oidc/security/advisories/GHSA-68p4-rrp5-fx55

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1573)
+# Runtime / Framework / Browser (1574)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1573)
+### Runtime / Framework / Browser (1574)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1579,3 +1579,4 @@
 | [GHSA-j547-gv39-c4mj](../entries/ghsa/GHSA-j547-gv39-c4mj) 🦠 📄 | opnqxxxxq (npm) | unknown | opnqxxxxq >= 0 | 無修復版 |
 | [GHSA-qq3g-7pxm-qv7x](../entries/ghsa/GHSA-qq3g-7pxm-qv7x) 🦠 📄 | @rosyn/whats (npm) | unknown | @rosyn/whats = 0.1.10 | 無修復版 |
 | [GHSA-w9w8-r886-xm46](../entries/ghsa/GHSA-w9w8-r886-xm46) 🦠 📄 | npmkoopxxx (npm) | unknown | npmkoopxxx >= 0 | 無修復版 |
+| [CVE-2026-160917](../entries/2026/160000/CVE-2026-160917) 📄 | Net::SAML2 (Perl) | 3.1 9.8 (NVD) | Net::SAML2 0.86 至 0.91 之前（Response 部分加密且呼叫設有 key_file 時） | 升級至 Net::SAML2 0.91 |
