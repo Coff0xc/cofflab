@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-c378-8ppx-f5f6",
+  "published": "2026-12-30T15:39:33Z",
+  "summary": "Malware in @lendtod/baileys",
+  "cwe": [
+    "CWE-506"
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@lendtod/baileys"
+      },
+      "vulnerable_version_range": ">= 0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-c378-8ppx-f5f6"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
