@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1627）
+# 運行環境 / 框架 / 瀏覽器（1634）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1627)
+### 運行環境 / 框架 / 瀏覽器 (1634)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1633,3 +1633,10 @@
 | [CVE-2026-162455](../entries/2026/160000/CVE-2026-162455) 📄 | Passenger | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Passenger 0.4.0 至 0.5.11 之前版本 | 升級至 0.5.11 |
 | [CVE-2026-162456](../entries/2026/160000/CVE-2026-162456) 📄 | Zaneris Passenger | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Passenger 0.4.0 至 0.5.11 之前版本 | 升級至 0.5.11 |
 | [GHSA-4396-w8g5-mwpg](../entries/ghsa/GHSA-4396-w8g5-mwpg) 🦠 📄 | neofetch (PyPI) | unknown | neofetch = 0.1.8 | 無修復版 |
+| [CVE-2026-113637](../entries/2026/110000/CVE-2026-113637) 📄 | Convertigo Server | 3.1 8.8 (Orange Cyberdefense); 4.0 8.7 (Orange Cyberdefense) | Convertigo Server 6.0.0 至 8.4.3（8.3 分支 8.3.13 及之前） | 升至 8.4.4（8.3 分支 8.3.14） |
+| [CVE-2026-113640](../entries/2026/110000/CVE-2026-113640) 📄 | Convertigo Server | 4.0 8.7 (Orange Cyberdefense); 3.1 7.5 (Orange Cyberdefense) | Convertigo Server 6.0.0 至 8.4.3（8.3 分支 8.3.13 及之前） | 升至 8.4.4（8.3 分支 8.3.14） |
+| [CVE-2026-89220](../entries/2026/080000/CVE-2026-89220) 📄 | Convertigo Server | 4.0 8.7 (Orange Cyberdefense); 3.1 7.5 (Orange Cyberdefense) | Convertigo Server 6.0.0 至 8.4.3（8.3 分支 8.3.13 及之前） | 升至 8.4.4（8.3 分支 8.3.14） |
+| [GHSA-974c-x9c9-q2qx](../entries/ghsa/GHSA-974c-x9c9-q2qx) 🦠 📄 | amber-otter-helper.remote (npm) | unknown | amber-otter-helper.remote >= 0 | 無修復版 |
+| [GHSA-r7q4-f7pp-jgwp](../entries/ghsa/GHSA-r7q4-f7pp-jgwp) 🦠 📄 | quiet-pine-helper (npm) | unknown | quiet-pine-helper >= 0 | 無修復版 |
+| [GHSA-v9w8-5r5m-3hmc](../entries/ghsa/GHSA-v9w8-5r5m-3hmc) 🦠 📄 | quiet-pine-helper.remote (npm) | unknown | quiet-pine-helper.remote >= 0 | 無修復版 |
+| [GHSA-vcr7-9m4q-fhcv](../entries/ghsa/GHSA-vcr7-9m4q-fhcv) 🦠 📄 | amber-otter-helper (npm) | unknown | amber-otter-helper >= 0 | 無修復版 |

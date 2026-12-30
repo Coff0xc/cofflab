@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5049 entries, 5141 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5066 entries, 5158 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -5453,6 +5453,12 @@ CVE-2026-113588
 CVE-2026-113590
   sources/certpl-advisory-113590  license unknown
                                 https://cert.pl/en/posts/2026/12/CVE-2026-113586
+CVE-2026-113637
+  sources/orange-cyberdefense-advisory-113637  license unknown
+                                https://advisories.orangecyberdefense.com/advisories/174
+CVE-2026-113640
+  sources/orange-cyberdefense-advisory-113640  license unknown
+                                https://advisories.orangecyberdefense.com/advisories/177
 CVE-2026-113774
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -8189,6 +8195,12 @@ CVE-2026-147482
 CVE-2026-147484
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/Finsys/dockhand/security-advisories/GHSA-jg6j-7fgr-6jm7
+CVE-2026-147485
+  sources/orange-cyberdefense-advisory-147485  license unknown
+                                https://advisories.orangecyberdefense.com/advisories/179
+CVE-2026-147486
+  sources/orange-cyberdefense-advisory-147486  license unknown
+                                https://advisories.orangecyberdefense.com/advisories/180
 CVE-2026-147577
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-x8ww-qjvr-29h7
@@ -9142,6 +9154,9 @@ CVE-2026-158271
 CVE-2026-158422
   sources/tp-link-deco-w8100-ipv6-firewall-command-injection-158422  license unknown
                                 https://www.tp-link.com/us/support/faq/5453/
+CVE-2026-158489
+  sources/patchstack-advisory-158489  license unknown
+                                https://patchstack.com/database/wordpress/plugin/9map-map-multi-locations/vulnerability/wordpress-9map-plugin-1-0-8-php-object-injection-vulnerability?_s_id=cve
 CVE-2026-158502
   sources/patchstack-advisory-158502  license unknown
                                 https://patchstack.com/database/wordpress/plugin/pepro-ultimate-invoice/vulnerability/wordpress-peprodev-ultimate-invoice-plugin-3-2-56-php-object-injection-vulnerability?_s_id=cve
@@ -9235,21 +9250,36 @@ CVE-2026-15969
 CVE-2026-159708
   sources/nvd-record-159708     license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-159708
+CVE-2026-159720
+  sources/patchstack-advisory-159720  license unknown
+                                https://patchstack.com/database/wordpress/plugin/ag-custom-admin/vulnerability/wordpress-absolutely-glamorous-custom-admin-plugin-7-2-9-cross-site-request-forgery-csrf-vulnerability?_s_id=cve
 CVE-2026-159722
   sources/patchstack-advisory-159722  license unknown
                                 https://patchstack.com/database/wordpress/plugin/hungarian-pickup-points-for-woocommerce/vulnerability/wordpress-csomagpontok-es-szallitasi-cimkek-woocommerce-hez-plugin-4-3-5-php-object-injection-vulnerability?_s_id=cve
 CVE-2026-159725
   sources/patchstack-advisory-159725  license unknown
                                 https://patchstack.com/database/wordpress/plugin/groundhogg/vulnerability/wordpress-groundhogg-plugin-4-14-3-sql-injection-vulnerability?_s_id=cve
+CVE-2026-159729
+  sources/patchstack-advisory-159729  license unknown
+                                https://patchstack.com/database/wordpress/plugin/gamipress/vulnerability/wordpress-gamipress-plugin-8-2-8-php-object-injection-vulnerability?_s_id=cve
+CVE-2026-159730
+  sources/patchstack-advisory-159730  license unknown
+                                https://patchstack.com/database/wordpress/plugin/automatorwp/vulnerability/wordpress-automatorwp-plugin-6-1-7-php-object-injection-vulnerability?_s_id=cve
 CVE-2026-159735
   sources/patchstack-advisory-159735  license unknown
                                 https://patchstack.com/database/wordpress/plugin/directorypress/vulnerability/wordpress-directorypress-plugin-3-7-1-sql-injection-vulnerability?_s_id=cve
+CVE-2026-159746
+  sources/patchstack-advisory-159746  license unknown
+                                https://patchstack.com/database/wordpress/plugin/wp-mailster/vulnerability/wordpress-wp-mailster-plugin-1-9-2-0-sql-injection-vulnerability?_s_id=cve
 CVE-2026-159748
   sources/patchstack-advisory-159748  license unknown
                                 https://patchstack.com/database/wordpress/plugin/locatoraid/vulnerability/wordpress-locatoraid-store-locator-plugin-3-9-77-sql-injection-vulnerability?_s_id=cve
 CVE-2026-159752
   sources/patchstack-advisory-159752  license unknown
                                 https://patchstack.com/database/wordpress/theme/parabola/vulnerability/wordpress-parabola-theme-2-4-3-sql-injection-vulnerability?_s_id=cve
+CVE-2026-159755
+  sources/patchstack-advisory-159755  license unknown
+                                https://patchstack.com/database/wordpress/plugin/salon-booking-system/vulnerability/wordpress-salon-booking-system-plugin-10-33-2-privilege-escalation-vulnerability?_s_id=cve
 CVE-2026-15976
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-f4vj-wx52-xw47
@@ -9262,6 +9292,9 @@ CVE-2026-159840
 CVE-2026-159891
   sources/patchstack-advisory-159891  license unknown
                                 https://patchstack.com/database/wordpress/plugin/smart-manager-for-wp-e-commerce/vulnerability/wordpress-smart-manager-plugin-9-5-0-sql-injection-vulnerability?_s_id=cve
+CVE-2026-160019
+  sources/patchstack-advisory-160019  license unknown
+                                https://patchstack.com/database/wordpress/plugin/woocommerce-pdf-invoices/vulnerability/wordpress-invoices-for-woocommerce-plugin-3-2-1-php-object-injection-vulnerability?_s_id=cve
 CVE-2026-160086
   sources/authentik-nginx-forward-auth-path-normalization-bypass  license unknown
                                 https://github.com/goauthentik/authentik/security/advisories/GHSA-55mc-jpww-xm3p
@@ -10030,6 +10063,9 @@ CVE-2026-162369
 CVE-2026-162399
   sources/redhat-advisory-162399  license unknown
                                 https://access.redhat.com/security/cve/CVE-2026-162399
+CVE-2026-162418
+  sources/cert-in-advisory-162418  license unknown
+                                https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0638
 CVE-2026-162428
   sources/vulncheck-advisory-162428  license unknown
                                 https://www.vulncheck.com/advisories/mission-control-before-3.0.0-missing-authorization-via-agent-scoped-api-keys
@@ -12163,6 +12199,9 @@ CVE-2026-89095
 CVE-2026-89170
   sources/nokia-advisory-89170  license unknown
                                 https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-89170/
+CVE-2026-89220
+  sources/orange-cyberdefense-advisory-89220  license unknown
+                                https://advisories.orangecyberdefense.com/advisories/173
 CVE-2026-89435
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-89435
@@ -13697,6 +13736,9 @@ GHSA-966c-2xp8-w984
 GHSA-96h6-877q-32wv
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-96h6-877q-32wv
+GHSA-974c-x9c9-q2qx
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-974c-x9c9-q2qx
 GHSA-974j-w63w-4x45
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-974j-w63w-4x45
@@ -14828,6 +14870,9 @@ GHSA-r7jc-4vrw-rj3g
 GHSA-r7p3-62ff-cjv8
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-r7p3-62ff-cjv8
+GHSA-r7q4-f7pp-jgwp
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-r7q4-f7pp-jgwp
 GHSA-r7w7-6qc2-5rw4
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-r7w7-6qc2-5rw4
@@ -14990,9 +15035,15 @@ GHSA-v8r7-j9cp-3395
 GHSA-v8v7-hj9p-p5vr
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-v8v7-hj9p-p5vr
+GHSA-v9w8-5r5m-3hmc
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-v9w8-5r5m-3hmc
 GHSA-vcgj-j2wm-q6x7
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-vcgj-j2wm-q6x7
+GHSA-vcr7-9m4q-fhcv
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-vcr7-9m4q-fhcv
 GHSA-vg6f-4w53-vjq6
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-vg6f-4w53-vjq6

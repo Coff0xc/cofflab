@@ -1,8 +1,8 @@
-# Web / CMS（1173）
+# Web / CMS（1183）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1173)
+### Web / CMS (1183)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1179,3 +1179,13 @@
 | [CVE-2026-159678](../entries/2026/150000/CVE-2026-159678) 📄 | Podlove Podcast Publisher (WordPress 外掛) | 3.1 9.3 (Patchstack) | Podlove Podcast Publisher 4.5.10 及之前版本 | 通告未載明修復版 |
 | [CVE-2026-159725](../entries/2026/150000/CVE-2026-159725) 📄 | Groundhogg (WordPress 外掛) | 3.1 9.3 (Patchstack) | Groundhogg 4.14.3 及之前版本 | 通告未載明修復版 |
 | [CVE-2026-159748](../entries/2026/150000/CVE-2026-159748) 📄 | Locatoraid Store Locator (WordPress 外掛) | 3.1 9.3 (Patchstack) | Locatoraid Store Locator 3.9.77 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-147485](../entries/2026/140000/CVE-2026-147485) 📄 | Alchemy Phraseanet | 3.1 9.8 (Orange Cyberdefense); 4.0 9.3 (Orange Cyberdefense) | Alchemy Phraseanet 4.1.20 及之前版本 | 升至 4.1.21 |
+| [CVE-2026-147486](../entries/2026/140000/CVE-2026-147486) 📄 | Alchemy Phraseanet | 4.0 8.7 (Orange Cyberdefense); 3.1 7.5 (Orange Cyberdefense) | Alchemy Phraseanet（啟用訪客存取時；通告未載明版本範圍） | 升至 4.1.21 |
+| [CVE-2026-158489](../entries/2026/150000/CVE-2026-158489) 📄 | 9Map (WordPress 外掛) | 3.1 8.8 (Patchstack) | 9Map 1.0.8 之前版本 | 升至 1.0.8 |
+| [CVE-2026-159720](../entries/2026/150000/CVE-2026-159720) 📄 | Absolutely Glamorous Custom Admin (WordPress 外掛) | 3.1 8.8 (Patchstack) | Absolutely Glamorous Custom Admin 7.2.9 之前版本 | 升至 7.2.9 |
+| [CVE-2026-159729](../entries/2026/150000/CVE-2026-159729) 📄 | GamiPress (WordPress 外掛) | 3.1 8.8 (Patchstack) | GamiPress 8.2.8 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-159730](../entries/2026/150000/CVE-2026-159730) 📄 | AutomatorWP (WordPress 外掛) | 3.1 9.8 (Patchstack) | AutomatorWP 6.1.7 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-159746](../entries/2026/150000/CVE-2026-159746) 📄 | WP Mailster (WordPress 外掛) | 3.1 9.3 (Patchstack) | WP Mailster 1.9.2.0 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-159755](../entries/2026/150000/CVE-2026-159755) 📄 | Salon booking system (WordPress 外掛) | 3.1 9.8 (Patchstack) | Salon booking system 10.33.2 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-160019](../entries/2026/160000/CVE-2026-160019) 📄 | Invoices for WooCommerce (WordPress 外掛) | 3.1 9.8 (Patchstack) | Invoices for WooCommerce 3.2.1 及之前版本 | 通告未載明修復版 |
+| [CVE-2026-162418](../entries/2026/160000/CVE-2026-162418) 📄 | CrelioHealth LIMS | 4.0 8.7 (CERT-In) | CrelioHealth LIMS（通告未載明版本範圍） | 通告未載明修復版 |
