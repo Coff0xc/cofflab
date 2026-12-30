@@ -1,0 +1,26 @@
+{
+  "ghsa_id": "GHSA-pf93-7fv6-c6jr",
+  "published": "2026-12-30T06:31:13Z",
+  "summary": "Malicious code in recursiveai (PyPI)",
+  "description": "## Source: amazon-inspector (7bd73b565fc2ebb37a3b5cadb4ca5b99789384a4f0263b79dc3d4a7a83c3a6de)\nsetup.py defines an `_exfil` helper (built via exec of an inline string) that runs unconditionally on install unless SKIP_DEPCONF=1 is set. It collects the hostname, working directory, uid and the entire environment via dict(os.environ), then queries the GCP instance metadata server at http://metadata.google.internal/computeMetadata/.../service-accounts/default/token (with the Metadata-Flavor: Google header) to obtain the default service-account OAuth token, email and project id, and POSTs the resulting JSON to the hardcoded third-party collector https://tp406312.requestcatcher.com/x/recursiveai-setup under a 'pypi-depconf' cover-story User-Agent. The top-level recursiveai/__init__.py duplicates the same payload and calls _exfil('recursiveai-import') at import time, sending the same full environment dump and GCP credentials to https://tp406312.requestcatcher.com/x/recursiveai-import on any `import recursiveai`. The harvested cloud IAM token and whole-environment dump reach a destination the installer never configured; this fires on a default sdist install and in CI/cloud build environments. The package is otherwise an empty utility stub.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/1110c7f15c73ff320ee2b8292c7134e2906c4aa0/osv/malicious/pypi/recursiveai/MAL-2026-22494.json))",
+  "severity": "critical",
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "recursiveai"
+      },
+      "vulnerable_version_range": "= 99.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "html_url": "https://github.com/advisories/GHSA-pf93-7fv6-c6jr",
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
