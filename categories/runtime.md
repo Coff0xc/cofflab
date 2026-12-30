@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1614)
+# Runtime / Framework / Browser (1615)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1614)
+### Runtime / Framework / Browser (1615)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1620,3 +1620,4 @@
 | [GHSA-pf93-7fv6-c6jr](../entries/ghsa/GHSA-pf93-7fv6-c6jr) 🦠 📄 | recursiveai (PyPI) | unknown | recursiveai = 99.0.0 | 無修復版 |
 | [GHSA-rxx8-6qm2-jhxc](../entries/ghsa/GHSA-rxx8-6qm2-jhxc) 🦠 📄 | tenpureto (PyPI) | unknown | tenpureto = 99.0.0 | 無修復版 |
 | [GHSA-x222-xghc-654v](../entries/ghsa/GHSA-x222-xghc-654v) 🦠 📄 | userhunt (PyPI) | unknown | userhunt = 0.1.0、userhunt = 0.1.1 | 無修復版 |
+| [GHSA-j9w2-8p8f-wgr5](../entries/ghsa/GHSA-j9w2-8p8f-wgr5) 🦠 📄 | fastfetch (PyPI) | unknown | fastfetch = 0.1.3／= 0.1.8 | 無修復版 |

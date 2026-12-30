@@ -1,8 +1,8 @@
-# Network & Security (1171)
+# Network & Security (1174)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1171)
+### Network & Security (1174)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1177,3 +1177,6 @@
 | [CVE-2026-155693](../entries/2026/150000/CVE-2026-155693) 📄 | Meta proxygen | 3.1 9.8 (NVD) | proxygen v2026.12.28.00 之前 | 升級至 proxygen v2026.12.28.00 或更新版本 |
 | [CVE-2026-61395](../entries/2026/060000/CVE-2026-61395) 📄 | Nokia CMM | 3.1 9.8 (NVD) | CMM25.7.0.15／CMM26.7.0.4 之前 | 升級至 CMM25.7.0.15／CMM26.7.0.4 或更新版本 |
 | [CVE-2026-89170](../entries/2026/080000/CVE-2026-89170) 📄 | Nokia NCOM | 3.1 8.8 (NVD) | Nokia NCOM 24 FP3 | 依 Nokia 通告升級（修復版本通告未載明於 NVD 記錄） |
+| [CVE-2026-162355](../entries/2026/160000/CVE-2026-162355) 📄 | UniFi OS | 3.1 9.6 (Ubiquiti) | UniFi OS 6.1.12 及更早（Cloud Keys／Cloud Gateways／Dream Machines／Dream Routers／Dream Wall／Enterprise Firewalls／NVR／NAS）；Express 7 5.2.17 及更早；UniFi OS Server 6.0.24 及更早 | 升級至 UniFi OS 6.1.13（Express 7 升 5.2.18、UniFi OS Server 升 6.0.27） |
+| [CVE-2026-162356](../entries/2026/160000/CVE-2026-162356) 📄 | UniFi OS | 3.1 9.6 (Ubiquiti) | UniFi OS 6.1.12 及更早（Cloud Keys／Cloud Gateways／Dream Machines／Dream Routers／Dream Wall／Enterprise Firewalls／NVR／NAS）；Express 7 5.2.17 及更早；UniFi OS Server 6.0.24 及更早 | 升級至 UniFi OS 6.1.13（Express 7 升 5.2.18、UniFi OS Server 升 6.0.27） |
+| [CVE-2026-162357](../entries/2026/160000/CVE-2026-162357) 📄 | UniFi OS | 3.1 9.0 (Ubiquiti) | UniFi OS 6.1.12 及更早（Cloud Keys／Cloud Gateways／Dream Machines／Dream Routers／Dream Wall／Enterprise Firewalls／NVR／NAS）；Express 7 5.2.17 及更早；UniFi OS Server 6.0.24 及更早 | 升級至 UniFi OS 6.1.13（Express 7 升 5.2.18、UniFi OS Server 升 6.0.27） |

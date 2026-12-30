@@ -1,8 +1,8 @@
-# AI / LLM (265)
+# AI / LLM (267)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### AI / LLM (265)
+### AI / LLM (267)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -271,3 +271,5 @@
 | [CVE-2026-162158](../entries/2026/160000/CVE-2026-162158) 📄 | BentoML | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | BentoML 1.3.10 至 1.4.40 | 修復版未載明 |
 | [CVE-2026-162161](../entries/2026/160000/CVE-2026-162161) 📄 | RAGFlow | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | RAGFlow 0.26.2 至 0.27.3 之前與 1.0.0-rc1 至 1.0.0-rc3 之前 | 升級至 RAGFlow 0.27.3／1.0.0-rc3 |
 | [GHSA-mx29-vmmg-mmhj](../entries/ghsa/GHSA-mx29-vmmg-mmhj) 🦠 📄 | @ironwallet/mcp-server (npm) | unknown | @ironwallet/mcp-server = 1.3.2、@ironwallet/mcp-server = 1.3.1 | 無修復版 |
+| [CVE-2026-162368](../entries/2026/160000/CVE-2026-162368) 📄 | Mage AI | 4.0 8.6 (Tenable) | Mage AI（mage-ai）全部版本（平臺模式啟用時） | 通告發布時無修復版 |
+| [CVE-2026-162369](../entries/2026/160000/CVE-2026-162369) 📄 | Mage AI | 4.0 8.7 (Tenable) | Mage AI（mage-ai）全部版本 | 通告發布時無修復版 |
