@@ -1,0 +1,16 @@
+id: ghsa-advisory
+upstream: https://github.com/advisories/GHSA-6hq3-xr24-56q2
+commit: n/a
+content_sha256: 16039bd640e4c4c5a486d7b57a9a55643d44b98136a81036d1011d3b71a0e47b
+collected: '2026-12-30'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：通告／記錄快照載明影響版本與修復狀態，公開材料已靜態核實（見 meta.yaml notes）；已掃描常見密鑰格式，無命中；PoC 程式碼未收，未執行任何程式碼。 deps
+    checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; PoC code not included'
+dropped: []
+maturity: exploit-unverified
