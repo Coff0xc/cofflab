@@ -1,0 +1,18 @@
+{
+  "id": "GHSA-m9rm-6hf4-4rr2",
+  "type": "malware",
+  "published": "2026-12-30T18:41:05Z",
+  "package": {
+    "ecosystem": "npm",
+    "name": "user-journey-tracker"
+  },
+  "vulnerable_version_range": ">= 0",
+  "first_patched_version": null,
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-m9rm-6hf4-4rr2"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; PoC code not included."
+}
