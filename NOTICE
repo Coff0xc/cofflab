@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 4997 entries, 5088 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5006 entries, 5097 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -8564,6 +8564,9 @@ CVE-2026-152163
 CVE-2026-152164
   sources/rekon64-report        license unknown
                                 https://gist.github.com/ReKon64/58eb0043351183cb3c6fc5ca37a5725b
+CVE-2026-152376
+  sources/patchstack-advisory-152376  license unknown
+                                https://patchstack.com/database/wordpress/plugin/formenhancer/vulnerability/wordpress-form-enhancer-plugin-1-7-1-sql-injection-vulnerability?_s_id=cve
 CVE-2026-152603
   sources/h3rmesk1t-report      license unknown
                                 https://gist.github.com/H3rmesk1t/32e1127afb1d63cca71945c7fe98b853
@@ -9044,6 +9047,9 @@ CVE-2026-157027
 CVE-2026-157031
   sources/ghsa-advisory         license unknown
                                 https://github.com/joeferner/redis-commander/security/advisories/GHSA-ffqj-cp2f-gx9w
+CVE-2026-157129
+  sources/patchstack-advisory-157129  license unknown
+                                https://patchstack.com/database/wordpress/plugin/gutenverse/vulnerability/wordpress-gutenverse-plugin-4-2-6-sql-injection-vulnerability?_s_id=cve
 CVE-2026-157205
   sources/thinkm-miaps-directory-listing-157205  license unknown
                                 https://www.thinkm.co.kr/solutions
@@ -9179,18 +9185,36 @@ CVE-2026-159183
 CVE-2026-159194
   sources/codeberg-advisory     license unknown
                                 https://social.anoxinon.de/@Codeberg/117831508891479730
+CVE-2026-159298
+  sources/patchstack-advisory-159298  license unknown
+                                https://patchstack.com/database/wordpress/plugin/woo-product-feed-pro/vulnerability/wordpress-product-feed-pro-for-woocommerce-plugin-13-5-9-cross-site-request-forgery-csrf-vulnerability?_s_id=cve
 CVE-2026-159417
   sources/vulncheck-advisory-159417  license unknown
                                 https://www.vulncheck.com/advisories/convex-auth-before-0.0.99-account-takeover-via-phone-sign-in-provider
 CVE-2026-159421
   sources/vulncheck-advisory-159421  license unknown
                                 https://www.vulncheck.com/advisories/convex-auth-0.0.25-before-0.0.98-account-takeover-via-verification-code-brute-force
+CVE-2026-159673
+  sources/patchstack-advisory-159673  license unknown
+                                https://patchstack.com/database/wordpress/theme/tempera/vulnerability/wordpress-tempera-theme-1-8-4-sql-injection-vulnerability?_s_id=cve
+CVE-2026-159675
+  sources/patchstack-advisory-159675  license unknown
+                                https://patchstack.com/database/wordpress/theme/responsive/vulnerability/wordpress-responsive-theme-6-5-5-sql-injection-vulnerability?_s_id=cve
 CVE-2026-15969
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-fpcf-r8v9-57v9
 CVE-2026-159708
   sources/nvd-record-159708     license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-159708
+CVE-2026-159722
+  sources/patchstack-advisory-159722  license unknown
+                                https://patchstack.com/database/wordpress/plugin/hungarian-pickup-points-for-woocommerce/vulnerability/wordpress-csomagpontok-es-szallitasi-cimkek-woocommerce-hez-plugin-4-3-5-php-object-injection-vulnerability?_s_id=cve
+CVE-2026-159735
+  sources/patchstack-advisory-159735  license unknown
+                                https://patchstack.com/database/wordpress/plugin/directorypress/vulnerability/wordpress-directorypress-plugin-3-7-1-sql-injection-vulnerability?_s_id=cve
+CVE-2026-159752
+  sources/patchstack-advisory-159752  license unknown
+                                https://patchstack.com/database/wordpress/theme/parabola/vulnerability/wordpress-parabola-theme-2-4-3-sql-injection-vulnerability?_s_id=cve
 CVE-2026-15976
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-f4vj-wx52-xw47
@@ -9200,6 +9224,9 @@ CVE-2026-15978
 CVE-2026-159840
   sources/nvd-record-159840     license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-159840
+CVE-2026-159891
+  sources/patchstack-advisory-159891  license unknown
+                                https://patchstack.com/database/wordpress/plugin/smart-manager-for-wp-e-commerce/vulnerability/wordpress-smart-manager-plugin-9-5-0-sql-injection-vulnerability?_s_id=cve
 CVE-2026-160086
   sources/authentik-nginx-forward-auth-path-normalization-bypass  license unknown
                                 https://github.com/goauthentik/authentik/security/advisories/GHSA-55mc-jpww-xm3p

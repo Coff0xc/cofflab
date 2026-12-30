@@ -1,8 +1,8 @@
-# Web / CMS（1155）
+# Web / CMS（1164）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1155)
+### Web / CMS (1164)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1161,3 +1161,12 @@
 | [CVE-2023-54432](../entries/2023/050000/CVE-2023-54432) 📄 | PGYER CodeFever | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | PGYER CodeFever commit 21078db 之前 | commit 21078db（正式版號未載明） |
 | [CVE-2026-128840](../entries/2026/120000/CVE-2026-128840) 📄 | Apache Answer | 3.1 9.1 (NVD) | Apache Answer 2.0.3 及之前 | 升級至 Apache Answer 2.0.4 |
 | [CVE-2026-156475](../entries/2026/150000/CVE-2026-156475) 📄 | Apache Answer | 3.1 9.8 (NVD) | Apache Answer 2.0.3 及之前 | 升級至 Apache Answer 2.0.4 |
+| [CVE-2026-152376](../entries/2026/150000/CVE-2026-152376) 📄 | Form Enhancer (WordPress 外掛) | 3.1 8.5 (Patchstack) | Form Enhancer 1.7.1 之前版本 | 升級至 1.7.1 |
+| [CVE-2026-157129](../entries/2026/150000/CVE-2026-157129) 📄 | Gutenverse (WordPress 外掛) | 3.1 9.3 (Patchstack) | Gutenverse 至 4.2.6 版 | 通告未載明修復版 |
+| [CVE-2026-159298](../entries/2026/150000/CVE-2026-159298) 📄 | Product Feed PRO for WooCommerce (WordPress 外掛) | 3.1 8.8 (Patchstack) | Product Feed PRO for WooCommerce 至 13.5.9 版 | 通告未載明修復版 |
+| [CVE-2026-159673](../entries/2026/150000/CVE-2026-159673) 📄 | Tempera (WordPress 主題) | 3.1 9.3 (Patchstack) | Tempera 至 1.8.4 版 | 通告未載明修復版 |
+| [CVE-2026-159675](../entries/2026/150000/CVE-2026-159675) 📄 | Responsive (WordPress 主題) | 3.1 9.3 (Patchstack) | Responsive 至 6.5.5 版 | 通告未載明修復版 |
+| [CVE-2026-159722](../entries/2026/150000/CVE-2026-159722) 📄 | Csomagpontok és szállítási címkék WooCommerce-hez (WordPress 外掛) | 3.1 9.8 (Patchstack) | Csomagpontok és szállítási címkék WooCommerce-hez 至 4.3.5 版 | 通告未載明修復版 |
+| [CVE-2026-159735](../entries/2026/150000/CVE-2026-159735) 📄 | DirectoryPress (WordPress 外掛) | 3.1 9.3 (Patchstack) | DirectoryPress 至 3.7.1 版 | 通告未載明修復版 |
+| [CVE-2026-159752](../entries/2026/150000/CVE-2026-159752) 📄 | Parabola (WordPress 主題) | 3.1 9.3 (Patchstack) | Parabola 至 2.4.3 版 | 通告未載明修復版 |
+| [CVE-2026-159891](../entries/2026/150000/CVE-2026-159891) 📄 | Smart Manager (WordPress 外掛) | 3.1 8.5 (Patchstack) | Smart Manager 9.5.0 之前版本 | 升級至 9.5.0 |
