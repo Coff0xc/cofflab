@@ -1,0 +1,26 @@
+{
+  "ghsa_id": "GHSA-7mw9-pcgx-mcxp",
+  "published": "2026-12-30T00:30:26Z",
+  "summary": "Malicious code in user-profile-api-client (npm)",
+  "description": "## Source: amazon-inspector (e0d4e3579ebdf0716ad0d5fd17bc46761fae21f95bd445d2879634d40a7c458d)\nThe tarball contains only package.json and test.js. package.json declares \"main\": \"index.js\", but no index.js is shipped, so the package exposes no functional API and require() of it fails. The sole code is test.js, which performs a fetch to the hardcoded collector URL https://webhook.site/bd203ea9-dde6-4a1a-b931-fa0587227aff and logs the response body. No lifecycle hooks (preinstall/install/postinstall/prepare) are declared and no bin entry exists, so the request is not issued on npm install or on import; it fires only if test.js is executed directly. The request carries no harvested installer data - what reaches the collector is the fact of the callback plus the resolver/source IP of the host that ran it. This is the shape of a dependency-confusion or proof-of-concept canary rather than a working library: a generic-sounding name, no implementation, and a single out-of-band interaction endpoint as the only behavior.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/2842a356c3e28412bcdb7382cd661dd8ba5f15b9/osv/malicious/npm/user-profile-api-client/MAL-2026-22480.json))",
+  "severity": "critical",
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "user-profile-api-client"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "html_url": "https://github.com/advisories/GHSA-7mw9-pcgx-mcxp",
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
