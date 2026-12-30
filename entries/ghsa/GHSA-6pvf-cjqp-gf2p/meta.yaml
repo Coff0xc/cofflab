@@ -1,0 +1,25 @@
+id: GHSA-6pvf-cjqp-gf2p
+category: ai
+aliases: []
+product: rabby-mcp (PyPI)
+product_en: rabby-mcp (PyPI)
+product_zh_tw: rabby-mcp (PyPI)
+vendor: PyPI
+cwe:
+- CWE-506
+affected: rabby-mcp = 0.1.0
+fixed: 無修復版
+advisory:
+- name: GHSA-6pvf-cjqp-gf2p
+  url: https://github.com/advisories/GHSA-6pvf-cjqp-gf2p
+  published: '2026-12-30'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依惡意包先例入庫，PoC 程式碼不收。GHSA 通告（type=malware、published 2026-12-30T21:31:24Z）：PyPI 包 rabby-mcp = 0.1.0 為惡意包。sdist 內含 harvester，pip install 與 import 時皆執行；讀取加密錢包、SSH／AWS 等憑證與環境變數並外送至攻擊者控制的 ntfy.sh 通道，另有剪貼簿地址劫持與三平台開機持久化。通告無修復版本（first_patched_version 為空）。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-30：通告快照核對吻合（type=malware、CWE-506、rabby-mcp = 0.1.0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-30'
+purl:
+- pkg:pypi/rabby-mcp
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
