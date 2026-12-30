@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 4952 entries, 5043 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 4986 entries, 5077 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -5330,6 +5330,9 @@ CVE-2026-110186
 CVE-2026-110264
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-110264
+CVE-2026-110271
+  sources/metacpan-advisory-110271  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.51/changes
 CVE-2026-110355
   sources/rcesecurity-imperia-cms-ssti-advisory  license unknown
                                 https://www.rcesecurity.com/advisories/cve-2026-110355/
@@ -6260,6 +6263,9 @@ CVE-2026-128134
 CVE-2026-128138
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-128840
+  sources/apache-advisory-128840  license unknown
+                                https://lists.apache.org/thread.html/l1ovnt975m3ltkq8d0j7tvgqh0rbh6d4
 CVE-2026-128875
   sources/erlef-advisory        license unknown
                                 https://cna.erlef.org/cves/CVE-2026-128875.html
@@ -7042,6 +7048,9 @@ CVE-2026-135175
 CVE-2026-135208
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-135274
+  sources/apache-advisory-135274  license unknown
+                                https://lists.apache.org/thread.html/y69cdmo5xb1nbdsbjx22cfhqkx88gyv4
 CVE-2026-135279
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/fastify/fastify-express/security-advisories/GHSA-f9qf-hfc5-7xpj
@@ -7069,6 +7078,9 @@ CVE-2026-135429
 CVE-2026-135436
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-135460
+  sources/apache-advisory-135460  license unknown
+                                https://lists.apache.org/thread.html/849nlw2m21fvdp2nx3drn0218qygb599
 CVE-2026-135497
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-fv5g-499j-f55m
@@ -7153,6 +7165,9 @@ CVE-2026-136158
 CVE-2026-136240
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-136273
+  sources/metacpan-advisory-136273  license unknown
+                                https://metacpan.org/release/SRI/Mojolicious-9.54/changes
 CVE-2026-13637
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -7613,6 +7628,9 @@ CVE-2026-140888
 CVE-2026-140889
   sources/hcl-digital-experience-wcm-stored-xss-140889  license unknown
                                 https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0136116
+CVE-2026-141098
+  sources/apache-advisory-141098  license unknown
+                                https://lists.apache.org/thread/dzzxbjdo519y43vs8c38psnrho2w5bho
 CVE-2026-141110
   sources/dinosn-report         license unknown
                                 https://github.com/dinosn/CVE-2026-141110
@@ -8426,6 +8444,9 @@ CVE-2026-150804
 CVE-2026-151063
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/vladmandic/sdnext/security-advisories/GHSA-4jm9-cxc8-rx8r
+CVE-2026-151086
+  sources/apache-advisory-151086  license unknown
+                                https://lists.apache.org/thread.html/8q1ngctpm9wgx9f28tt6ntc805c5jp1v
 CVE-2026-151104
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-151104
@@ -8597,6 +8618,9 @@ CVE-2026-154160
 CVE-2026-154269
   sources/dinosn-poc            license unknown
                                 https://github.com/dinosn/CVE-2026-154269
+CVE-2026-154397
+  sources/apache-advisory-154397  license unknown
+                                https://lists.apache.org/thread.html/4g2c4d1v0y8pddh3vmctnzvmv71yk55y
 CVE-2026-154650
   sources/joomcoder-ghsa-3q68-fh9w-c9m9  license unknown
                                 https://github.com/JoomCoder-com/JoomCCK/security/advisories/GHSA-3q68-fh9w-c9m9
@@ -8660,30 +8684,93 @@ CVE-2026-155390
 CVE-2026-155441
   sources/mit-krb5-advisory     license unknown
                                 https://web.mit.edu/kerberos/krb5-1.22/krb5-1.22.5.html
+CVE-2026-155543
+  sources/ghsa-advisory-155543  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-2958-9jwr-62mw
+CVE-2026-155545
+  sources/ghsa-advisory-155545  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-2g93-wm27-9xh9
+CVE-2026-155547
+  sources/ghsa-advisory-155547  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-2vqr-wq3m-f39c
 CVE-2026-155549
   sources/ghsa-advisory-155549  license unknown
                                 https://github.com/cpan-authors/Template2/security/advisories/GHSA-43f3-qr9f-qr93
+CVE-2026-155550
+  sources/ghsa-advisory-155550  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-5f92-hvgr-6m4x
 CVE-2026-155551
   sources/ghsa-advisory-155551  license unknown
                                 https://github.com/cpan-authors/Template2/security/advisories/GHSA-5p7c-r7cm-5pjm
+CVE-2026-155553
+  sources/ghsa-advisory-155553  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-6r47-wc8g-3qjv
 CVE-2026-155554
   sources/ghsa-advisory-155554  license unknown
                                 https://github.com/cpan-authors/Template2/security/advisories/GHSA-746p-x5x2-r4wx
 CVE-2026-155555
   sources/ghsa-advisory-155555  license unknown
                                 https://github.com/cpan-authors/Template2/security/advisories/GHSA-7f4v-2965-p478
+CVE-2026-155556
+  sources/ghsa-advisory-155556  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-8373-2hvw-wg7w
+CVE-2026-155561
+  sources/ghsa-advisory-155561  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-c3mx-4mqr-v9w2
+CVE-2026-155563
+  sources/ghsa-advisory-155563  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-cjhm-389j-72rh
+CVE-2026-155567
+  sources/ghsa-advisory-155567  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-fmc3-frh9-p276
 CVE-2026-155580
   sources/joomla-advisory-155580  license unknown
                                 https://fabrikar.com/kunena/important-announcements/62-security-annoucement-fabrik-v4-7-11-v5-6-1
 CVE-2026-155583
   sources/joomla-advisory-155583  license unknown
                                 https://fabrikar.com/kunena/important-announcements/62-security-annoucement-fabrik-v4-7-11-v5-6-1
+CVE-2026-155601
+  sources/ghsa-advisory-155601  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-gc4q-76xh-8568
+CVE-2026-155603
+  sources/ghsa-advisory-155603  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-jj4c-pxm7-24cw
 CVE-2026-155605
   sources/ghsa-advisory-155605  license unknown
                                 https://github.com/cpan-authors/Template2/security/advisories/GHSA-jxpg-wpfc-wgcx
+CVE-2026-155606
+  sources/ghsa-advisory-155606  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-mjjc-rj22-3r9q
+CVE-2026-155610
+  sources/ghsa-advisory-155610  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-q69r-g675-m78m
+CVE-2026-155611
+  sources/ghsa-advisory-155611  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-q95v-7fh4-gwqc
+CVE-2026-155614
+  sources/ghsa-advisory-155614  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-r5r5-3w5x-x8vg
+CVE-2026-155615
+  sources/ghsa-advisory-155615  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-r776-vqq6-mhgc
+CVE-2026-155617
+  sources/ghsa-advisory-155617  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-wc32-rfvm-c9q9
+CVE-2026-155618
+  sources/ghsa-advisory-155618  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-wh88-w5gg-xhpj
 CVE-2026-155619
   sources/ghsa-advisory-155619  license unknown
                                 https://github.com/cpan-authors/Template2/security/advisories/GHSA-whhm-pm88-c24p
+CVE-2026-155623
+  sources/ghsa-advisory-155623  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-xh5m-3p64-h3rj
+CVE-2026-155624
+  sources/ghsa-advisory-155624  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-xj42-3qfr-f8v3
+CVE-2026-155693
+  sources/facebook-advisory-155693  license unknown
+                                https://www.facebook.com/security/advisories/cve-2026-155693
 CVE-2026-155815
   sources/teycir-mcp-python-interpreter-cve  license unknown
                                 https://github.com/yzfly/mcp-python-interpreter
@@ -8813,6 +8900,9 @@ CVE-2026-156441
 CVE-2026-156442
   sources/quantum-advisory      license unknown
                                 https://www.quantum.com/en/service-support/security-bulletins/
+CVE-2026-156475
+  sources/apache-advisory-156475  license unknown
+                                https://lists.apache.org/thread.html/m9sqodxs0bdbpjbhlnpqj05r3q3ot4zp
 CVE-2026-156489
   sources/advisory              license unknown
                                 https://github.com/pydantic/logfire/security/advisories/GHSA-rgqf-mf77-7rcf
@@ -9083,6 +9173,9 @@ CVE-2026-159152
 CVE-2026-159153
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-v5qq-wcp7-pcpj
+CVE-2026-159183
+  sources/metacpan-advisory-159183  license unknown
+                                https://metacpan.org/release/GETTY/SQL-Abstract-2.000004/changes
 CVE-2026-159194
   sources/codeberg-advisory     license unknown
                                 https://social.anoxinon.de/@Codeberg/117831508891479730
@@ -10803,6 +10896,9 @@ CVE-2026-60004
 CVE-2026-60137
   sources/sanwroot-wp2shell     MIT  Copyright (c) 2026 0xSha (https://0xsha.io)
                                 https://github.com/SanWRoot/wp2shell-LAB-POC
+CVE-2026-61395
+  sources/nokia-advisory-61395  license unknown
+                                https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-61395/
 CVE-2026-61500
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-xxrm-3f86-v97j
@@ -11906,6 +12002,9 @@ CVE-2026-89016
 CVE-2026-89095
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-89170
+  sources/nokia-advisory-89170  license unknown
+                                https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-89170/
 CVE-2026-89435
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-89435
@@ -12423,6 +12522,9 @@ CVE-2026-99362
 CVE-2026-99491
   sources/woshigenm-cve-2026-99491  GPL-2.0
                                 https://github.com/woshigenm/CVE-2026-99491
+CVE-2027-20602
+  sources/mediatek-advisory-20602  license unknown
+                                https://www.mediatek.com/product-security-bulletin/December-2026
 GHSA-22v3-c7vq-hxhc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-22v3-c7vq-hxhc

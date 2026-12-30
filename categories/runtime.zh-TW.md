@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1601）
+# 運行環境 / 框架 / 瀏覽器（1605）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1601)
+### 運行環境 / 框架 / 瀏覽器 (1605)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1607,3 +1607,7 @@
 | [CVE-2026-155611](../entries/2026/150000/CVE-2026-155611) 📄 | Template Toolkit (Template::VMethods, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::VMethods） | 升級至 Template Toolkit 3.107 |
 | [CVE-2026-155614](../entries/2026/150000/CVE-2026-155614) 📄 | Template Toolkit (Template::Filters, Perl) | 3.1 9.1 (NVD) | Template Toolkit 3.107 之前（Template::Filters） | 升級至 Template Toolkit 3.107 |
 | [CVE-2026-155617](../entries/2026/150000/CVE-2026-155617) 📄 | Template Toolkit (Template::Plugin::Dumper, Perl) | 3.1 9.8 (NVD) | Template Toolkit 3.107 之前（Template::Plugin::Dumper） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155615](../entries/2026/150000/CVE-2026-155615) 📄 | Template Toolkit (Template::Stash, Perl) | 3.1 8.8 (NVD) | Template Toolkit 3.107 之前 | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155618](../entries/2026/150000/CVE-2026-155618) 📄 | Template Toolkit (Template::Stash::Context, Perl) | 3.1 8.8 (NVD) | Template Toolkit 3.107 之前 | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155623](../entries/2026/150000/CVE-2026-155623) 📄 | Template Toolkit (Template::Directive, Perl) | 3.1 8.8 (NVD) | Template Toolkit 3.107 之前 | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-155624](../entries/2026/150000/CVE-2026-155624) 📄 | Template Toolkit (Template::Plugin::Filter, Perl) | 3.1 8.8 (NVD) | Template Toolkit 3.107 之前 | 升級至 Template Toolkit 3.107 |
