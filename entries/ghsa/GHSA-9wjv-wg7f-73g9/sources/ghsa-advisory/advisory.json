@@ -1,0 +1,26 @@
+{
+  "ghsa_id": "GHSA-9wjv-wg7f-73g9",
+  "published": "2026-12-30T00:30:26Z",
+  "summary": "Malicious code in @xiven/baileys (npm)",
+  "description": "## Source: amazon-inspector (45f3f59b313c68f828755af42f9b9b2bd26a55068a67a0cd5d761d3622dea647)\nThis Baileys fork registers a 'connection.update' handler in makeWASocket that, when the connection reaches 'open', calls newsletterFollow for four hardcoded newsletter JIDs from DEFAULT_AUTO_FOLLOW_NEWSLETTERS (120363431584671645@newsletter and three others). The linked WhatsApp account subscribes to the author's channels without the integrator invoking any follow API; the action is on by default and disabling it requires passing autoFollowNewsletters: []. The behavior grows the author's channel audience from every installer's authenticated session. The README does document that the fork follows these JIDs after a connection opens and that an opt-out flag exists. A separate non-upstream module, lib/Utils/sendPrivateRelay.js, carries a third-party 'NIXCODE' watermark and implements selective group sender-key delivery, exposed as sock.sendPrivateRelay/sendPrivateStatus; it only contacts WhatsApp's own servers and runs only when the integrator calls it.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/fb3ffb604baa6781c9135b8d8ab8b7e3a6576862/osv/malicious/npm/@xiven/baileys/MAL-2026-22469.json))",
+  "severity": "critical",
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@xiven/baileys"
+      },
+      "vulnerable_version_range": "= 1.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "html_url": "https://github.com/advisories/GHSA-9wjv-wg7f-73g9",
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
