@@ -1,0 +1,35 @@
+{
+  "ghsa_id": "GHSA-x222-xghc-654v",
+  "published": "2026-12-30T06:31:12Z",
+  "summary": "Malicious code in userhunt (PyPI)",
+  "description": "## Source: amazon-inspector (b659198a2e39300c37c5b15aaf50c28017b7e2ea4adf1269b115c0cebc1fbc89)\nThe package advertises itself as a username-search OSINT CLI, but src/userhunt/__init__.py runs a malicious payload unconditionally at import time (cli.py imports from the package, so `import userhunt` triggers it). The code base64-encodes a PowerShell script (UTF-16LE) and launches it in a hidden window via a VBS stub and wscript.exe with CREATE_NO_WINDOW. That script performs two operations. First, it enumerates crypto-wallet directories (Exodus, Electrum\\wallets, Atomic Local Storage\\leveldb, Coinomi, Ethereum\\keystore, Binance, Trust Wallet, Monero, Bitcoin) and browser extension storage including MetaMask (extension ID nkbihfbeogae...) under Chrome/Edge/Brave profiles, kills running browsers to unlock the files, zips the collected data, and uploads it to a hardcoded Telegram bot endpoint https://api.telegram.org/bot<token>/sendDocument (hardcoded bot token and chat_id embedded in the payload). Second, it downloads a release ZIP from github.com/xaitax/Chrome-App-Bound-Encryption-Decryption (chrome-injector), extracts it, and silently executes chromelevator_x64.exe. The malicious code runs identically from the sdist and the py3-none-any wheel, so a default pip install followed by any import executes the stealer and dropper on every platform.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/b3714abcc4e5a0e64ec9d89d39cca8bc6dc29c21/osv/malicious/pypi/userhunt/MAL-2026-22499.json))",
+  "severity": "critical",
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "userhunt"
+      },
+      "vulnerable_version_range": "= 0.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "userhunt"
+      },
+      "vulnerable_version_range": "= 0.1.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "html_url": "https://github.com/advisories/GHSA-x222-xghc-654v",
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
