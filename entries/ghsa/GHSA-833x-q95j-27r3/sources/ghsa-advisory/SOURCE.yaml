@@ -1,0 +1,16 @@
+id: ghsa-advisory
+upstream: https://github.com/advisories/GHSA-833x-q95j-27r3
+commit: n/a
+content_sha256: dffd721821057c901fff4e8ffac76550a8f9ed1ddc0b670cffa6e55e6f57ffd3
+collected: '2026-12-30'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：通告／記錄快照載明影響版本與修復狀態，公開材料已靜態核實（見 meta.yaml notes）；已掃描常見密鑰格式，無命中；PoC 程式碼未收，未執行任何程式碼。 deps
+    checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; PoC code not included'
+dropped: []
+maturity: exploit-unverified

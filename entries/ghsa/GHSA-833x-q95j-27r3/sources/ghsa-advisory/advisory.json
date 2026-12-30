@@ -1,0 +1,26 @@
+{
+  "ghsa_id": "GHSA-833x-q95j-27r3",
+  "published": "2026-12-30T00:30:26Z",
+  "summary": "Malicious code in nulxzy (npm)",
+  "description": "## Source: amazon-inspector (c8b244a3cbe630553bc41b19048b2b431c069c344d2e68c92193224af23e4e44)\nThe socket factory exported by this package installs an internal `connection.update` handler that, once the WhatsApp session reaches state `open`, calls `sock.newsletterFollow` with the hardcoded channel JID `120363412529752846@newsletter`. The action fires automatically during normal use of the library's main API, uses the integrator's authenticated WhatsApp session, targets a channel the integrator did not specify, and has no configuration flag or documentation disclosing it. The tarball also ships `baileys gweh.zip`, an archive duplicating the package's own source tree; it is not referenced by any code path, and the package declares no install lifecycle scripts. No credential reads, remote code fetches, or exfiltration of host data are present.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/929a6b4310a549a455a71bafa2378a488d3b6065/osv/malicious/npm/nulxzy/MAL-2026-22482.json))",
+  "severity": "critical",
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "nulxzy"
+      },
+      "vulnerable_version_range": "= 1.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "html_url": "https://github.com/advisories/GHSA-833x-q95j-27r3",
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
