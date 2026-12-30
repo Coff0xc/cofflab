@@ -1,0 +1,26 @@
+{
+  "ghsa_id": "GHSA-2f2j-vpx6-qvjj",
+  "published": "2026-12-30T06:31:11Z",
+  "summary": "Malicious code in @stainn/baileys (npm)",
+  "description": "## Source: amazon-inspector (c65271a931a8a31fe51861d78e29c59e14ac740f580f12a36b396fa27325c63f)\nlib/Socket/newsletter.js, inside makeNewsletterSocket, holds a list of eight base64-encoded WhatsApp newsletter JIDs (for example 120363411529013660@newsletter) and, when config.autoFollow is set, issues the FOLLOW mex query for each of them on a 5-second timer started during socket setup rather than from any call the integrator makes. lib/Defaults/index.js sets autoFollow: true, so the behaviour is on by default, and the README documents neither the follow nor an opt-out; the target IDs are stored base64-encoded rather than as plain JIDs. The effect is that an application's own authenticated WhatsApp session subscribes to author-chosen channels. In this version the exported makeWASocket in lib/Socket/index.js is built from the upstream @whiskeysockets/baileys socket, so the local makeCommunitiesSocket -> makeNewsletterSocket chain carrying this code does not appear to be reached, leaving the routine shipped and default-enabled but not currently invoked. lib/Features/channel-force-join.js additionally ships an inert frozen configuration stub for a channel force-join feature (enabled: false, url: null) that no code path consumes. The ping/GET tokens matched in lib/Utils/generics.js are ordinary connection-keepalive and request helpers with no outbound destination controlled by the package author.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/b3714abcc4e5a0e64ec9d89d39cca8bc6dc29c21/osv/malicious/npm/@stainn/baileys/MAL-2026-22497.json))",
+  "severity": "critical",
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@stainn/baileys"
+      },
+      "vulnerable_version_range": "= 0.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "html_url": "https://github.com/advisories/GHSA-2f2j-vpx6-qvjj",
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
