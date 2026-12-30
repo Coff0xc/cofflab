@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-8244-9r4x-jr93",
+  "published": "2026-12-30T18:37:54Z",
+  "summary": "Malware in paasprint-sdk",
+  "cwe": [
+    "CWE-506"
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "paasprint-sdk"
+      },
+      "vulnerable_version_range": ">= 0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-8244-9r4x-jr93"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
