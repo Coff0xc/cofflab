@@ -1,0 +1,18 @@
+{
+  "id": "GHSA-xfm8-p7h9-4455",
+  "type": "malware",
+  "published": "2026-12-30T18:41:05Z",
+  "package": {
+    "ecosystem": "npm",
+    "name": "fcw-dashboard-components"
+  },
+  "vulnerable_version_range": ">= 0",
+  "first_patched_version": null,
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-xfm8-p7h9-4455"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; PoC code not included."
+}
