@@ -1,8 +1,8 @@
-# OS / System / DevOps (698)
+# OS / System / DevOps (699)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (698)
+### OS / System / DevOps (699)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -704,3 +704,4 @@
 | [CVE-2026-160357](../entries/2026/160000/CVE-2026-160357) 📄 | Hitachi Content Platform (HCP) | 4.0 9.3 (Hitachi Vantara) | Hitachi Content Platform（HCP）metadata query（MQE Search）介面，NVD 記錄未載受影響版本範圍。 | NVD 記錄未載修復版本，依廠商通告為準。 |
 | [CVE-2027-20602](../entries/2027/020000/CVE-2027-20602) 📄 | MediaTek wlan | 3.1 8.8 (NVD) | MediaTek wlan（受影響晶片與版本見廠商 2026 年 12 月安全公告） | 套用 MediaTek 修補 WCNCR00561357 |
 | [CVE-2026-160458](../entries/2026/160000/CVE-2026-160458) 📄 | Cinc Server oc-id | 3.1 9.8 (Cinc) | Cinc Server 14.14.1 至 15.10.136 之前；Progress Chef Infra Server 12.1.0 至 15.10.137 亦受影響 | 升級至 Cinc Server 15.10.136；Progress Chef Infra Server 尚無已知修復版 |
+| [CVE-2026-136270](../entries/2026/130000/CVE-2026-136270) | GNU C Library | 3.1 7.8 (glibc) | glibc 2.2 至 2.44；Wakefield 公開技術另需 2020 年字元集解析改動或其下游回移植、已安裝翻譯檔，以及會輸出翻譯訊息的 setuid 程式 | 上游修復提交 360590d3（隨 glibc 2.45 發布）；各發行版已回移植，例：Ubuntu 24.04 libc6 2.39-0ubuntu8.13、Debian 12 glibc 2.36-9+deb12u15、RHEL 9 glibc 2.34-290.el9_9.2 |

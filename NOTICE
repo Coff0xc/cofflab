@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5006 entries, 5097 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5007 entries, 5099 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -7165,6 +7165,11 @@ CVE-2026-136158
 CVE-2026-136240
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-136270
+  sources/glibc-advisory-136270  license unknown
+                                https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD
+  sources/ul0gic-glibc-check    MIT  Copyright (c) 2026 ul0gic
+                                https://github.com/ul0gic/glibc-cve-2026-136270
 CVE-2026-136273
   sources/metacpan-advisory-136273  license unknown
                                 https://metacpan.org/release/SRI/Mojolicious-9.54/changes
