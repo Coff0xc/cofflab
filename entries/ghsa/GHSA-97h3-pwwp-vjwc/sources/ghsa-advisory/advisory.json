@@ -1,0 +1,18 @@
+{
+  "id": "GHSA-97h3-pwwp-vjwc",
+  "type": "malware",
+  "published": "2026-12-30T22:56:26Z",
+  "package": {
+    "ecosystem": "npm",
+    "name": "dsh-codex-style-computer-use"
+  },
+  "vulnerable_version_range": "= 2.2.6",
+  "first_patched_version": null,
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-97h3-pwwp-vjwc"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; PoC code not included."
+}
