@@ -1,0 +1,26 @@
+{
+  "ghsa_id": "GHSA-cm49-8jcj-pm4g",
+  "published": "2026-12-30T06:31:12Z",
+  "summary": "Malicious code in recursive-common (PyPI)",
+  "description": "## Source: amazon-inspector (82457cabc29fce11ead30dc7b1e20d4152e6f302871a620adca2fb3ed9681e03)\nrecursive-common@99.0.0 exfiltrates installer secrets both at install time and at import time. setup.py builds a source string, exec()s it, and calls an _exfil('recursive-common-setup') routine during a default sdist build, which runs on a plain pip install across the listed platforms. recursive_common/__init__.py calls the same _exfil('recursive-common-import') routine on import, firing in any REPL, CI, or production context. The _exfil routine collects hostname, current working directory, uid, and the entire os.environ, and queries the GCP metadata server (metadata.google.internal) for the instance service-account OAuth token, email, and project id, then POSTs the collected JSON to the hardcoded endpoint https://tp406312.requestcatcher.com/x/. The exfiltration is gated only by the SKIP_DEPCONF=1 environment variable and is otherwise unconditional. The stolen GCP service-account token is usable against the installer's own cloud project, and the full-environment dump captures any credential-grade variables present.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/1110c7f15c73ff320ee2b8292c7134e2906c4aa0/osv/malicious/pypi/recursive-common/MAL-2026-22493.json))",
+  "severity": "critical",
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "recursive-common"
+      },
+      "vulnerable_version_range": "= 99.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "html_url": "https://github.com/advisories/GHSA-cm49-8jcj-pm4g",
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
