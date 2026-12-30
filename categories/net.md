@@ -1,8 +1,8 @@
-# Network & Security (1187)
+# Network & Security (1188)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1187)
+### Network & Security (1188)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1193,3 +1193,4 @@
 | [CVE-2026-162486](../entries/2026/160000/CVE-2026-162486) 📄 | COPA-DATA zenon | 4.0 8.7 (Tenable); 3.1 7.5 (Tenable) | zenon 16 build 714421 之前版本 | 升級至 zenon 16 build 714421 |
 | [CVE-2026-162487](../entries/2026/160000/CVE-2026-162487) 📄 | COPA-DATA zenon | 4.0 9.3 (Tenable); 3.1 9.8 (Tenable) | zenon 16 build 714421 之前版本 | 升級至 zenon 16 build 714421 |
 | [CVE-2026-162528](../entries/2026/160000/CVE-2026-162528) 📄 | MiroTalk SFU | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | MiroTalk SFU 3.1.93 之前版本 | 升級至 3.1.93 |
+| [CVE-2026-162177](../entries/2026/160000/CVE-2026-162177) 📄 | Mercury MNVR816 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Mercury MNVR816 3.0.1.0.6 | 通告未載明修復版（廠商未回應） |

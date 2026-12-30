@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-30T14:39:57Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-30T15:43:21Z</updated>
+<entry><title>CVE-2026-162547 Krayin CRM</title><id>urn:cofflab:CVE-2026-162547</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162547"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162538 Formbricks</title><id>urn:cofflab:CVE-2026-162538</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162538"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162531 OpenGRC</title><id>urn:cofflab:CVE-2026-162531</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162531"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162530 FeatBit</title><id>urn:cofflab:CVE-2026-162530</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162530"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>GHSA-qpc4-4j9q-wc9g Cacti</title><id>urn:cofflab:GHSA-qpc4-4j9q-wc9g</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-qpc4-4j9q-wc9g"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-161174 InvenTree</title><id>urn:cofflab:CVE-2026-161174</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-161174"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160967 TestLink</title><id>urn:cofflab:CVE-2026-160967</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160967"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-160955 SOGo</title><id>urn:cofflab:CVE-2026-160955</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160955"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 </feed>

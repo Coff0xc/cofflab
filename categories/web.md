@@ -1,8 +1,8 @@
-# Web / CMS (1186)
+# Web / CMS (1187)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1186)
+### Web / CMS (1187)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1192,3 +1192,4 @@
 | [CVE-2026-162530](../entries/2026/160000/CVE-2026-162530) 📄 | FeatBit | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | FeatBit 5.3.1 至 6.1.6 之前版本 | 升級至 6.1.6 |
 | [CVE-2026-162531](../entries/2026/160000/CVE-2026-162531) 📄 | OpenGRC | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | OpenGRC 1.1.0 之前版本 | 升級至 1.1.0 |
 | [CVE-2026-162538](../entries/2026/160000/CVE-2026-162538) 📄 | Formbricks | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Formbricks 4.7.0 之前版本 | 升級至 4.7.0 |
+| [CVE-2026-162547](../entries/2026/160000/CVE-2026-162547) 📄 | Krayin CRM | 3.1 8.7 (VulnCheck); 4.0 8.4 (VulnCheck) | Krayin CRM（krayin/laravel-crm）2.1.0 至 2.2.8 之前 | 2.2.8 |

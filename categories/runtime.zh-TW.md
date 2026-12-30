@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1634）
+# 運行環境 / 框架 / 瀏覽器（1636）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1634)
+### 運行環境 / 框架 / 瀏覽器 (1636)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1640,3 +1640,5 @@
 | [GHSA-r7q4-f7pp-jgwp](../entries/ghsa/GHSA-r7q4-f7pp-jgwp) 🦠 📄 | quiet-pine-helper (npm) | unknown | quiet-pine-helper >= 0 | 無修復版 |
 | [GHSA-v9w8-5r5m-3hmc](../entries/ghsa/GHSA-v9w8-5r5m-3hmc) 🦠 📄 | quiet-pine-helper.remote (npm) | unknown | quiet-pine-helper.remote >= 0 | 無修復版 |
 | [GHSA-vcr7-9m4q-fhcv](../entries/ghsa/GHSA-vcr7-9m4q-fhcv) 🦠 📄 | amber-otter-helper (npm) | unknown | amber-otter-helper >= 0 | 無修復版 |
+| [GHSA-79m5-m7gw-r769](../entries/ghsa/GHSA-79m5-m7gw-r769) 🦠 📄 | @roxylabss/baileys (npm) | unknown | @roxylabss/baileys >= 0 | 無修復版 |
+| [GHSA-hj3g-973j-mgx6](../entries/ghsa/GHSA-hj3g-973j-mgx6) 🦠 📄 | @xyora/baileys (npm) | unknown | @xyora/baileys >= 0 | 無修復版 |

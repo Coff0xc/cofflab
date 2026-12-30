@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5066 entries, 5158 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5076 entries, 5168 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -10033,6 +10033,9 @@ CVE-2026-162163
 CVE-2026-162164
   sources/vulncheck-advisory-162164  license unknown
                                 https://www.vulncheck.com/advisories/meteor-before-3.4.4-and-3.5.5-nosql-injection-via-requestlogintokenforuser-selector-id
+CVE-2026-162177
+  sources/vuldb-advisory-162177  license unknown
+                                https://vuldb.com/cve/CVE-2026-162177
 CVE-2026-162279
   sources/ghsa-advisory-162279  license unknown
                                 https://github.com/ruby/debug/security/advisories/GHSA-7r39-x8rp-x2hf
@@ -10123,6 +10126,27 @@ CVE-2026-162486
 CVE-2026-162487
   sources/tenable-advisory-162487  license unknown
                                 https://www.tenable.com/security/research/tra-2026-80
+CVE-2026-162492
+  sources/vulncheck-advisory-162492  license unknown
+                                https://www.vulncheck.com/advisories/jpom-before-2.11.17-incorrect-authorization-via-script-trigger-url
+CVE-2026-162528
+  sources/vulncheck-advisory-162528  license unknown
+                                https://www.vulncheck.com/advisories/mirotalk-sfu-before-3.1.93-missing-authentication-via-socket-io-join-handler
+CVE-2026-162530
+  sources/vulncheck-advisory-162530  license unknown
+                                https://www.vulncheck.com/advisories/featbit-5.3.1-before-6.1.6-privilege-escalation-via-service-access-token-permissions
+CVE-2026-162531
+  sources/vulncheck-advisory-162531  license unknown
+                                https://www.vulncheck.com/advisories/opengrc-before-1.1.0-unsafe-reflection-via-api-with-parameter
+CVE-2026-162535
+  sources/vulncheck-advisory-162535  license unknown
+                                https://www.vulncheck.com/advisories/piflow-2.0.0-through-2.0.1-missing-authentication-via-get-workspace-download
+CVE-2026-162538
+  sources/vulncheck-advisory-162538  license unknown
+                                https://www.vulncheck.com/advisories/formbricks-before-4.7.0-missing-authentication-in-google-sheets-oauth-callback
+CVE-2026-162547
+  sources/vulncheck-advisory-162547  license unknown
+                                https://www.vulncheck.com/advisories/krayin-crm-before-2.2.8-unauthenticated-import-file-disclosure-via-storage-imports
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -13454,6 +13478,9 @@ GHSA-78g5-56hv-jxrw
 GHSA-79hv-3v56-f349
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-79hv-3v56-f349
+GHSA-79m5-m7gw-r769
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-79m5-m7gw-r769
 GHSA-7f5p-wmhf-2r5h
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-7f5p-wmhf-2r5h
@@ -14306,6 +14333,9 @@ GHSA-hfpr-784h-93jm
 GHSA-hh8x-9pp5-cpq6
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-hh8x-9pp5-cpq6
+GHSA-hj3g-973j-mgx6
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-hj3g-973j-mgx6
 GHSA-hm53-rvc9-5q26
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-hm53-rvc9-5q26
