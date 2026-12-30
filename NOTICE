@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5025 entries, 5117 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5049 entries, 5141 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -8917,6 +8917,9 @@ CVE-2026-156475
 CVE-2026-156489
   sources/advisory              license unknown
                                 https://github.com/pydantic/logfire/security/advisories/GHSA-rgqf-mf77-7rcf
+CVE-2026-156502
+  sources/cert-pl-advisory-156502  license unknown
+                                https://cert.pl/en/posts/2026/12/CVE-2026-156502
 CVE-2026-156530
   sources/ghsa-8vg5-8rxw-wx38   license unknown
                                 https://github.com/Openpanel-dev/openpanel/security/advisories/GHSA-8vg5-8rxw-wx38
@@ -9952,6 +9955,15 @@ CVE-2026-162121
 CVE-2026-162122
   sources/vuldb-advisory-162122  license unknown
                                 https://vuldb.com/vuln/467223
+CVE-2026-162124
+  sources/vuldb-advisory-162124  license unknown
+                                https://vuldb.com/vuln/467225
+CVE-2026-162129
+  sources/vuldb-advisory-162129  license unknown
+                                https://vuldb.com/vuln/467230
+CVE-2026-162131
+  sources/vuldb-advisory-162131  license unknown
+                                https://vuldb.com/vuln/467232
 CVE-2026-162146
   sources/vulncheck-advisory-162146  license unknown
                                 https://www.vulncheck.com/advisories/needle-before-2.9.2-3.5.3-and-4.0.1-denial-of-service-via-compressed-response
@@ -10018,6 +10030,63 @@ CVE-2026-162369
 CVE-2026-162399
   sources/redhat-advisory-162399  license unknown
                                 https://access.redhat.com/security/cve/CVE-2026-162399
+CVE-2026-162428
+  sources/vulncheck-advisory-162428  license unknown
+                                https://www.vulncheck.com/advisories/mission-control-before-3.0.0-missing-authorization-via-agent-scoped-api-keys
+CVE-2026-162429
+  sources/vulncheck-advisory-162429  license unknown
+                                https://www.vulncheck.com/advisories/jayson-3.6.4-before-4.3.2-and-5.0.0-before-5.1.1-dos-via-malformed-websocket-frame
+CVE-2026-162431
+  sources/vulncheck-advisory-162431  license unknown
+                                https://www.vulncheck.com/advisories/checkeasy-1.0.1-before-1.2.2-redos-via-email-address-literal
+CVE-2026-162432
+  sources/vulncheck-advisory-162432  license unknown
+                                https://www.vulncheck.com/advisories/nessie-before-0.110.2-authentication-bypass-via-dot-segments-in-anonymous-path-matching
+CVE-2026-162433
+  sources/vulncheck-advisory-162433  license unknown
+                                https://www.vulncheck.com/advisories/refitter-before-2.4.1-code-injection-via-openapi-schema-property-names
+CVE-2026-162435
+  sources/vulncheck-advisory-162435  license unknown
+                                https://www.vulncheck.com/advisories/pangolin-before-1.29.0-authentication-bypass-via-path-segments-in-rules
+CVE-2026-162436
+  sources/vulncheck-advisory-162436  license unknown
+                                https://www.vulncheck.com/advisories/mediamtx-1.6.0-before-1.22.0-authentication-bypass-via-all-others-path-legacy-credentials
+CVE-2026-162437
+  sources/vulncheck-advisory-162437  license unknown
+                                https://www.vulncheck.com/advisories/xsdata-before-26.11.1-code-injection-via-qname-values-and-wsdl-constants
+CVE-2026-162438
+  sources/vulncheck-advisory-162438  license unknown
+                                https://www.vulncheck.com/advisories/deeplook-svglib-before-2.5.0-code-injection-via-eps-in-data-image-png-uris
+CVE-2026-162443
+  sources/vulncheck-advisory-162443  license unknown
+                                https://www.vulncheck.com/advisories/gl-inet-glkvm-cloud-2.0.0-before-3.3.0-session-theft-via-device-web-proxy
+CVE-2026-162444
+  sources/vulncheck-advisory-162444  license unknown
+                                https://www.vulncheck.com/advisories/gl-inet-glkvm-cloud-2.0.0-before-3.3.0-cross-site-request-forgery-via-api-users
+CVE-2026-162453
+  sources/vulncheck-advisory-162453  license unknown
+                                https://www.vulncheck.com/advisories/passenger-0.4.0-before-0.5.12-workspace-trust-bypass-via-csharpservice-connectloaded
+CVE-2026-162454
+  sources/vulncheck-advisory-162454  license unknown
+                                https://www.vulncheck.com/advisories/passenger-0.4.0-before-0.5.11-workspace-trust-bypass-via-clone-repository
+CVE-2026-162455
+  sources/vulncheck-advisory-162455  license unknown
+                                https://www.vulncheck.com/advisories/passenger-0.4.0-before-0.5.11-workspace-trust-bypass-via-invalid-utf-8-git-filter-name
+CVE-2026-162456
+  sources/vulncheck-advisory-162456  license unknown
+                                https://www.vulncheck.com/advisories/passenger-0.4.0-before-0.5.11-workspace-trust-bypass-via-git-configuration
+CVE-2026-162484
+  sources/tenable-advisory-162484  license unknown
+                                https://www.tenable.com/security/research/tra-2026-80
+CVE-2026-162485
+  sources/tenable-advisory-162485  license unknown
+                                https://www.tenable.com/security/research/tra-2026-80
+CVE-2026-162486
+  sources/tenable-advisory-162486  license unknown
+                                https://www.tenable.com/security/research/tra-2026-80
+CVE-2026-162487
+  sources/tenable-advisory-162487  license unknown
+                                https://www.tenable.com/security/research/tra-2026-80
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -12878,6 +12947,9 @@ GHSA-42qq-v8qw-r2xv
 GHSA-433j-6v62-xjr8
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-433j-6v62-xjr8
+GHSA-4396-w8g5-mwpg
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-4396-w8g5-mwpg
 GHSA-43wm-q9mp-xc73
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-43wm-q9mp-xc73

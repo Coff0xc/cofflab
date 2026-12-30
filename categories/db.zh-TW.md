@@ -1,8 +1,8 @@
-# 資料庫（94）
+# 資料庫（95）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 資料庫 (94)
+### 資料庫 (95)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -100,3 +100,4 @@
 | [CVE-2026-158640](../entries/2026/150000/CVE-2026-158640) 📄 | psycopg2 | 4.0 8.8 (NVD CNA) | psycopg2 2.9.12 及之前版本（十六進位 bytea 解碼路徑） | 升級至 psycopg2 2.9.13 |
 | [CVE-2026-141098](../entries/2026/140000/CVE-2026-141098) 📄 | Apache Calcite Avatica | 3.1 8.8 (NVD) | Apache Calcite Avatica 1.30.0 之前（多身分部署） | 升級至 Apache Calcite Avatica 1.30.0 |
 | [CVE-2026-159183](../entries/2026/150000/CVE-2026-159183) 📄 | SQL::Abstract (Perl) | 3.1 9.8 (NVD) | SQL::Abstract 1.69 至 2.000004 之前（update）；1.90_01 起 insert 與 rowvalues | 升級至 SQL::Abstract 2.000004 |
+| [CVE-2026-162432](../entries/2026/160000/CVE-2026-162432) 📄 | Nessie | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Nessie 0.110.2 之前版本 | 升級至 0.110.2 |

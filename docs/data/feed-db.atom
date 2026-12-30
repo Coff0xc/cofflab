@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab db entries</title><id>urn:cofflab:feed:cofflab db entries</id><updated>2026-12-30T03:47:08Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab db entries</title><id>urn:cofflab:feed:cofflab db entries</id><updated>2026-12-30T12:43:21Z</updated>
+<entry><title>CVE-2026-162432 Nessie</title><id>urn:cofflab:CVE-2026-162432</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162432"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-159183 SQL::Abstract (Perl)</title><id>urn:cofflab:CVE-2026-159183</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-159183"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-141098 Apache Calcite Avatica</title><id>urn:cofflab:CVE-2026-141098</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-141098"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-158640 psycopg2</title><id>urn:cofflab:CVE-2026-158640</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-158640"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>

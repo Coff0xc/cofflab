@@ -1,8 +1,8 @@
-# Network & Security (1176)
+# Network & Security (1186)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1176)
+### Network & Security (1186)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1182,3 +1182,13 @@
 | [CVE-2026-162357](../entries/2026/160000/CVE-2026-162357) 📄 | UniFi OS | 3.1 9.0 (Ubiquiti) | UniFi OS 6.1.12 及更早（Cloud Keys／Cloud Gateways／Dream Machines／Dream Routers／Dream Wall／Enterprise Firewalls／NVR／NAS）；Express 7 5.2.17 及更早；UniFi OS Server 6.0.24 及更早 | 升級至 UniFi OS 6.1.13（Express 7 升 5.2.18、UniFi OS Server 升 6.0.27） |
 | [CVE-2026-162121](../entries/2026/160000/CVE-2026-162121) 📄 | Mercury MAC1200R | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Mercury MAC1200R 2.0_150228／2.0_161124 | 通告未載明修復版（廠商未回應揭露） |
 | [CVE-2026-156502](../entries/2026/150000/CVE-2026-156502) 📄 | ZKTeco DL-852Q28B-LP camera | 4.0 9.2 (CERT Polska) | ZKTeco DL-852Q28B-LP（5.0.2.1 20261216 之前版本） | 升級至 5.0.2.1 20261216 |
+| [CVE-2026-162129](../entries/2026/160000/CVE-2026-162129) 📄 | Vantiva SBG10 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Vantiva SBG10 9.1.103AA72 | 通告未載明修復版（廠商稱該 SURFboard 裝置已停止支援與生產、不再提供安全更新，建議更換受支援產品） |
+| [CVE-2026-162131](../entries/2026/160000/CVE-2026-162131) 📄 | Open DHCP Server | 4.0 8.5 (VulDB); 3.1 8.8 (VulDB) | Open DHCP Server 2.01 | 通告未載明修復版（廠商未回應揭露） |
+| [CVE-2026-162435](../entries/2026/160000/CVE-2026-162435) 📄 | Pangolin | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | Pangolin 1.29.0 之前版本 | 升級至 1.29.0 |
+| [CVE-2026-162436](../entries/2026/160000/CVE-2026-162436) 📄 | MediaMTX | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | MediaMTX 1.6.0 至 1.22.0 之前版本 | 升級至 1.22.0 |
+| [CVE-2026-162443](../entries/2026/160000/CVE-2026-162443) 📄 | GL.iNet glkvm-cloud | 4.0 8.6 (VulnCheck); 3.1 8.0 (VulnCheck) | glkvm-cloud 2.0.0 至 3.3.0 之前版本 | 升級至 3.3.0 |
+| [CVE-2026-162444](../entries/2026/160000/CVE-2026-162444) 📄 | GL.iNet glkvm-cloud | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | glkvm-cloud 2.0.0 至 3.3.0 之前版本 | 升級至 3.3.0 |
+| [CVE-2026-162484](../entries/2026/160000/CVE-2026-162484) 📄 | COPA-DATA zenon | 4.0 9.3 (Tenable); 3.1 9.8 (Tenable) | zenon 16 build 714421 之前版本 | 升級至 zenon 16 build 714421 |
+| [CVE-2026-162485](../entries/2026/160000/CVE-2026-162485) 📄 | COPA-DATA zenon | 4.0 8.7 (Tenable); 3.1 7.5 (Tenable) | zenon 16 build 714421 之前版本 | 升級至 zenon 16 build 714421 |
+| [CVE-2026-162486](../entries/2026/160000/CVE-2026-162486) 📄 | COPA-DATA zenon | 4.0 8.7 (Tenable); 3.1 7.5 (Tenable) | zenon 16 build 714421 之前版本 | 升級至 zenon 16 build 714421 |
+| [CVE-2026-162487](../entries/2026/160000/CVE-2026-162487) 📄 | COPA-DATA zenon | 4.0 9.3 (Tenable); 3.1 9.8 (Tenable) | zenon 16 build 714421 之前版本 | 升級至 zenon 16 build 714421 |

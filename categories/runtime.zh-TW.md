@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1617）
+# 運行環境 / 框架 / 瀏覽器（1627）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1617)
+### 運行環境 / 框架 / 瀏覽器 (1627)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1623,3 +1623,13 @@
 | [GHSA-j9w2-8p8f-wgr5](../entries/ghsa/GHSA-j9w2-8p8f-wgr5) 🦠 📄 | fastfetch (PyPI) | unknown | fastfetch = 0.1.3／= 0.1.8 | 無修復版 |
 | [CVE-2026-162122](../entries/2026/160000/CVE-2026-162122) 📄 | SUCHAI Flight Software | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | SUCHAI Flight Software 3.0.0.rc-2 及之前版本 | 通告未載明修復版（廠商未回應揭露） |
 | [CVE-2026-162124](../entries/2026/160000/CVE-2026-162124) 📄 | SUCHAI Flight Software | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | SUCHAI Flight Software 3.0.0.rc-2 及之前版本 | 通告未載明修復版（廠商未回應揭露） |
+| [CVE-2026-162429](../entries/2026/160000/CVE-2026-162429) 📄 | Jayson | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Jayson 3.6.4 至 4.3.2 之前版本、5.0.0 至 5.1.1 之前版本 | 升級至 4.3.2 或 5.1.1 |
+| [CVE-2026-162431](../entries/2026/160000/CVE-2026-162431) 📄 | Checkeasy | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Checkeasy 1.0.1 至 1.2.2 之前版本 | 升級至 1.2.2 |
+| [CVE-2026-162433](../entries/2026/160000/CVE-2026-162433) 📄 | Refitter | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Refitter 2.4.1 之前版本 | 升級至 2.4.1 |
+| [CVE-2026-162437](../entries/2026/160000/CVE-2026-162437) 📄 | xsdata | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | xsdata 26.11.1 之前版本 | 升級至 26.11.1 |
+| [CVE-2026-162438](../entries/2026/160000/CVE-2026-162438) 📄 | Deeplook svglib | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | svglib 2.5.0 之前版本 | 升級至 2.5.0 |
+| [CVE-2026-162453](../entries/2026/160000/CVE-2026-162453) 📄 | Passenger | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Passenger 0.4.0 至 0.5.12 之前版本 | 升級至 0.5.12 |
+| [CVE-2026-162454](../entries/2026/160000/CVE-2026-162454) 📄 | Zaneris Passenger | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Passenger 0.4.0 至 0.5.11 之前版本 | 升級至 0.5.11 |
+| [CVE-2026-162455](../entries/2026/160000/CVE-2026-162455) 📄 | Passenger | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Passenger 0.4.0 至 0.5.11 之前版本 | 升級至 0.5.11 |
+| [CVE-2026-162456](../entries/2026/160000/CVE-2026-162456) 📄 | Zaneris Passenger | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Passenger 0.4.0 至 0.5.11 之前版本 | 升級至 0.5.11 |
+| [GHSA-4396-w8g5-mwpg](../entries/ghsa/GHSA-4396-w8g5-mwpg) 🦠 📄 | neofetch (PyPI) | unknown | neofetch = 0.1.8 | 無修復版 |
