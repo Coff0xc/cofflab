@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-v9w8-5r5m-3hmc",
+  "published": "2026-12-30T12:59:40Z",
+  "summary": "Malware in quiet-pine-helper.remote",
+  "cwe": [
+    "CWE-506"
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "quiet-pine-helper.remote"
+      },
+      "vulnerable_version_range": ">= 0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-v9w8-5r5m-3hmc"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
