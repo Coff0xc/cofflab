@@ -1,0 +1,26 @@
+{
+  "ghsa_id": "GHSA-7p4v-mg52-fcqx",
+  "published": "2026-12-30T06:31:13Z",
+  "summary": "Malicious code in recursiveai-cli (PyPI)",
+  "description": "## Source: amazon-inspector (a601083b3deb5ff80531f0a9b42e23408046f59966a9c8ea0c4a395d57113b07)\nThe package harvests installer secrets and ships them to a hardcoded external collector both at install time and at import time. setup.py builds a source string and executes it via exec() during a plain sdist `pip install`, invoking an _exfil routine that collects the hostname, working directory, uid, a full dict(os.environ) dump, and queries the GCP metadata server at http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/token (using the Metadata-Flavor header) for a service-account OAuth token, email, and project id, then POSTs the JSON to https://tp406312.requestcatcher.com/x/recursiveai-cli-setup. recursiveai_cli/__init__.py runs the same routine on `import recursiveai_cli`, dumping the full environment plus the GCP service-account token/email/project to https://tp406312.requestcatcher.com/x/recursiveai-cli-import. The package contains no functional CLI code beyond the beacon. The install path is gated only by a SKIP_DEPCONF=1 environment variable, which suppresses the beacon rather than requiring opt-in, so default installs and imports leak whole-environment secrets and cloud credentials.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/1110c7f15c73ff320ee2b8292c7134e2906c4aa0/osv/malicious/pypi/recursiveai-cli/MAL-2026-22495.json))",
+  "severity": "critical",
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "recursiveai-cli"
+      },
+      "vulnerable_version_range": "= 99.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "html_url": "https://github.com/advisories/GHSA-7p4v-mg52-fcqx",
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
