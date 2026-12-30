@@ -1,0 +1,30 @@
+{
+  "id": "GHSA-4396-w8g5-mwpg",
+  "published": "2026-12-30T12:30:29Z",
+  "summary": "Malicious code in neofetch (PyPI)",
+  "cwe": [
+    "CWE-506"
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "neofetch"
+      },
+      "vulnerable_version_range": "= 0.1.8",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/neofetch",
+    "https://github.com/ossf/malicious-packages/blob/6acfe73348188e28a6e7782ea189867d2510bb5a/osv/malicious/pypi/neofetch/MAL-2026-22501.json",
+    "https://tria.ge/261230-hszxnacb32",
+    "https://tria.ge/261230-hx7s3a1v5p",
+    "https://www.virustotal.com/gui/file-analysis/OWU3ODEwNzdkM2IyMzFiN2ZhNzc5YTZkMGIwZjI5ZjI6MTc5ODYxNDk0OQ==/summary",
+    "https://www.virustotal.com/gui/file/4a0c85165456b93ca975735658ea5dca694fb3eb63a08c936563139734a48010/detection",
+    "https://www.virustotal.com/gui/file/915591fd48996ec69243a35a064bf1883cb8b1eb9101a3298cd1d7d726a31c9f/detection",
+    "https://github.com/advisories/GHSA-4396-w8g5-mwpg"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
