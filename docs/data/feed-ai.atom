@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-30T14:39:57Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-30T16:45:42Z</updated>
 <entry><title>GHSA-mx29-vmmg-mmhj @ironwallet/mcp-server (npm)</title><id>urn:cofflab:GHSA-mx29-vmmg-mmhj</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-mx29-vmmg-mmhj"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2026-162579 Dograh</title><id>urn:cofflab:CVE-2026-162579</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162579"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-162535 Piflow</title><id>urn:cofflab:CVE-2026-162535</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162535"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162428 Mission Control</title><id>urn:cofflab:CVE-2026-162428</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162428"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162369 Mage AI</title><id>urn:cofflab:CVE-2026-162369</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162369"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2026-3060 SGLang</title><id>urn:cofflab:CVE-2026-3060</id><updated>2026-12-17T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-3060"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-3059 SGLang</title><id>urn:cofflab:CVE-2026-3059</id><updated>2026-12-17T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-3059"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-15978 SGLang</title><id>urn:cofflab:CVE-2026-15978</id><updated>2026-12-17T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-15978"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-15976 SGLang</title><id>urn:cofflab:CVE-2026-15976</id><updated>2026-12-17T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-15976"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 </feed>

@@ -1,8 +1,8 @@
-# 資料庫（95）
+# 資料庫（96）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 資料庫 (95)
+### 資料庫 (96)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -101,3 +101,4 @@
 | [CVE-2026-141098](../entries/2026/140000/CVE-2026-141098) 📄 | Apache Calcite Avatica | 3.1 8.8 (NVD) | Apache Calcite Avatica 1.30.0 之前（多身分部署） | 升級至 Apache Calcite Avatica 1.30.0 |
 | [CVE-2026-159183](../entries/2026/150000/CVE-2026-159183) 📄 | SQL::Abstract (Perl) | 3.1 9.8 (NVD) | SQL::Abstract 1.69 至 2.000004 之前（update）；1.90_01 起 insert 與 rowvalues | 升級至 SQL::Abstract 2.000004 |
 | [CVE-2026-162432](../entries/2026/160000/CVE-2026-162432) 📄 | Nessie | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Nessie 0.110.2 之前版本 | 升級至 0.110.2 |
+| [CVE-2026-160789](../entries/2026/160000/CVE-2026-160789) 📄 | dibi | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | dibi 2.3.0 至 4.2.9 之前、5.x 至 5.1.3 之前 | 4.2.9／5.1.3 |

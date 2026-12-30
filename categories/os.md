@@ -1,8 +1,8 @@
-# OS / System / DevOps (701)
+# OS / System / DevOps (704)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (701)
+### OS / System / DevOps (704)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -707,3 +707,6 @@
 | [CVE-2026-136270](../entries/2026/130000/CVE-2026-136270) | GNU C Library | 3.1 7.8 (glibc) | glibc 2.2 至 2.44；Wakefield 公開技術另需 2020 年字元集解析改動或其下游回移植、已安裝翻譯檔，以及會輸出翻譯訊息的 setuid 程式 | 上游修復提交 360590d3（隨 glibc 2.45 發布）；各發行版已回移植，例：Ubuntu 24.04 libc6 2.39-0ubuntu8.13、Debian 12 glibc 2.36-9+deb12u15、RHEL 9 glibc 2.34-290.el9_9.2 |
 | [CVE-2026-162399](../entries/2026/160000/CVE-2026-162399) 📄 | resource-agents redis resource agent | 3.1 9.8 (Red Hat) | resource-agents 的 redis resource agent（通告未載明受影響版本範圍） | 通告未載明修復版 |
 | [CVE-2026-162492](../entries/2026/160000/CVE-2026-162492) 📄 | Jpom | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Jpom 2.11.17 之前版本 | 升級至 2.11.17 |
+| [CVE-2026-103161](../entries/2026/100000/CVE-2026-103161) 📄 | HCL BigFix Server Automation | 3.1 9.1 (HCL) | 通告未載明受影響版本範圍 | 通告未載明修復版（見 HCL KB0136181） |
+| [CVE-2026-149566](../entries/2026/140000/CVE-2026-149566) 🔥 📄 | VMware vCenter | 3.1 7.2 (Broadcom) | VMware vCenter 9.1.x.x、9.0.x.x、8.0；VMware Cloud Foundation (vCenter) 5.x；VMware Telco Cloud Platform (vCenter) 3.0／4.x／5.0.x／5.1.x／5.2；VMware Telco Cloud Infrastructure (vCenter) 3.0（NVD 記錄原文） | vCenter 9.1.x.x 修 9.1.2.0100、8.0 修 8.0 U3n；9.0.x.x 與 Cloud Foundation／Telco 各線依廠商通告處置（NVD 記錄原文） |
+| [CVE-2026-162586](../entries/2026/160000/CVE-2026-162586) 📄 | Pika | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Pika 0.3.1 之前 | 0.3.1 |

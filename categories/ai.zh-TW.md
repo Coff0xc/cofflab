@@ -1,8 +1,8 @@
-# AI / LLM（269）
+# AI / LLM（270）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (269)
+### AI / LLM (270)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -275,3 +275,4 @@
 | [CVE-2026-162369](../entries/2026/160000/CVE-2026-162369) 📄 | Mage AI | 4.0 8.7 (Tenable) | Mage AI（mage-ai）全部版本 | 通告發布時無修復版 |
 | [CVE-2026-162428](../entries/2026/160000/CVE-2026-162428) 📄 | Mission Control | 4.0 8.5 (VulnCheck); 3.1 6.5 (VulnCheck) | Mission Control 3.0.0 之前版本 | 升級至 3.0.0 |
 | [CVE-2026-162535](../entries/2026/160000/CVE-2026-162535) 📄 | Piflow | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Piflow 2.0.0 至 2.0.1 | 通告未載明修復版 |
+| [CVE-2026-162579](../entries/2026/160000/CVE-2026-162579) 📄 | Dograh | 4.0 8.8 (VulnCheck); 3.1 9.4 (VulnCheck) | Dograh 1.56.0 之前 | 1.56.0 |

@@ -1,8 +1,8 @@
-# Web / CMS（1187）
+# Web / CMS（1198）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1187)
+### Web / CMS (1198)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1096,7 +1096,7 @@
 | [CVE-2026-161211](../entries/2026/160000/CVE-2026-161211) 🔥 📄 | Nu HTML Checker (vnu) | 3.1 9.8 (GHSA-h42g-x9f9-rgvr（倉庫級通告，全域 Advisory API 查為 404）) | Nu HTML Checker 26.12.22 之前版本（Web 服務部署：servlet、vnu.war、Docker 映像；maven nu.validator:validator 與 npm vnu-jar 皆 <26.12.22）；命令列檢查器本身不受影響 | 升級至 26.12.22（服務僅使用啟動時預載 schema，內建 jing 移除 Schematron 支援，Saxon 不再內建） |
 | [CVE-2026-160777](../entries/2026/160000/CVE-2026-160777) 🔥 📄 | HaloPSA | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | HaloPSA 2.250.115 之前版本與 Beta 2.264.9 之前版本（研究員測試版 2.250.112） | Stable 2.250.115 與 Beta 2.264.9（廠商 2026-12-28 上傳自託管修復檔，託管實例已修復並恢復上線；Huntress 原文 Update #1）。 |
 | [CVE-2026-160778](../entries/2026/160000/CVE-2026-160778) 📄 | HaloPSA | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | HaloPSA 2.250.115 之前版本與 Beta 2.264.9 之前版本 | 升級至 Stable 2.250.115 或 Beta 2.264.9。 |
-| [CVE-2026-160619](../entries/2026/160000/CVE-2026-160619) 📄 | PaperCut MF | 4.0 9.2 (PaperCut) | PaperCut NG/MF 全部版本（Windows、Linux、macOS）：26.x 至 26.0.7、25.x 至 25.0.14、24.x 及更早（廠商公告原文）；PaperCut Hive、Pocket、Mobility Print、Print Deploy 不受影響 | 升級至 PaperCut NG/MF 26.0.8（26.x）或 25.0.15（25.x）；24.x 及更早無修復版，須先升級至 26.0.8（廠商公告原文，2026-12-29 發布） |
+| [CVE-2026-160619](../entries/2026/160000/CVE-2026-160619) 🔥 📄 | PaperCut MF | 4.0 9.2 (PaperCut) | PaperCut NG/MF 全部版本（Windows、Linux、macOS）：26.x 至 26.0.7、25.x 至 25.0.14、24.x 及更早（廠商公告原文）；PaperCut Hive、Pocket、Mobility Print、Print Deploy 不受影響 | 升級至 PaperCut NG/MF 26.0.8（26.x）或 25.0.15（25.x）；24.x 及更早無修復版，須先升級至 26.0.8（廠商公告原文，2026-12-29 發布） |
 | [CVE-2026-160620](../entries/2026/160000/CVE-2026-160620) 📄 | PaperCut MF/NG | 4.0 9.2 (PaperCut) | PaperCut NG/MF 全部版本（Windows、Linux、macOS）：26.x 至 26.0.7、25.x 至 25.0.14、24.x 及更早（廠商公告原文）；PaperCut Hive、Pocket、Mobility Print、Print Deploy 不受影響 | 升級至 PaperCut NG/MF 26.0.8（26.x）或 25.0.15（25.x）；24.x 及更早無修復版，須先升級至 26.0.8（廠商公告原文，2026-12-29 發布） |
 | [CVE-2026-154827](../entries/2026/150000/CVE-2026-154827) | Monoscope | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Monoscope 0.6.32 以前版本（NVD／VulnCheck 記錄原文） | 升級至 Monoscope 0.6.32（移除未認證路由，瀏覽器 SQL 改為範圍限制的簽名查詢；修復提交 ec85b3987040dddfac8d48bed1dcbc630e4dc299、fff5b429d4019f886125c3f21fb2cf098cbfa2a1） |
 | [CVE-2026-161331](../entries/2026/160000/CVE-2026-161331) 📄 | Slidev | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Slidev 53.5.2 及以前版本（NVD／VulnCheck 記錄原文） | 修復版本未載；修復以 slidevjs/slidev PR #3031 處理（NVD 引用） |
@@ -1193,3 +1193,14 @@
 | [CVE-2026-162531](../entries/2026/160000/CVE-2026-162531) 📄 | OpenGRC | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | OpenGRC 1.1.0 之前版本 | 升級至 1.1.0 |
 | [CVE-2026-162538](../entries/2026/160000/CVE-2026-162538) 📄 | Formbricks | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Formbricks 4.7.0 之前版本 | 升級至 4.7.0 |
 | [CVE-2026-162547](../entries/2026/160000/CVE-2026-162547) 📄 | Krayin CRM | 3.1 8.7 (VulnCheck); 4.0 8.4 (VulnCheck) | Krayin CRM（krayin/laravel-crm）2.1.0 至 2.2.8 之前 | 2.2.8 |
+| [CVE-2026-160616](../entries/2026/160000/CVE-2026-160616) 🔥 📄 | PaperCut NG/MF | 4.0 7.1 (PaperCut) | PaperCut NG/MF 全部版本（26.x 至 26.0.7、25.x 至 25.0.14、24.x 及更早，廠商公告原文） | 升級至 PaperCut NG/MF 26.0.8（26.x）或 25.0.15（25.x）；24.x 及更早無修復版，須升級至 26.0.8 |
+| [CVE-2026-160618](../entries/2026/160000/CVE-2026-160618) 🔥 📄 | PaperCut MF | 4.0 5.9 (PaperCut) | PaperCut NG/MF 全部版本（26.x 至 26.0.7、25.x 至 25.0.14、24.x 及更早，廠商公告原文）；須已設定 scan-to-folder 動作 | 升級至 PaperCut NG/MF 26.0.8（26.x）或 25.0.15（25.x）；24.x 及更早無修復版，須升級至 26.0.8 |
+| [CVE-2026-162563](../entries/2026/160000/CVE-2026-162563) 📄 | XWiki Platform | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | XWiki Platform 16.10.20／17.10.16／18.4.10／18.10.1 之前 | 16.10.20／17.10.16／18.4.10／18.10.1 |
+| [CVE-2026-162564](../entries/2026/160000/CVE-2026-162564) 📄 | UPC Ravada | 4.0 8.9 (Orange Cyberdefense); 3.1 9.8 (Orange Cyberdefense) | UPC Ravada（rvd_front，通告未載明受影響版本範圍） | v2.4.8（發行標籤見通告引用） |
+| [CVE-2026-162566](../entries/2026/160000/CVE-2026-162566) 📄 | openDCIM | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | openDCIM 20.01 至 26.02 之前 | 26.02 |
+| [CVE-2026-162571](../entries/2026/160000/CVE-2026-162571) 📄 | Seal Report | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Seal Report 10.3.3 之前 | 10.3.3 |
+| [CVE-2026-162574](../entries/2026/160000/CVE-2026-162574) 📄 | Craftplan | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Craftplan 0.6.2 之前 | 0.6.2 |
+| [CVE-2026-162577](../entries/2026/160000/CVE-2026-162577) 📄 | Youtube-dl-REST | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Youtube-dl-REST 至 commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 | 通告未載明修復版（上游 issue 50） |
+| [CVE-2026-162585](../entries/2026/160000/CVE-2026-162585) 📄 | Ycode | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Ycode 1.45.11 之前 | 1.45.11 |
+| [CVE-2026-162589](../entries/2026/160000/CVE-2026-162589) 📄 | SOGo | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | SOGo 5.12.15 之前 | 5.12.15 |
+| [CVE-2026-94182](../entries/2026/090000/CVE-2026-94182) 🔥 📄 | PaperCut NG/MF | 4.0 9.3 (PaperCut) | PaperCut NG/MF 26.0.7 之前與 25.x 25.0.14 之前（廠商公告原文）；PaperCut Pocket、Hive 不受影響 | 升級至 26.0.7 或 25.0.14（廠商公告原文）；現行公告建議直接升 26.0.8／25.0.15 |

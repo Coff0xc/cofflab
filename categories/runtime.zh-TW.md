@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1636）
+# 運行環境 / 框架 / 瀏覽器（1641）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1636)
+### 運行環境 / 框架 / 瀏覽器 (1641)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1642,3 +1642,8 @@
 | [GHSA-vcr7-9m4q-fhcv](../entries/ghsa/GHSA-vcr7-9m4q-fhcv) 🦠 📄 | amber-otter-helper (npm) | unknown | amber-otter-helper >= 0 | 無修復版 |
 | [GHSA-79m5-m7gw-r769](../entries/ghsa/GHSA-79m5-m7gw-r769) 🦠 📄 | @roxylabss/baileys (npm) | unknown | @roxylabss/baileys >= 0 | 無修復版 |
 | [GHSA-hj3g-973j-mgx6](../entries/ghsa/GHSA-hj3g-973j-mgx6) 🦠 📄 | @xyora/baileys (npm) | unknown | @xyora/baileys >= 0 | 無修復版 |
+| [CVE-2026-162562](../entries/2026/160000/CVE-2026-162562) 📄 | PhpSpreadsheet | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | PhpSpreadsheet 至 2.4.10、3.0.0 至 3.10.10 之前、4.0.0 至 5.12.0 之前 | 3.10.10／5.12.0（2.x 線通告未載修復版） |
+| [CVE-2026-162588](../entries/2026/160000/CVE-2026-162588) 📄 | PDM | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | PDM 2.7.0 至 2.30.0 之前 | 2.30.0 |
+| [CVE-2026-162591](../entries/2026/160000/CVE-2026-162591) 📄 | python-textile | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | python-textile (textile) 4.0.7 之前 | 4.0.7 |
+| [GHSA-c378-8ppx-f5f6](../entries/ghsa/GHSA-c378-8ppx-f5f6) 🦠 📄 | @lendtod/baileys (npm) | unknown | @lendtod/baileys >= 0 | 無修復版 |
+| [GHSA-g6ww-wpw7-27c7](../entries/ghsa/GHSA-g6ww-wpw7-27c7) 🦠 📄 | @semi-bot/semi-theme-vtest1798559758 (npm) | unknown | @semi-bot/semi-theme-vtest1798559758 = 1.0.1 | 無修復版 |

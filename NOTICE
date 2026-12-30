@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5076 entries, 5168 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5100 entries, 5192 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -5103,6 +5103,9 @@ CVE-2026-103039
 CVE-2026-103119
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-103161
+  sources/hcl-advisory-103161   license unknown
+                                https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0136181
 CVE-2026-103383
   sources/vendor-advisory       license unknown
                                 https://gitlab.eclipse.org/security/cve-assignment/-/work_items/355
@@ -8365,6 +8368,9 @@ CVE-2026-149483
 CVE-2026-149491
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-cpm6-5jp8-2999
+CVE-2026-149566
+  sources/broadcom-advisory-149566  license unknown
+                                https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937
 CVE-2026-149663
   sources/cert-pl-wing-ftp-149663  license unknown
                                 https://cert.pl/posts/2026/12/CVE-2026-149663
@@ -9472,6 +9478,12 @@ CVE-2026-160591
 CVE-2026-160603
   sources/xiaobai718-ab-mercury-max1500g-command-injection-160603  license unknown
                                 https://github.com/xiaobai718-ab/CVE-2026-160603
+CVE-2026-160616
+  sources/papercut-bulletin-160616  license unknown
+                                https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/
+CVE-2026-160618
+  sources/papercut-bulletin-160618  license unknown
+                                https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/
 CVE-2026-160619
   sources/papercut-bulletin-160619  license unknown
                                 https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/
@@ -9595,6 +9607,9 @@ CVE-2026-160778
 CVE-2026-160785
   sources/dstarrepeater-voice-frame-infinite-loop-160785  license unknown
                                 https://github.com/g4klx/DStarRepeater/commit/0a6760d7f07699632dd7349804e053e28af0934f
+CVE-2026-160789
+  sources/vulncheck-advisory-160789  license unknown
+                                https://www.vulncheck.com/advisories/dibi-sql-injection-via-lmt-ofs-modifiers
 CVE-2026-160790
   sources/vulncheck-advisory-160790  license unknown
                                 https://www.vulncheck.com/advisories/mikopbx-2026.11.1-unauthenticated-path-traversal-via-cdr-v2-playback-endpoint
@@ -10036,6 +10051,9 @@ CVE-2026-162164
 CVE-2026-162177
   sources/vuldb-advisory-162177  license unknown
                                 https://vuldb.com/cve/CVE-2026-162177
+CVE-2026-162178
+  sources/vuldb-advisory-162178  license unknown
+                                https://vuldb.com/cve/CVE-2026-162178
 CVE-2026-162279
   sources/ghsa-advisory-162279  license unknown
                                 https://github.com/ruby/debug/security/advisories/GHSA-7r39-x8rp-x2hf
@@ -10147,6 +10165,51 @@ CVE-2026-162538
 CVE-2026-162547
   sources/vulncheck-advisory-162547  license unknown
                                 https://www.vulncheck.com/advisories/krayin-crm-before-2.2.8-unauthenticated-import-file-disclosure-via-storage-imports
+CVE-2026-162562
+  sources/vulncheck-advisory-162562  license unknown
+                                https://www.vulncheck.com/advisories/phpspreadsheet-through-2.4.10-3.0.0-before-3.10.10-and-4.0.0-before-5.12.0-denial-of-service-via-html-colspan
+CVE-2026-162563
+  sources/vulncheck-advisory-162563  license unknown
+                                https://www.vulncheck.com/advisories/xwiki-platform-before-16.10.20-17.10.16-18.4.10-and-18.10.1-path-traversal-via-actionfilter
+CVE-2026-162564
+  sources/orange-advisory-162564  license unknown
+                                https://advisories.orangecyberdefense.com/advisories/182
+CVE-2026-162566
+  sources/vulncheck-advisory-162566  license unknown
+                                https://www.vulncheck.com/advisories/opendcim-20.01-before-26.02-authentication-bypass-via-default-ldap-credential
+CVE-2026-162571
+  sources/vulncheck-advisory-162571  license unknown
+                                https://www.vulncheck.com/advisories/seal-report-before-10.3.3-missing-authorization-via-view-parameters-enabling-file-read
+CVE-2026-162574
+  sources/vulncheck-advisory-162574  license unknown
+                                https://www.vulncheck.com/advisories/craftplan-before-0.6.2-privilege-escalation-via-role-parameter-in-registration
+CVE-2026-162575
+  sources/vulncheck-advisory-162575  license unknown
+                                https://www.vulncheck.com/advisories/bluekitchen-btstack-before-1.8.3-out-of-bounds-write-via-mesh-segment-reassembly
+CVE-2026-162577
+  sources/vulncheck-advisory-162577  license unknown
+                                https://www.vulncheck.com/advisories/youtube-dl-rest-through-commit-7707808-os-command-injection-via-y2b-subtitle
+CVE-2026-162579
+  sources/vulncheck-advisory-162579  license unknown
+                                https://www.vulncheck.com/advisories/dograh-before-1.56.0-unauthenticated-object-write-and-delete-via-minio-bucket-policy
+CVE-2026-162584
+  sources/vulncheck-advisory-162584  license unknown
+                                https://www.vulncheck.com/advisories/aralez-before-0.96.2-incorrect-authorization-via-forward-auth-redirect-responses
+CVE-2026-162585
+  sources/vulncheck-advisory-162585  license unknown
+                                https://www.vulncheck.com/advisories/ycode-before-1.45.11-missing-authorization-via-default-designer-role
+CVE-2026-162586
+  sources/vulncheck-advisory-162586  license unknown
+                                https://www.vulncheck.com/advisories/pika-before-0.3.1-os-command-injection-via-token-in-agent-install-sh
+CVE-2026-162588
+  sources/vulncheck-advisory-162588  license unknown
+                                https://www.vulncheck.com/advisories/pdm-2.7.0-before-2.30.0-global-configuration-override-via-tool-pdm-options
+CVE-2026-162589
+  sources/vulncheck-advisory-162589  license unknown
+                                https://www.vulncheck.com/advisories/sogo-before-5.12.15-xss-via-event-handlers-in-replied-or-forwarded-mail
+CVE-2026-162591
+  sources/vulncheck-advisory-162591  license unknown
+                                https://www.vulncheck.com/advisories/python-textile-before-4.0.7-redos-via-noteref-bracket-parsing
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -12589,6 +12652,9 @@ CVE-2026-93952
 CVE-2026-94127
   sources/f5-advisory           license unknown
                                 https://my.f5.com/manage/s/article/K000162605
+CVE-2026-94182
+  sources/papercut-bulletin-94182  license unknown
+                                https://www.papercut.com/kb/Main/security-bulletin-dec-2026/
 CVE-2026-94290
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-94290
@@ -13883,6 +13949,9 @@ GHSA-9x75-j8rc-73pg
 GHSA-c2wq-582m-v2q5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-c2wq-582m-v2q5
+GHSA-c378-8ppx-f5f6
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-c378-8ppx-f5f6
 GHSA-c3gc-3j29-2fc6
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-c3gc-3j29-2fc6
@@ -14150,6 +14219,9 @@ GHSA-g5c8-w9fp-h5vm
 GHSA-g6rw-rh6x-qfc3
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-g6rw-rh6x-qfc3
+GHSA-g6ww-wpw7-27c7
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-g6ww-wpw7-27c7
 GHSA-g7h5-jhg6-xf56
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-g7h5-jhg6-xf56
