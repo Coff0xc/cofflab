@@ -1,8 +1,8 @@
-# Web / CMS（1198）
+# Web / CMS（1200）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1198)
+### Web / CMS (1200)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -354,7 +354,7 @@
 | [CVE-2026-139990](../entries/2026/130000/CVE-2026-139990) 📄 | GLPI | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GLPI 11.0.0–11.0.8 | 11.0.9 |
 | [CVE-2026-89435](../entries/2026/080000/CVE-2026-89435) 📄 | Formidable Forms (WordPress plugin) | 3.1 8.8 (Wordfence) | Formidable Forms 6.35 及之前版本（僅免費版，未安裝 Formidable Pro 的網站） | unknown |
 | [CVE-2026-9273](../entries/2026/000000/CVE-2026-9273) 📄 | Kadence Memberships | 3.1 9.3 (Wordfence) | Kadence Memberships（WordPress）4.0.0 及之前版本 | 4.0.1 |
-| [CVE-2026-93584](../entries/2026/090000/CVE-2026-93584) 📄 | OTRS | 3.1 8.6 (OTRS) | OTRS 2024.3.1–2026.8.1（Survey 元件） | 升級至 2026.8.2 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
+| [CVE-2026-93584](../entries/2026/090000/CVE-2026-93584) 🔥 📄 | OTRS | 4.0 9.9 (OTRS); 3.1 9.1 (OTRS) | OTRS 2024.3.1 至 2026.8.1；OTRS 8.0.x 或 2024.1.x 至 2024.2.x 且裝有 Survey 模組（廠商通告 OSA-2026-19 原文） | 升級至 OTRS 2026.8.2 或更新版本（廠商通告 OSA-2026-19） |
 | [CVE-2026-96408](../entries/2026/090000/CVE-2026-96408) 📄 | Movable Type | 4.0 9.3 (JPCERT); 3.0 9.4 (JPCERT) | Movable Type（升級腳本） | 升級至 Movable Type 9.3.0、9.0.10、8.8.6 或 8.0.13（依分支，廠商 Six Apart 安全更新與 JVN91153973，2026-12-27 重跑核對） |
 | [CVE-2026-97291](../entries/2026/090000/CVE-2026-97291) | Schema & Structured Data for WP & AMP | 3.1 8.8 (Patchstack) | Schema & Structured Data for WP & AMP ≤ 1.66 | 升級至 1.67 或更新版本（CVE 記錄 CNA solutions 原文，2026-12-22 重跑核對） |
 | [CVE-2026-97657](../entries/2026/090000/CVE-2026-97657) | Abandoned Cart Pro for WooCommerce | 3.1 9.8 (Wordfence) | Abandoned Cart Pro for WooCommerce ≤ 10.8.0 | unknown |
@@ -1204,3 +1204,5 @@
 | [CVE-2026-162585](../entries/2026/160000/CVE-2026-162585) 📄 | Ycode | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Ycode 1.45.11 之前 | 1.45.11 |
 | [CVE-2026-162589](../entries/2026/160000/CVE-2026-162589) 📄 | SOGo | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | SOGo 5.12.15 之前 | 5.12.15 |
 | [CVE-2026-94182](../entries/2026/090000/CVE-2026-94182) 🔥 📄 | PaperCut NG/MF | 4.0 9.3 (PaperCut) | PaperCut NG/MF 26.0.7 之前與 25.x 25.0.14 之前（廠商公告原文）；PaperCut Pocket、Hive 不受影響 | 升級至 26.0.7 或 25.0.14（廠商公告原文）；現行公告建議直接升 26.0.8／25.0.15 |
+| [CVE-2026-160799](../entries/2026/160000/CVE-2026-160799) 📄 | Krayin CRM | 4.0 8.5 (VulnCheck); 3.1 8.1 (VulnCheck) | Krayin CRM 2.2.9 之前 | 2.2.9 |
+| [CVE-2026-82030](../entries/2026/080000/CVE-2026-82030) 📄 | Invoice Ninja | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | Invoice Ninja 至 5.14.3 | 通告未載明修復版 |

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1641)
+# Runtime / Framework / Browser (1649)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1641)
+### Runtime / Framework / Browser (1649)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1647,3 +1647,11 @@
 | [CVE-2026-162591](../entries/2026/160000/CVE-2026-162591) 📄 | python-textile | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | python-textile (textile) 4.0.7 之前 | 4.0.7 |
 | [GHSA-c378-8ppx-f5f6](../entries/ghsa/GHSA-c378-8ppx-f5f6) 🦠 📄 | @lendtod/baileys (npm) | unknown | @lendtod/baileys >= 0 | 無修復版 |
 | [GHSA-g6ww-wpw7-27c7](../entries/ghsa/GHSA-g6ww-wpw7-27c7) 🦠 📄 | @semi-bot/semi-theme-vtest1798559758 (npm) | unknown | @semi-bot/semi-theme-vtest1798559758 = 1.0.1 | 無修復版 |
+| [CVE-2026-148953](../entries/2026/140000/CVE-2026-148953) 📄 | Apache ActiveMQ Classic | 3.1 9.8 (Apache) | Apache ActiveMQ Client／All／ActiveMQ 5.19.13 之前、6.0.0 至 6.4.1 之前（NVD 記錄原文） | 6.4.1（廠商通告建議升級版）；5.x 線修 5.19.13 |
+| [CVE-2026-162629](../entries/2026/160000/CVE-2026-162629) 📄 | eProsima Fast DDS | 4.0 8.7 (GitHub) | eProsima Fast DDS 2.6.13／2.14.8／3.2.6／3.6.3 之前 | 2.6.13／2.14.8／3.2.6／3.6.3 |
+| [CVE-2026-162631](../entries/2026/160000/CVE-2026-162631) 📄 | eProsima Fast DDS | 3.1 9.8 (GitHub) | eProsima Fast DDS 2.6.13／2.14.8／3.2.6／3.6.3 之前 | 2.6.13／2.14.8／3.2.6／3.6.3 |
+| [CVE-2026-162644](../entries/2026/160000/CVE-2026-162644) 📄 | eProsima Fast DDS | 4.0 9.3 (GitHub) | eProsima Fast DDS 2.6.13／2.14.8／3.2.6／3.6.3 之前 | 2.6.13／2.14.8／3.2.6／3.6.3 |
+| [CVE-2026-162645](../entries/2026/160000/CVE-2026-162645) 📄 | eProsima Fast DDS | 4.0 8.7 (GitHub) | eProsima Fast DDS 2.6.13／2.14.8／3.2.6／3.6.3 之前 | 2.6.13／2.14.8／3.2.6／3.6.3 |
+| [GHSA-6qrc-vh2m-36wh](../entries/ghsa/GHSA-6qrc-vh2m-36wh) 🦠 📄 | ug-env-switch-ball (npm) | unknown | ug-env-switch-ball >= 0 | 無修復版 |
+| [GHSA-8244-9r4x-jr93](../entries/ghsa/GHSA-8244-9r4x-jr93) 🦠 📄 | paasprint-sdk (npm) | unknown | paasprint-sdk >= 0 | 無修復版 |
+| [GHSA-f8g9-ggxx-fwr7](../entries/ghsa/GHSA-f8g9-ggxx-fwr7) 🦠 📄 | sftc-advance-components (npm) | unknown | sftc-advance-components >= 0 | 無修復版 |

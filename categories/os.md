@@ -1,8 +1,8 @@
-# OS / System / DevOps (704)
+# OS / System / DevOps (705)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (704)
+### OS / System / DevOps (705)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -710,3 +710,4 @@
 | [CVE-2026-103161](../entries/2026/100000/CVE-2026-103161) 📄 | HCL BigFix Server Automation | 3.1 9.1 (HCL) | 通告未載明受影響版本範圍 | 通告未載明修復版（見 HCL KB0136181） |
 | [CVE-2026-149566](../entries/2026/140000/CVE-2026-149566) 🔥 📄 | VMware vCenter | 3.1 7.2 (Broadcom) | VMware vCenter 9.1.x.x、9.0.x.x、8.0；VMware Cloud Foundation (vCenter) 5.x；VMware Telco Cloud Platform (vCenter) 3.0／4.x／5.0.x／5.1.x／5.2；VMware Telco Cloud Infrastructure (vCenter) 3.0（NVD 記錄原文） | vCenter 9.1.x.x 修 9.1.2.0100、8.0 修 8.0 U3n；9.0.x.x 與 Cloud Foundation／Telco 各線依廠商通告處置（NVD 記錄原文） |
 | [CVE-2026-162586](../entries/2026/160000/CVE-2026-162586) 📄 | Pika | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Pika 0.3.1 之前 | 0.3.1 |
+| [CVE-2026-157840](../entries/2026/150000/CVE-2026-157840) 📄 | Linux kernel | 3.1 9.8 (NVD) | Linux 核心（ipv4／ipv6 雙棧且有對外 TCP／UDP 埠者；修復提交見 git.kernel.org stable，通告未載明受影響版本界限） | 7.4／7.3.11／6.18.71（研究者通告口徑）；各 stable 線修復提交見 NVD 記錄引用 |

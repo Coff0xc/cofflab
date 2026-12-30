@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5102 entries, 5194 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5114 entries, 5206 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -8252,6 +8252,9 @@ CVE-2026-148948
 CVE-2026-148952
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-148952
+CVE-2026-148953
+  sources/apache-advisory-148953  license unknown
+                                https://lists.apache.org/thread.html/8bj9z61frp06go9zlfpr5czo004z310j
 CVE-2026-148954
   sources/longqx223-advisory    license unknown
                                 https://github.com/longqx223/firmware-update-advisories/blob/main/D-Link-DIR-816-A1/2026-11-17-D-Link-DIR-816-A1-unsigned-firmware-update-advisory-EN.pdf
@@ -9118,6 +9121,9 @@ CVE-2026-157312
 CVE-2026-15748
   sources/wordfence-advisory    license unknown
                                 https://www.wordfence.com/threat-intel/vulnerabilities/id/263ac05d-f1ca-46e3-a43e-3b45eb8066d4?source=cve
+CVE-2026-157840
+  sources/nvd-advisory-157840   license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-157840
 CVE-2026-157865
   sources/prismiq-arize-cve-2026-157865  license unknown
                                 https://prismiqsecurity.com.au/research/arize-phoenix-password-reset-poisoning/
@@ -9631,6 +9637,9 @@ CVE-2026-160795
 CVE-2026-160797
   sources/vulncheck-advisory-160797  license unknown
                                 https://www.vulncheck.com/advisories/simple-client-dashboard-2.1.7.30-privilege-escalation-via-settings-rest-api
+CVE-2026-160799
+  sources/vulncheck-advisory-160799  license unknown
+                                https://www.vulncheck.com/advisories/krayin-crm-before-2.2.9-account-takeover-via-host-header-poisoning-in-admin-password-reset
 CVE-2026-160819
   sources/xwiki-platform-wikimanager-rce-160819  license unknown
                                 https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-4q5f-cqm8-gc83
@@ -10057,6 +10066,9 @@ CVE-2026-162177
 CVE-2026-162178
   sources/vuldb-advisory-162178  license unknown
                                 https://vuldb.com/cve/CVE-2026-162178
+CVE-2026-162192
+  sources/vuldb-advisory-162192  license unknown
+                                https://vuldb.com/cve/CVE-2026-162192
 CVE-2026-162279
   sources/ghsa-advisory-162279  license unknown
                                 https://github.com/ruby/debug/security/advisories/GHSA-7r39-x8rp-x2hf
@@ -10213,6 +10225,18 @@ CVE-2026-162589
 CVE-2026-162591
   sources/vulncheck-advisory-162591  license unknown
                                 https://www.vulncheck.com/advisories/python-textile-before-4.0.7-redos-via-noteref-bracket-parsing
+CVE-2026-162629
+  sources/ghsa-advisory-162629  license unknown
+                                https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-g355-8h7f-6w8v
+CVE-2026-162631
+  sources/ghsa-advisory-162631  license unknown
+                                https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-f5r5-m785-f5wg
+CVE-2026-162644
+  sources/ghsa-advisory-162644  license unknown
+                                https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-f5r6-qvhq-mx93
+CVE-2026-162645
+  sources/ghsa-advisory-162645  license unknown
+                                https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-mg54-9fm8-xvf3
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -11954,6 +11978,9 @@ CVE-2026-81963
 CVE-2026-82026
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82026
+CVE-2026-82030
+  sources/vulncheck-advisory-82030  license unknown
+                                https://www.vulncheck.com/advisories/invoice-ninja-through-5.14.3-two-factor-authentication-bypass-via-oauth-login
 CVE-2026-82033
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82033
@@ -13460,6 +13487,9 @@ GHSA-6mrw-p8fh-9fhh
 GHSA-6pcj-3qhj-gqqh
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6pcj-3qhj-gqqh
+GHSA-6qrc-vh2m-36wh
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-6qrc-vh2m-36wh
 GHSA-6r74-8jf3-hc6r
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6r74-8jf3-hc6r
@@ -13634,6 +13664,9 @@ GHSA-7x9j-4c9p-hxg7
 GHSA-7xj8-45vp-43j4
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7xj8-45vp-43j4
+GHSA-8244-9r4x-jr93
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-8244-9r4x-jr93
 GHSA-825j-3r8x-h65v
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-825j-3r8x-h65v
@@ -14108,6 +14141,9 @@ GHSA-f7h8-ccf5-65gg
 GHSA-f898-wmj8-8mf4
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-f898-wmj8-8mf4
+GHSA-f8g9-ggxx-fwr7
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-f8g9-ggxx-fwr7
 GHSA-f8mw-ch7j-3r8f
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f8mw-ch7j-3r8f

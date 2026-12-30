@@ -1,8 +1,8 @@
-# 網路與安全（1192）
+# 網路與安全（1193）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1192)
+### 網路與安全 (1193)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1198,3 +1198,4 @@
 | [CVE-2026-162575](../entries/2026/160000/CVE-2026-162575) 📄 | BTstack | 4.0 8.6 (VulnCheck); 3.1 8.0 (VulnCheck) | BlueKitchen BTstack 1.8.3 之前 | 1.8.3 |
 | [CVE-2026-162584](../entries/2026/160000/CVE-2026-162584) 📄 | Aralez | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Aralez 0.96.2 之前 | 0.96.2 |
 | [CVE-2026-71999](../entries/2026/070000/CVE-2026-71999) 📄 | Robustel M1200 | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Robustel M1200 韌體 5.3.7 之前 | 5.3.7 |
+| [CVE-2026-162192](../entries/2026/160000/CVE-2026-162192) 📄 | Tenda AC6 | 4.0 8.5 (VulDB); 3.1 9.1 (VulDB) | Tenda AC6 15.03.05.19／15.03.05.20 | 通告未載明修復版 |

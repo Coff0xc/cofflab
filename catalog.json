@@ -1,16 +1,16 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-30T17:41:43Z",
+  "generated": "2026-12-30T18:44:56Z",
   "kev_catalog_version": "2026.12.30",
-  "entries": 5102,
+  "entries": 5114,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1882,
     "kev_population": 1882,
     "kev_missing_dates": 0,
-    "wild_reported_to_ingested_median_days": 16,
-    "wild_reported_to_ingested_n": 183,
-    "wild_population": 1848,
+    "wild_reported_to_ingested_median_days": 16.0,
+    "wild_reported_to_ingested_n": 184,
+    "wild_population": 1849,
     "wild_missing_dates": 1665
   },
   "items": [
@@ -35739,15 +35739,21 @@
         "en": "OTRS",
         "zh-TW": "OTRS"
       },
-      "score": "3.1 8.6 (OTRS)",
-      "affected": "OTRS 2024.3.1–2026.8.1（Survey 元件）",
-      "fixed": "升級至 2026.8.2 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對）",
+      "score": "4.0 9.9 (OTRS); 3.1 9.1 (OTRS)",
+      "affected": "OTRS 2024.3.1 至 2026.8.1；OTRS 8.0.x 或 2024.1.x 至 2024.2.x 且裝有 Survey 模組（廠商通告 OSA-2026-19 原文）",
+      "fixed": "升級至 OTRS 2026.8.2 或更新版本（廠商通告 OSA-2026-19）",
       "category": "web",
       "cvss": [
         {
+          "version": "4.0",
+          "score": 9.9,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:H/SI:L/SA:N",
+          "source": "OTRS"
+        },
+        {
           "version": "3.1",
-          "score": 8.6,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
           "source": "OTRS"
         }
       ],
@@ -35762,7 +35768,7 @@
       "repro": "Partial",
       "verified": false,
       "kev": false,
-      "in_the_wild": false,
+      "in_the_wild": true,
       "malware": false,
       "code_available": false,
       "epss": {
@@ -35772,18 +35778,23 @@
       },
       "tags": [
         "web",
+        "in-the-wild",
         "sqli"
       ],
       "collected": "2026-12-01",
       "path": "entries/2026/090000/CVE-2026-93584",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級至 OTRS 2026.8.2 或更新版本（廠商通告 OSA-2026-19）；8.0.x 與 2024.1.x 至 2024.2.x 裝有 Survey 模組者依廠商指引處置。",
+        "workaround": "未升級前將 OTRS 外部前端限制為可信網路存取，或停用／下線外部 Survey 端點（/api/frontend/external/survey/），避免未認證遠端觸及 PublicSurveyKey 參數（通告載明僅需外部前端可存取即可利用）。",
+        "detection": "無公開 IOC。核查外部前端日誌中 /api/frontend/external/survey/ 請求的異常 PublicSurveyKey 值（SQL 語法、布林／時間盲注特徵）、資料庫帳號的異常查詢與工單／客戶／用戶記錄的非預期讀寫；命中視為可能已遭利用並保全日誌。"
+      },
       "purl": null,
-      "updated": "2026-12-28",
+      "updated": "2026-12-30",
       "timeline": {
         "disclosed": "2026-11-23",
         "kev_added": null,
         "kev_due": null,
-        "wild_first_reported": null,
+        "wild_first_reported": "2026-12-30",
         "patch_available": null,
         "ingested": "2026-12-01"
       },
@@ -35805,20 +35816,37 @@
               "last_affected": "2026.8.1"
             }
           ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2024.1.x"
+            },
+            {
+              "last_affected": "2024.2.x"
+            }
+          ]
         }
       ],
       "fix_status": "patched",
-      "normalized_score": 8.6,
+      "normalized_score": 9.9,
       "scores": [
         {
-          "version": "3.1",
-          "score": 8.6,
+          "version": "4.0",
+          "score": 9.9,
           "source": "OTRS",
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N"
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:H/SI:L/SA:N"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "OTRS",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
         }
       ],
-      "priority": "P3",
-      "rationale": "CVSS 8.6 >= 8.5",
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 9.9 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
@@ -129716,6 +129744,206 @@
       },
       "buildable": true,
       "env_ref": "papercut-ng-mf"
+    },
+    {
+      "id": "CVE-2026-160799",
+      "product": {
+        "en": "Krayin CRM",
+        "zh-TW": "Krayin CRM"
+      },
+      "score": "4.0 8.5 (VulnCheck); 3.1 8.1 (VulnCheck)",
+      "affected": "Krayin CRM 2.2.9 之前",
+      "fixed": "2.2.9",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-640"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/160000/CVE-2026-160799",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-160799",
+          "upstream": "https://www.vulncheck.com/advisories/krayin-crm-before-2.2.9-account-takeover-via-host-header-poisoning-in-admin-password-reset",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.2.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.5,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.5 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "krayin-crm"
+    },
+    {
+      "id": "CVE-2026-82030",
+      "product": {
+        "en": "Invoice Ninja",
+        "zh-TW": "Invoice Ninja"
+      },
+      "score": "4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck)",
+      "affected": "Invoice Ninja 至 5.14.3",
+      "fixed": "通告未載明修復版",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.1,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.4,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-308"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/080000/CVE-2026-82030",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-82030",
+          "upstream": "https://www.vulncheck.com/advisories/invoice-ninja-through-5.14.3-two-factor-authentication-bypass-via-oauth-login",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "5.14.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.1,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.1,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.4,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.1 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "invoice-ninja"
     },
     {
       "id": "CVE-2026-40217",
@@ -298675,6 +298903,117 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2026-162192",
+      "product": {
+        "en": "Tenda AC6",
+        "zh-TW": "Tenda AC6"
+      },
+      "score": "4.0 8.5 (VulDB); 3.1 9.1 (VulDB)",
+      "affected": "Tenda AC6 15.03.05.19／15.03.05.20",
+      "fixed": "通告未載明修復版",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/160000/CVE-2026-162192",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "vuldb-advisory-162192",
+          "upstream": "https://vuldb.com/cve/CVE-2026-162192",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "15.03.05.19"
+            },
+            {
+              "last_affected": "15.03.05.19"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "15.03.05.20"
+            },
+            {
+              "last_affected": "15.03.05.20"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.1,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "source": "VulDB",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "VulDB",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.1 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -455910,6 +456249,669 @@
       "env_ref": "semi-bot-semi-theme-vtest1798559758-npm"
     },
     {
+      "id": "CVE-2026-148953",
+      "product": {
+        "en": "Apache ActiveMQ Classic",
+        "zh-TW": "Apache ActiveMQ Classic"
+      },
+      "score": "3.1 9.8 (Apache)",
+      "affected": "Apache ActiveMQ Client／All／ActiveMQ 5.19.13 之前、6.0.0 至 6.4.1 之前（NVD 記錄原文）",
+      "fixed": "6.4.1（廠商通告建議升級版）；5.x 線修 5.19.13",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Apache"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "deserialization"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/140000/CVE-2026-148953",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "apache-advisory-148953",
+          "upstream": "https://lists.apache.org/thread.html/8bj9z61frp06go9zlfpr5czo004z310j",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "fixed": "6.4.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Apache",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "apache-activemq-classic"
+    },
+    {
+      "id": "CVE-2026-162629",
+      "product": {
+        "en": "eProsima Fast DDS",
+        "zh-TW": "eProsima Fast DDS"
+      },
+      "score": "4.0 8.7 (GitHub)",
+      "affected": "eProsima Fast DDS 2.6.13／2.14.8／3.2.6／3.6.3 之前",
+      "fixed": "2.6.13／2.14.8／3.2.6／3.6.3",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+          "source": "GitHub"
+        }
+      ],
+      "cwe": [
+        "CWE-617"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/160000/CVE-2026-162629",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-162629",
+          "upstream": "https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-g355-8h7f-6w8v",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.6.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.7,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "GitHub",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.7 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "eprosima-fast-dds"
+    },
+    {
+      "id": "CVE-2026-162631",
+      "product": {
+        "en": "eProsima Fast DDS",
+        "zh-TW": "eProsima Fast DDS"
+      },
+      "score": "3.1 9.8 (GitHub)",
+      "affected": "eProsima Fast DDS 2.6.13／2.14.8／3.2.6／3.6.3 之前",
+      "fixed": "2.6.13／2.14.8／3.2.6／3.6.3",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GitHub"
+        }
+      ],
+      "cwe": [
+        "CWE-121"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/160000/CVE-2026-162631",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-162631",
+          "upstream": "https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-f5r5-m785-f5wg",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.6.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GitHub",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "eprosima-fast-dds"
+    },
+    {
+      "id": "CVE-2026-162644",
+      "product": {
+        "en": "eProsima Fast DDS",
+        "zh-TW": "eProsima Fast DDS"
+      },
+      "score": "4.0 9.3 (GitHub)",
+      "affected": "eProsima Fast DDS 2.6.13／2.14.8／3.2.6／3.6.3 之前",
+      "fixed": "2.6.13／2.14.8／3.2.6／3.6.3",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "GitHub"
+        }
+      ],
+      "cwe": [
+        "CWE-122"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/160000/CVE-2026-162644",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-162644",
+          "upstream": "https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-f5r6-qvhq-mx93",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.6.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "GitHub",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "eprosima-fast-dds"
+    },
+    {
+      "id": "CVE-2026-162645",
+      "product": {
+        "en": "eProsima Fast DDS",
+        "zh-TW": "eProsima Fast DDS"
+      },
+      "score": "4.0 8.7 (GitHub)",
+      "affected": "eProsima Fast DDS 2.6.13／2.14.8／3.2.6／3.6.3 之前",
+      "fixed": "2.6.13／2.14.8／3.2.6／3.6.3",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "GitHub"
+        }
+      ],
+      "cwe": [
+        "CWE-125"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/160000/CVE-2026-162645",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-162645",
+          "upstream": "https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-mg54-9fm8-xvf3",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.6.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.7,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "GitHub",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.7 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "eprosima-fast-dds"
+    },
+    {
+      "id": "GHSA-6qrc-vh2m-36wh",
+      "product": {
+        "en": "ug-env-switch-ball (npm)",
+        "zh-TW": "ug-env-switch-ball (npm)"
+      },
+      "score": "unknown",
+      "affected": "ug-env-switch-ball >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/ghsa/GHSA-6qrc-vh2m-36wh",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/ug-env-switch-ball"
+      ],
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-6qrc-vh2m-36wh",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ug-env-switch-ball-npm"
+    },
+    {
+      "id": "GHSA-8244-9r4x-jr93",
+      "product": {
+        "en": "paasprint-sdk (npm)",
+        "zh-TW": "paasprint-sdk (npm)"
+      },
+      "score": "unknown",
+      "affected": "paasprint-sdk >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/ghsa/GHSA-8244-9r4x-jr93",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/paasprint-sdk"
+      ],
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-8244-9r4x-jr93",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "paasprint-sdk-npm"
+    },
+    {
+      "id": "GHSA-f8g9-ggxx-fwr7",
+      "product": {
+        "en": "sftc-advance-components (npm)",
+        "zh-TW": "sftc-advance-components (npm)"
+      },
+      "score": "unknown",
+      "affected": "sftc-advance-components >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/ghsa/GHSA-f8g9-ggxx-fwr7",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/sftc-advance-components"
+      ],
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-f8g9-ggxx-fwr7",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "sftc-advance-components-npm"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -561991,6 +562993,82 @@
       ],
       "priority": "P3",
       "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-157840",
+      "product": {
+        "en": "Linux kernel",
+        "zh-TW": "Linux kernel"
+      },
+      "score": "3.1 9.8 (NVD)",
+      "affected": "Linux 核心（ipv4／ipv6 雙棧且有對外 TCP／UDP 埠者；修復提交見 git.kernel.org stable，通告未載明受影響版本界限）",
+      "fixed": "7.4／7.3.11／6.18.71（研究者通告口徑）；各 stable 線修復提交見 NVD 記錄引用",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-843"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/150000/CVE-2026-157840",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "nvd-advisory-157840",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-157840",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
