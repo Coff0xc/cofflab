@@ -1,0 +1,18 @@
+{
+  "id": "GHSA-6x4v-445f-mwh8",
+  "type": "malware",
+  "published": "2026-12-30T22:13:08Z",
+  "package": {
+    "ecosystem": "npm",
+    "name": "supermap-plugin"
+  },
+  "vulnerable_version_range": "= 1.1.4, = 1.1.5",
+  "first_patched_version": null,
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-6x4v-445f-mwh8"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; PoC code not included."
+}

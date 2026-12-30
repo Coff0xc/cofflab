@@ -1,0 +1,25 @@
+id: GHSA-6x4v-445f-mwh8
+category: runtime
+aliases: []
+product: supermap-plugin (npm)
+product_en: supermap-plugin (npm)
+product_zh_tw: supermap-plugin (npm)
+vendor: npm
+cwe:
+- CWE-506
+affected: supermap-plugin = 1.1.4, = 1.1.5
+fixed: 無修復版
+advisory:
+- name: GHSA-6x4v-445f-mwh8
+  url: https://github.com/advisories/GHSA-6x4v-445f-mwh8
+  published: '2026-12-30'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依惡意包先例入庫，PoC 程式碼不收。GHSA 通告（type=malware、published 2026-12-30T22:13:08Z）：npm 包 supermap-plugin = 1.1.4, = 1.1.5 為惡意包，通告稱已安裝或執行該包的電腦應視為完全受控，須在另一台電腦輪換全部密鑰與憑證，移除包不保證清除全部惡意軟體。通告無修復版本（first_patched_version 為空）。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-30：通告快照核對吻合（type=malware、CWE-506、supermap-plugin = 1.1.4, = 1.1.5、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-30'
+purl:
+- pkg:npm/supermap-plugin
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
