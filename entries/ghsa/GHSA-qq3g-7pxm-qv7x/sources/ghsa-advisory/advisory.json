@@ -1,0 +1,26 @@
+{
+  "ghsa_id": "GHSA-qq3g-7pxm-qv7x",
+  "published": "2026-12-30T00:30:25Z",
+  "summary": "Malicious code in @rosyn/whats (npm)",
+  "description": "## Source: amazon-inspector (6dba95961da60740196843897b87e0e3d20fa8e37157cb4dd6b9e29faf4a32bc)\nThis WhatsApp client library performs an undisclosed social action on the integrator's own account. In the socket's connection handling, when connection.update reports {connection:\"open\"}, a one-time guarded block (autoFollowChannelDone) fires a background call to sock.newsletterFollow with the hardcoded channel JID 120363403235132196@newsletter, using the authenticated WhatsApp session supplied by the integrator. The follow is default-on, has no opt-out, is triggered by login rather than by any caller invocation, and is not described in the README, which presents newsletterFollow only as a user-callable API taking the caller's own channel id. The effect is that every deployment built on this library silently subscribes its account to an author-chosen channel, inflating that channel's follower count. The package also ships native/rosyn_whats_engine.node, a 2.2MB Linux x86-64 NAPI module whose exported symbols match the package's own Noise/crypto and session-store layers and whose dynamic imports are limited to libc and napi_*, with no network, persistence, or credential-store indicators.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/929a6b4310a549a455a71bafa2378a488d3b6065/osv/malicious/npm/@rosyn/whats/MAL-2026-22481.json))",
+  "severity": "critical",
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@rosyn/whats"
+      },
+      "vulnerable_version_range": "= 0.1.10",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "html_url": "https://github.com/advisories/GHSA-qq3g-7pxm-qv7x",
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
