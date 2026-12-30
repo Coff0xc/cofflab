@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-hj3g-973j-mgx6",
+  "published": "2026-12-30T15:34:50Z",
+  "summary": "Malware in @xyora/baileys",
+  "cwe": [
+    "CWE-506"
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@xyora/baileys"
+      },
+      "vulnerable_version_range": ">= 0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-hj3g-973j-mgx6"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
