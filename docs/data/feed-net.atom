@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-30T16:45:42Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-30T17:41:43Z</updated>
 <entry><title>CVE-2026-89170 Nokia NCOM</title><id>urn:cofflab:CVE-2026-89170</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-89170"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2026-71999 Robustel M1200</title><id>urn:cofflab:CVE-2026-71999</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-71999"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-61395 Nokia CMM</title><id>urn:cofflab:CVE-2026-61395</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-61395"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-162584 Aralez</title><id>urn:cofflab:CVE-2026-162584</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162584"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162575 BTstack</title><id>urn:cofflab:CVE-2026-162575</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162575"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2026-160086 authentik</title><id>urn:cofflab:CVE-2026-160086</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160086"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2021-44168 Fortinet FortiOS</title><id>urn:cofflab:CVE-2021-44168</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-44168"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2021-42321 Microsoft Exchange Server</title><id>urn:cofflab:CVE-2021-42321</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-42321"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2021-40870 Aviatrix Controller</title><id>urn:cofflab:CVE-2021-40870</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-40870"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>

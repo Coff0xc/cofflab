@@ -1,8 +1,8 @@
-# AI / LLM（270）
+# AI / LLM（271）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (270)
+### AI / LLM (271)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -276,3 +276,4 @@
 | [CVE-2026-162428](../entries/2026/160000/CVE-2026-162428) 📄 | Mission Control | 4.0 8.5 (VulnCheck); 3.1 6.5 (VulnCheck) | Mission Control 3.0.0 之前版本 | 升級至 3.0.0 |
 | [CVE-2026-162535](../entries/2026/160000/CVE-2026-162535) 📄 | Piflow | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Piflow 2.0.0 至 2.0.1 | 通告未載明修復版 |
 | [CVE-2026-162579](../entries/2026/160000/CVE-2026-162579) 📄 | Dograh | 4.0 8.8 (VulnCheck); 3.1 9.4 (VulnCheck) | Dograh 1.56.0 之前 | 1.56.0 |
+| [CVE-2026-160460](../entries/2026/160000/CVE-2026-160460) 📄 | Langfuse | 4.0 9.4 (NVD) | Langfuse 3.140.0 至 3.227.2、4.0.0 至 4.105.0 | 3.227.3／4.106.0 |

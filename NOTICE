@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5100 entries, 5192 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5102 entries, 5194 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9412,6 +9412,9 @@ CVE-2026-160446
 CVE-2026-160458
   sources/cinc-advisory-160458  license unknown
                                 https://cinc.sh/blog/2026/12/cve-2026-160458-oc-id-links/
+CVE-2026-160460
+  sources/nvd-advisory-160460   license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-160460
 CVE-2026-160464
   sources/glinet-ping-traceroute-command-injection-160464  license unknown
                                 https://vuldb.com/vuln/465790
@@ -11536,6 +11539,9 @@ CVE-2026-71965
 CVE-2026-71991
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71991
+CVE-2026-71999
+  sources/vulncheck-advisory-71999  license unknown
+                                https://www.vulncheck.com/advisories/robustel-m1200-before-5.3.7-unauthenticated-os-command-injection-via-login-username
 CVE-2026-72529
   sources/kaspersky-advisory    license unknown
                                 https://ics-cert.kaspersky.com/advisories/2026/08/11/trueconf-server-missing-authentication-for-critical-function/

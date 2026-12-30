@@ -1,8 +1,8 @@
-# 網路與安全（1191）
+# 網路與安全（1192）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1191)
+### 網路與安全 (1192)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1197,3 +1197,4 @@
 | [CVE-2026-162178](../entries/2026/160000/CVE-2026-162178) 📄 | TOTOLINK A3700R | 4.0 8.6 (VulDB); 3.1 9.9 (VulDB) | TOTOLINK A3700R 9.1.2u.6322_20220609 | 通告未載明修復版 |
 | [CVE-2026-162575](../entries/2026/160000/CVE-2026-162575) 📄 | BTstack | 4.0 8.6 (VulnCheck); 3.1 8.0 (VulnCheck) | BlueKitchen BTstack 1.8.3 之前 | 1.8.3 |
 | [CVE-2026-162584](../entries/2026/160000/CVE-2026-162584) 📄 | Aralez | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Aralez 0.96.2 之前 | 0.96.2 |
+| [CVE-2026-71999](../entries/2026/070000/CVE-2026-71999) 📄 | Robustel M1200 | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Robustel M1200 韌體 5.3.7 之前 | 5.3.7 |

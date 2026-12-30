@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab latest entries</title><id>urn:cofflab:feed:cofflab latest entries</id><updated>2026-12-30T16:45:42Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab latest entries</title><id>urn:cofflab:feed:cofflab latest entries</id><updated>2026-12-30T17:41:43Z</updated>
 <entry><title>GHSA-x222-xghc-654v userhunt (PyPI)</title><id>urn:cofflab:GHSA-x222-xghc-654v</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-x222-xghc-654v"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-w9w8-r886-xm46 npmkoopxxx (npm)</title><id>urn:cofflab:GHSA-w9w8-r886-xm46</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-w9w8-r886-xm46"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-vcr7-9m4q-fhcv amber-otter-helper (npm)</title><id>urn:cofflab:GHSA-vcr7-9m4q-fhcv</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-vcr7-9m4q-fhcv"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -37,6 +37,7 @@
 <entry><title>CVE-2026-94182 PaperCut NG/MF</title><id>urn:cofflab:CVE-2026-94182</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-94182"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2026-89220 Convertigo Server</title><id>urn:cofflab:CVE-2026-89220</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-89220"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-89170 Nokia NCOM</title><id>urn:cofflab:CVE-2026-89170</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-89170"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2026-71999 Robustel M1200</title><id>urn:cofflab:CVE-2026-71999</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-71999"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-61395 Nokia CMM</title><id>urn:cofflab:CVE-2026-61395</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-61395"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-162591 python-textile</title><id>urn:cofflab:CVE-2026-162591</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162591"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162589 SOGo</title><id>urn:cofflab:CVE-2026-162589</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162589"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2026-160789 dibi</title><id>urn:cofflab:CVE-2026-160789</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160789"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-160618 PaperCut MF</title><id>urn:cofflab:CVE-2026-160618</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160618"/><summary>KEV=True wild=True repro=Partial priority=P0</summary></entry>
 <entry><title>CVE-2026-160616 PaperCut NG/MF</title><id>urn:cofflab:CVE-2026-160616</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160616"/><summary>KEV=True wild=True repro=Partial priority=P0</summary></entry>
-<entry><title>CVE-2026-160458 Cinc Server oc-id</title><id>urn:cofflab:CVE-2026-160458</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160458"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 </feed>
