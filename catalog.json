@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-30T04:43:34Z",
+  "generated": "2026-12-30T05:41:02Z",
   "kev_catalog_version": "2026.12.29",
-  "entries": 4986,
+  "entries": 4987,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 1.5,
     "kev_disclosed_to_added_n": 1874,
@@ -446039,6 +446039,95 @@
       },
       "buildable": true,
       "env_ref": "template-toolkit-template-plugin-filter-perl"
+    },
+    {
+      "id": "CVE-2026-160199",
+      "product": {
+        "en": "iTerm2",
+        "zh-TW": "iTerm2"
+      },
+      "score": "4.0 8.6 (NVD)",
+      "affected": "iTerm2 3.5.0beta6 至 3.7.11 之前",
+      "fixed": "升級至 iTerm2 3.7.11（或 3.7.11beta2）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-12-30",
+      "path": "entries/2026/160000/CVE-2026-160199",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-30",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-30"
+      },
+      "sources": [
+        {
+          "id": "iterm2-advisory-160199",
+          "upstream": "https://iterm2.com/downloads/stable/iTerm2-3_7_11.changelog",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.5.0beta6"
+            },
+            {
+              "fixed": "3.7.11"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "source": "NVD",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "iterm2"
     },
     {
       "id": "CVE-2026-118383",

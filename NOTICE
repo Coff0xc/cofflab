@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 4986 entries, 5077 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 4987 entries, 5078 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9221,6 +9221,9 @@ CVE-2026-160185
 CVE-2026-160196
   sources/agent-orchestrator-terminal-websocket-authz-160196  license unknown
                                 https://github.com/advisories/GHSA-5c8v-cjm9-p77m
+CVE-2026-160199
+  sources/iterm2-advisory-160199  license unknown
+                                https://iterm2.com/downloads/stable/iTerm2-3_7_11.changelog
 CVE-2026-160203
   sources/vulncheck-project-zomboid-lua-sandbox-escape  license unknown
                                 https://www.vulncheck.com/advisories/project-zomboid-before-build-42.23-lua-sandbox-escape-via-savespawnpointsfile

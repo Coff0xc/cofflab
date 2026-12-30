@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1605）
+# 運行環境 / 框架 / 瀏覽器（1606）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1605)
+### 運行環境 / 框架 / 瀏覽器 (1606)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1611,3 +1611,4 @@
 | [CVE-2026-155618](../entries/2026/150000/CVE-2026-155618) 📄 | Template Toolkit (Template::Stash::Context, Perl) | 3.1 8.8 (NVD) | Template Toolkit 3.107 之前 | 升級至 Template Toolkit 3.107 |
 | [CVE-2026-155623](../entries/2026/150000/CVE-2026-155623) 📄 | Template Toolkit (Template::Directive, Perl) | 3.1 8.8 (NVD) | Template Toolkit 3.107 之前 | 升級至 Template Toolkit 3.107 |
 | [CVE-2026-155624](../entries/2026/150000/CVE-2026-155624) 📄 | Template Toolkit (Template::Plugin::Filter, Perl) | 3.1 8.8 (NVD) | Template Toolkit 3.107 之前 | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-160199](../entries/2026/160000/CVE-2026-160199) 📄 | iTerm2 | 4.0 8.6 (NVD) | iTerm2 3.5.0beta6 至 3.7.11 之前 | 升級至 iTerm2 3.7.11（或 3.7.11beta2） |
