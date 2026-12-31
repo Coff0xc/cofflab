@@ -1,8 +1,8 @@
-# Web / CMS (1204)
+# Web / CMS (1207)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1204)
+### Web / CMS (1207)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1210,3 +1210,6 @@
 | [CVE-2026-64625](../entries/2026/060000/CVE-2026-64625) 📄 | AVideo | 3.1 9.8 (GHSA) | AVideo <= 29.0 | 29.1.0 |
 | [CVE-2026-59712](../entries/2026/050000/CVE-2026-59712) 📄 | Leantime | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Leantime（JSON-RPC API，通告未載明版本界限） | 通告未載明修復版號（修復提交見引用） |
 | [CVE-2026-90774](../entries/2026/090000/CVE-2026-90774) 📄 | rustypaste | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | rustypaste 0.18.1 之前 | 升級至 rustypaste 0.18.1 |
+| [CVE-2022-51038](../entries/2022/050000/CVE-2022-51038) 📄 | Virto Commerce Platform | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Virto Commerce Platform 3.0.0 至 3.216.0 之前 | 升級至 Virto Commerce Platform 3.216.0 |
+| [CVE-2026-162879](../entries/2026/160000/CVE-2026-162879) 📄 | Magic | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Magic 23.5.19 之前 | 升級至 Magic 23.5.19 |
+| [CVE-2026-162899](../entries/2026/160000/CVE-2026-162899) 📄 | Streama | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Streama 1.6.0 至 1.11.5 之前 | 升級至 Streama 1.11.5 |

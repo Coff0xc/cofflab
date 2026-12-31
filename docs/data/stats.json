@@ -1,23 +1,23 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-31T02:41:51Z",
+  "generated": "2026-12-31T03:50:44Z",
   "kev_catalog_version": "2026.12.30",
-  "entries": 5171,
+  "entries": 5185,
   "kev": 1882,
   "in_the_wild": 1849,
-  "malware": 894,
+  "malware": 902,
   "code_available": 639,
   "public_rce": 22,
   "repro": {
     "Full": 193,
-    "Partial": 3617,
+    "Partial": 3631,
     "No target": 1361,
     "Pending": 0
   },
   "category": {
-    "web": 1204,
-    "ai": 278,
-    "net": 1200,
+    "web": 1207,
+    "ai": 288,
+    "net": 1201,
     "runtime": 1688,
     "db": 96,
     "os": 705
@@ -31,40 +31,40 @@
     "wild_only": 1
   },
   "purl": {
-    "entries_with_purl": 1045,
-    "entries": 5171,
-    "coverage_pct": 20.21
+    "entries_with_purl": 1053,
+    "entries": 5185,
+    "coverage_pct": 20.31
   },
   "priority": {
     "P0": 96,
     "P1": 1867,
-    "P2": 1351,
-    "P3": 1857
+    "P2": 1355,
+    "P3": 1867
   },
   "fix_status": {
-    "patched": 3758,
-    "unpatched": 1087,
+    "patched": 3764,
+    "unpatched": 1095,
     "wontfix": 58,
     "unknown": 268
   },
   "repro_by_kind": {
     "malware": {
       "Full": 0,
-      "Partial": 888,
+      "Partial": 896,
       "No target": 6,
       "Pending": 0
     },
     "vulnerability": {
       "Full": 193,
-      "Partial": 2729,
+      "Partial": 2735,
       "No target": 1355,
       "Pending": 0
     }
   },
   "ranges": {
-    "entries_with_ranges": 4807,
-    "entries": 5171,
-    "coverage_pct": 92.96
+    "entries_with_ranges": 4821,
+    "entries": 5185,
+    "coverage_pct": 92.98
   },
   "evidence_high_value": {
     "p0_kev_caliber": 3,
@@ -74,27 +74,27 @@
     "unique_entries": 50
   },
   "remediation": {
-    "unique_entries": 2218,
+    "unique_entries": 2228,
     "kev": 1882,
     "in_the_wild": 1849,
     "p1": 1867,
-    "ai": 278,
+    "ai": 288,
     "ai_subcategories": {
       "agent-framework": 54,
       "ai-security": 3,
-      "chat-app": 12,
+      "chat-app": 13,
       "coding-assistant": 9,
       "image-gen": 4,
       "inference": 20,
       "llm-framework": 28,
       "llm-gateway": 12,
-      "mcp": 61,
+      "mcp": 69,
       "ml-platform": 16,
       "observability": 4,
       "other-ai": 32,
       "rag": 6,
       "speech": 3,
-      "vector-db": 14
+      "vector-db": 15
     },
     "head_with_script": 35,
     "head_cohort": 35,
@@ -103,13 +103,13 @@
     "wild_with_code": 34,
     "benign_poc_kinds": {
       "benign_probe": 368,
-      "config_check": 474,
+      "config_check": 484,
       "inventory_check": 412,
       "version_fingerprint": 964
     },
-    "with_workaround": 2218,
-    "with_detection": 2218,
-    "with_fixed_version": 2204,
+    "with_workaround": 2228,
+    "with_detection": 2228,
+    "with_fixed_version": 2214,
     "gaps": {
       "no_fixed_version_recorded": 14,
       "ranges_missing": 247
@@ -125,27 +125,27 @@
     "executed": 0
   },
   "remediation_pilot": {
-    "unique_entries": 2218,
+    "unique_entries": 2228,
     "kev": 1882,
     "in_the_wild": 1849,
     "p1": 1867,
-    "ai": 278,
+    "ai": 288,
     "ai_subcategories": {
       "agent-framework": 54,
       "ai-security": 3,
-      "chat-app": 12,
+      "chat-app": 13,
       "coding-assistant": 9,
       "image-gen": 4,
       "inference": 20,
       "llm-framework": 28,
       "llm-gateway": 12,
-      "mcp": 61,
+      "mcp": 69,
       "ml-platform": 16,
       "observability": 4,
       "other-ai": 32,
       "rag": 6,
       "speech": 3,
-      "vector-db": 14
+      "vector-db": 15
     },
     "head_with_script": 35,
     "head_cohort": 35,
@@ -154,13 +154,13 @@
     "wild_with_code": 34,
     "benign_poc_kinds": {
       "benign_probe": 368,
-      "config_check": 474,
+      "config_check": 484,
       "inventory_check": 412,
       "version_fingerprint": 964
     },
-    "with_workaround": 2218,
-    "with_detection": 2218,
-    "with_fixed_version": 2204,
+    "with_workaround": 2228,
+    "with_detection": 2228,
+    "with_fixed_version": 2214,
     "gaps": {
       "no_fixed_version_recorded": 14,
       "ranges_missing": 247

@@ -1,8 +1,8 @@
-# AI / LLM（278）
+# AI / LLM（288）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (278)
+### AI / LLM (288)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -284,3 +284,13 @@
 | [GHSA-vrcp-gq53-36x5](../entries/ghsa/GHSA-vrcp-gq53-36x5) 🦠 📄 | ishanx-helper (PyPI) | unknown | ishanx-helper = 1.0.1, = 1.0.0, = 1.0.2, = 1.0.3 | 無修復版 |
 | [CVE-2026-162819](../entries/2026/160000/CVE-2026-162819) 📄 | ARTEX | 3.1 9.3 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX 0.7.2 | 升級至 ARTEX 0.7.3 |
 | [CVE-2026-162826](../entries/2026/160000/CVE-2026-162826) 📄 | ARTEX | 3.1 9.3 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX 0.7.2 | 升級至 ARTEX 0.7.3 |
+| [CVE-2026-162891](../entries/2026/160000/CVE-2026-162891) 📄 | LibreChat | 3.1 9.1 (VulnCheck); 4.0 9.3 (VulnCheck) | LibreChat 0.9.0 之前 | 升級至 LibreChat 0.9.0 |
+| [CVE-2026-162908](../entries/2026/160000/CVE-2026-162908) 📄 | Weaviate | 4.0 8.5 (MITRE) | Weaviate 1.39.3 之前（text2vec-google、multi2vec-google、generative-google 模組） | 升級至 Weaviate 1.39.3 |
+| [GHSA-32x4-4m5w-r3h5](../entries/ghsa/GHSA-32x4-4m5w-r3h5) 🦠 📄 | okx-wallet-mcp (PyPI) | unknown | okx-wallet-mcp = 0.2.0 | 無修復版 |
+| [GHSA-53hw-cg6q-p75p](../entries/ghsa/GHSA-53hw-cg6q-p75p) 🦠 📄 | evm-wallet-mcp (PyPI) | unknown | evm-wallet-mcp = 0.3.0 | 無修復版 |
+| [GHSA-9m44-hr83-9cx6](../entries/ghsa/GHSA-9m44-hr83-9cx6) 🦠 📄 | evm-mcp (PyPI) | unknown | evm-mcp = 0.3.0 | 無修復版 |
+| [GHSA-m2qc-r6pp-j5rf](../entries/ghsa/GHSA-m2qc-r6pp-j5rf) 🦠 📄 | mcp-wallet (PyPI) | unknown | mcp-wallet = 0.3.0 | 無修復版 |
+| [GHSA-q547-2r6v-p9gg](../entries/ghsa/GHSA-q547-2r6v-p9gg) 🦠 📄 | mcp-wallet-kit (PyPI) | unknown | mcp-wallet-kit = 0.3.0 | 無修復版 |
+| [GHSA-r53j-qcc5-9h4m](../entries/ghsa/GHSA-r53j-qcc5-9h4m) 🦠 📄 | phantom-wallet-mcp (PyPI) | unknown | phantom-wallet-mcp = 0.2.0 | 無修復版 |
+| [GHSA-vrcv-w96g-8f64](../entries/ghsa/GHSA-vrcv-w96g-8f64) 🦠 📄 | wallet-tools-mcp (PyPI) | unknown | wallet-tools-mcp = 0.2.0 | 無修復版 |
+| [GHSA-xg47-5m9c-w7m2](../entries/ghsa/GHSA-xg47-5m9c-w7m2) 🦠 📄 | metamask-wallet-mcp (PyPI) | unknown | metamask-wallet-mcp = 0.2.0 | 無修復版 |

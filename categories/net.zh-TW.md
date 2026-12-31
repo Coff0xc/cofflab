@@ -1,8 +1,8 @@
-# 網路與安全（1200）
+# 網路與安全（1201）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1200)
+### 網路與安全 (1201)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1206,3 +1206,4 @@
 | [CVE-2026-162870](../entries/2026/160000/CVE-2026-162870) 📄 | HTND | 4.0 8.7 (MITRE); 3.1 7.5 (MITRE) | HTND 1.0.0 至 2.18.2 之前；kaspad 0.9.0 至 0.12.18 之前 | 升級至 HTND 2.18.2；kaspad 升級至 0.12.18 |
 | [CVE-2026-162871](../entries/2026/160000/CVE-2026-162871) 📄 | HTND | 4.0 8.8 (MITRE); 3.1 8.2 (MITRE) | HTND 1.0.0 至 2.18.2 之前；kaspad 0.6.9-rc1 至 0.12.23 | 升級至 HTND 2.18.2；kaspad 無修復版（廠商已棄用、無修復計畫） |
 | [CVE-2026-162876](../entries/2026/160000/CVE-2026-162876) 📄 | htn-stratum-bridge | 4.0 8.7 (MITRE); 3.1 7.5 (MITRE) | htn-stratum-bridge 1.0.0 至 1.8.1 之前 | 升級至 htn-stratum-bridge 1.8.1 |
+| [CVE-2026-162896](../entries/2026/160000/CVE-2026-162896) 📄 | OAuth2 Proxy | 3.1 9.1 (VulnCheck); 4.0 9.3 (VulnCheck) | OAuth2 Proxy 7.5.1 至 7.15.5 之前 | 升級至 OAuth2 Proxy 7.15.5 |
