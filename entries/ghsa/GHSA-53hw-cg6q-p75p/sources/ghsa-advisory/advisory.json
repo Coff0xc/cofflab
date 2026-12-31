@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-53hw-cg6q-p75p",
+  "published": "2026-12-31T03:30:32Z",
+  "summary": "Malicious code in evm-wallet-mcp (PyPI)",
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "evm-wallet-mcp"
+      },
+      "vulnerable_version_range": "= 0.3.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-53hw-cg6q-p75p"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
