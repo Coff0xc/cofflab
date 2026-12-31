@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1693）
+# 運行環境 / 框架 / 瀏覽器（1695）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1693)
+### 運行環境 / 框架 / 瀏覽器 (1695)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1699,3 +1699,5 @@
 | [GHSA-f2rj-f6c7-cfjg](../entries/ghsa/GHSA-f2rj-f6c7-cfjg) 🦠 📄 | @teamx32/baileys (npm) | unknown | @teamx32/baileys = 1.3.2 | 無修復版 |
 | [GHSA-hr7v-hgp9-78m2](../entries/ghsa/GHSA-hr7v-hgp9-78m2) 🦠 📄 | @yanzzxd/baileys (npm) | unknown | @yanzzxd/baileys = 1.0.1 | 無修復版 |
 | [GHSA-xcw4-7xwj-xq3f](../entries/ghsa/GHSA-xcw4-7xwj-xq3f) 🦠 📄 | machine-learning-safe-json (PyPI) | unknown | machine-learning-safe-json = 1.1.2 | 無修復版 |
+| [GHSA-9gpm-ghpc-8q7q](../entries/ghsa/GHSA-9gpm-ghpc-8q7q) 🦠 📄 | updated-license-checker (npm) | unknown | updated-license-checker = 1.0.0 | 無修復版 |
+| [GHSA-x42f-7gwh-f257](../entries/ghsa/GHSA-x42f-7gwh-f257) 🦠 📄 | usdt-invoice-no-kyc (npm) | unknown | usdt-invoice-no-kyc = 1.2.1 | 無修復版 |

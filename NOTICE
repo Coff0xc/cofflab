@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5222 entries, 5314 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5230 entries, 5322 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -8683,6 +8683,9 @@ CVE-2026-152376
 CVE-2026-152453
   sources/patchstack-advisory-152453  license unknown
                                 https://patchstack.com/database/wordpress/plugin/post-type-x/vulnerability/wordpress-product-catalog-simple-plugin-1-9-3-sql-injection-vulnerability?_s_id=cve
+CVE-2026-152486
+  sources/patchstack-advisory-152486  license unknown
+                                https://patchstack.com/database/wordpress/plugin/woosquare/vulnerability/wordpress-apiexperts-square-for-woocommerce-plugin-4-8-0-sql-injection-vulnerability?_s_id=cve
 CVE-2026-152603
   sources/h3rmesk1t-report      license unknown
                                 https://gist.github.com/H3rmesk1t/32e1127afb1d63cca71945c7fe98b853
@@ -9397,6 +9400,9 @@ CVE-2026-159880
 CVE-2026-159891
   sources/patchstack-advisory-159891  license unknown
                                 https://patchstack.com/database/wordpress/plugin/smart-manager-for-wp-e-commerce/vulnerability/wordpress-smart-manager-plugin-9-5-0-sql-injection-vulnerability?_s_id=cve
+CVE-2026-159892
+  sources/patchstack-advisory-159892  license unknown
+                                https://patchstack.com/database/wordpress/plugin/yatra/vulnerability/wordpress-yatra-plugin-3-3-7-cross-site-request-forgery-csrf-vulnerability?_s_id=cve
 CVE-2026-160019
   sources/patchstack-advisory-160019  license unknown
                                 https://patchstack.com/database/wordpress/plugin/woocommerce-pdf-invoices/vulnerability/wordpress-invoices-for-woocommerce-plugin-3-2-1-php-object-injection-vulnerability?_s_id=cve
@@ -10396,6 +10402,9 @@ CVE-2026-162631
 CVE-2026-162635
   sources/vuldb-advisory-162635  license unknown
                                 https://vuldb.com/vuln/467726
+CVE-2026-162643
+  sources/vuldb-advisory-162643  license unknown
+                                https://vuldb.com/vuln/467738
 CVE-2026-162644
   sources/ghsa-advisory-162644  license unknown
                                 https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-f5r6-qvhq-mx93
@@ -10411,6 +10420,12 @@ CVE-2026-162663
 CVE-2026-162669
   sources/vulncheck-advisory-162669  license unknown
                                 https://www.vulncheck.com/advisories/libvncserver-through-0.9.15-heap-buffer-overflow-via-stale-scaled-framebuffer-cache
+CVE-2026-162739
+  sources/vuldb-advisory-162739  license unknown
+                                https://vuldb.com/vuln/467776
+CVE-2026-162740
+  sources/vuldb-advisory-162740  license unknown
+                                https://vuldb.com/vuln/467777
 CVE-2026-162791
   sources/ghsa-advisory-162791  license unknown
                                 https://github.com/puma/puma/security/advisories/GHSA-rf6g-xhmp-gm7v
@@ -13952,6 +13967,9 @@ GHSA-85cv-v3rh-hvj4
 GHSA-86w8-pwv3-4vph
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/cubecart/v6/security-advisories/GHSA-86w8-pwv3-4vph
+GHSA-87f7-68j2-gv7m
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-87f7-68j2-gv7m
 GHSA-87hq-x4w2-348q
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-87hq-x4w2-348q
@@ -14183,6 +14201,9 @@ GHSA-9g4h-3pqf-g6gj
 GHSA-9gjf-gmjg-769p
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-9gjf-gmjg-769p
+GHSA-9gpm-ghpc-8q7q
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-9gpm-ghpc-8q7q
 GHSA-9h46-hqqq-wr3x
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-9h46-hqqq-wr3x
@@ -15707,6 +15728,9 @@ GHSA-x3h9-jhp8-8wx3
 GHSA-x3mc-9227-4x65
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-x3mc-9227-4x65
+GHSA-x42f-7gwh-f257
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-x42f-7gwh-f257
 GHSA-x45p-cmph-x7xc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-x45p-cmph-x7xc

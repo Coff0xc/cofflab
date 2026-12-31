@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-31T08:44:31Z",
+  "generated": "2026-12-31T09:41:04Z",
   "kev_catalog_version": "2026.12.30",
-  "entries": 5227,
+  "entries": 5230,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1882,
@@ -160791,6 +160791,83 @@
       },
       "buildable": true,
       "env_ref": "trustwallet-mcp-pypi"
+    },
+    {
+      "id": "GHSA-87f7-68j2-gv7m",
+      "product": {
+        "en": "mcp-usdt-invoice (npm)",
+        "zh-TW": "mcp-usdt-invoice (npm)"
+      },
+      "score": "unknown",
+      "affected": "mcp-usdt-invoice = 1.0.0",
+      "fixed": "無修復版",
+      "category": "ai",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "malware"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/ghsa/GHSA-87f7-68j2-gv7m",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/mcp-usdt-invoice"
+      ],
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-87f7-68j2-gv7m",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "mcp-usdt-invoice-npm"
     },
     {
       "id": "CVE-2026-95645",
@@ -466882,6 +466959,160 @@
       },
       "buildable": true,
       "env_ref": "machine-learning-safe-json-pypi"
+    },
+    {
+      "id": "GHSA-9gpm-ghpc-8q7q",
+      "product": {
+        "en": "updated-license-checker (npm)",
+        "zh-TW": "updated-license-checker (npm)"
+      },
+      "score": "unknown",
+      "affected": "updated-license-checker = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/ghsa/GHSA-9gpm-ghpc-8q7q",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/updated-license-checker"
+      ],
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-9gpm-ghpc-8q7q",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "updated-license-checker-npm"
+    },
+    {
+      "id": "GHSA-x42f-7gwh-f257",
+      "product": {
+        "en": "usdt-invoice-no-kyc (npm)",
+        "zh-TW": "usdt-invoice-no-kyc (npm)"
+      },
+      "score": "unknown",
+      "affected": "usdt-invoice-no-kyc = 1.2.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/ghsa/GHSA-x42f-7gwh-f257",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/usdt-invoice-no-kyc"
+      ],
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-x42f-7gwh-f257",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.1"
+            },
+            {
+              "last_affected": "1.2.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "usdt-invoice-no-kyc-npm"
     },
     {
       "id": "CVE-2026-118383",

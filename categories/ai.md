@@ -1,8 +1,8 @@
-# AI / LLM (291)
+# AI / LLM (292)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### AI / LLM (291)
+### AI / LLM (292)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -297,3 +297,4 @@
 | [GHSA-hg4p-r6fw-84h8](../entries/ghsa/GHSA-hg4p-r6fw-84h8) 🦠 📄 | chain-wallet-mcp (PyPI) | unknown | chain-wallet-mcp = 0.1.0 | 無修復版 |
 | [GHSA-j8c3-prjg-j386](../entries/ghsa/GHSA-j8c3-prjg-j386) 🦠 📄 | coinbase-mcp (PyPI) | unknown | coinbase-mcp = 0.1.0 | 無修復版 |
 | [GHSA-vcjx-q9f5-xw4v](../entries/ghsa/GHSA-vcjx-q9f5-xw4v) 🦠 📄 | trustwallet-mcp (PyPI) | unknown | trustwallet-mcp = 0.1.0 | 無修復版 |
+| [GHSA-87f7-68j2-gv7m](../entries/ghsa/GHSA-87f7-68j2-gv7m) 🦠 📄 | mcp-usdt-invoice (npm) | unknown | mcp-usdt-invoice = 1.0.0 | 無修復版 |
