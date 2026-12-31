@@ -1,8 +1,8 @@
-# Network & Security (1227)
+# Network & Security (1228)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1227)
+### Network & Security (1228)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1233,3 +1233,4 @@
 | [CVE-2026-162750](../entries/2026/160000/CVE-2026-162750) 📄 | InHand Networks IR302 | 4.0 8.6 (VulDB); 3.1 9.9 (VulDB) | IR302 3.5.119 及之前 | 3.5.120 |
 | [CVE-2026-162950](../entries/2026/160000/CVE-2026-162950) 📄 | Tenda AC15 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Tenda AC15 15.03.05.19 | 通告未載明修復版 |
 | [CVE-2026-162952](../entries/2026/160000/CVE-2026-162952) 📄 | D-Link DIR-868L | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | D-Link DIR-868L 2.03b01／2.05WWB02 | 通告未載明修復版 |
+| [CVE-2026-162960](../entries/2026/160000/CVE-2026-162960) 📄 | Linksys RE6700 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Linksys RE6700 1.2.07.001 | 通告未載明修復版 |

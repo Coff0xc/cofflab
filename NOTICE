@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5268 entries, 5360 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5270 entries, 5362 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -10504,6 +10504,9 @@ CVE-2026-162950
 CVE-2026-162952
   sources/vuldb-advisory-162952  license unknown
                                 https://vuldb.com/vuln/467998
+CVE-2026-162960
+  sources/vuldb-advisory-162960  license unknown
+                                https://vuldb.com/vuln/468006
 CVE-2026-163459
   sources/vulncheck-advisory-163459  license unknown
                                 https://www.vulncheck.com/advisories/ionize-cms-through-1.0.8.1-privilege-escalation-via-id-role-in-profile-form
@@ -10579,6 +10582,9 @@ CVE-2026-163684
 CVE-2026-163694
   sources/vulncheck-advisory-163694  license unknown
                                 https://www.vulncheck.com/advisories/kilo-cli-before-7.4.1-hard-coded-credentials-in-background-daemon
+CVE-2026-163700
+  sources/vulncheck-advisory-163700  license unknown
+                                https://www.vulncheck.com/advisories/labymod-4-4.0.0-before-4.4.12-rce-via-interactionmenupacket-open-browser-url
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
