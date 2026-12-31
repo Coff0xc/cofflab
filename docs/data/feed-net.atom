@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-31T04:46:16Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-31T06:45:41Z</updated>
 <entry><title>CVE-2026-52352 Casdoor</title><id>urn:cofflab:CVE-2026-52352</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-52352"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162911 MikoPBX</title><id>urn:cofflab:CVE-2026-162911</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162911"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-162910 MikoPBX</title><id>urn:cofflab:CVE-2026-162910</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162910"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
@@ -9,6 +9,7 @@
 <entry><title>CVE-2026-162870 HTND</title><id>urn:cofflab:CVE-2026-162870</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162870"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162866 HTND</title><id>urn:cofflab:CVE-2026-162866</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162866"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162669 LibVNCServer</title><id>urn:cofflab:CVE-2026-162669</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162669"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2026-162635 upsat-ecss-services</title><id>urn:cofflab:CVE-2026-162635</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162635"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-89170 Nokia NCOM</title><id>urn:cofflab:CVE-2026-89170</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-89170"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-71999 Robustel M1200</title><id>urn:cofflab:CVE-2026-71999</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-71999"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-61395 Nokia CMM</title><id>urn:cofflab:CVE-2026-61395</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-61395"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2026-137693 Tera Term</title><id>urn:cofflab:CVE-2026-137693</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-137693"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-137692 TTSSH2</title><id>urn:cofflab:CVE-2026-137692</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-137692"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160579 CryptoLib</title><id>urn:cofflab:CVE-2026-160579</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160579"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-160578 CryptoLib</title><id>urn:cofflab:CVE-2026-160578</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160578"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 </feed>

@@ -1,8 +1,8 @@
-# 網路與安全（1204）
+# 網路與安全（1205）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1204)
+### 網路與安全 (1205)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1210,3 +1210,4 @@
 | [CVE-2026-162910](../entries/2026/160000/CVE-2026-162910) 📄 | MikoPBX | 3.1 9.0 (VulnCheck); 4.0 9.4 (VulnCheck) | MikoPBX 2026.1.223 至 2026.12.32 之前 | 升級至 MikoPBX 2026.12.32 |
 | [CVE-2026-162911](../entries/2026/160000/CVE-2026-162911) 📄 | MikoPBX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | MikoPBX 2021.1.54 至 2026.12.32 之前 | 升級至 MikoPBX 2026.12.32 |
 | [CVE-2026-52352](../entries/2026/050000/CVE-2026-52352) 📄 | Casdoor | 3.1 8.7 (MITRE) | Casdoor 3.128.0 之前 | 升級至 Casdoor 3.128.0 |
+| [CVE-2026-162635](../entries/2026/160000/CVE-2026-162635) 📄 | upsat-ecss-services | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | upsat-ecss-services 至 616003e52e2ab282054b89c1dfac0b4bd0f96e1b（滾動發布） | 通告未載明修復版 |

@@ -1,8 +1,8 @@
-# AI / LLM (288)
+# AI / LLM (291)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### AI / LLM (288)
+### AI / LLM (291)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -294,3 +294,6 @@
 | [GHSA-r53j-qcc5-9h4m](../entries/ghsa/GHSA-r53j-qcc5-9h4m) 🦠 📄 | phantom-wallet-mcp (PyPI) | unknown | phantom-wallet-mcp = 0.2.0 | 無修復版 |
 | [GHSA-vrcv-w96g-8f64](../entries/ghsa/GHSA-vrcv-w96g-8f64) 🦠 📄 | wallet-tools-mcp (PyPI) | unknown | wallet-tools-mcp = 0.2.0 | 無修復版 |
 | [GHSA-xg47-5m9c-w7m2](../entries/ghsa/GHSA-xg47-5m9c-w7m2) 🦠 📄 | metamask-wallet-mcp (PyPI) | unknown | metamask-wallet-mcp = 0.2.0 | 無修復版 |
+| [GHSA-hg4p-r6fw-84h8](../entries/ghsa/GHSA-hg4p-r6fw-84h8) 🦠 📄 | chain-wallet-mcp (PyPI) | unknown | chain-wallet-mcp = 0.1.0 | 無修復版 |
+| [GHSA-j8c3-prjg-j386](../entries/ghsa/GHSA-j8c3-prjg-j386) 🦠 📄 | coinbase-mcp (PyPI) | unknown | coinbase-mcp = 0.1.0 | 無修復版 |
+| [GHSA-vcjx-q9f5-xw4v](../entries/ghsa/GHSA-vcjx-q9f5-xw4v) 🦠 📄 | trustwallet-mcp (PyPI) | unknown | trustwallet-mcp = 0.1.0 | 無修復版 |

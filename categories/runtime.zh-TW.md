@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1690）
+# 運行環境 / 框架 / 瀏覽器（1693）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1690)
+### 運行環境 / 框架 / 瀏覽器 (1693)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1696,3 +1696,6 @@
 | [CVE-2023-54430](../entries/2023/050000/CVE-2023-54430) 📄 | eventsource | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | eventsource 1.0.0 至 2.0.3 之前 | 升級至 eventsource 2.0.3（或 3.0.0） |
 | [CVE-2026-161288](../entries/2026/160000/CVE-2026-161288) 📄 | node-forge (Forge) | 3.1 9.1 (NVD); 3.1 7.4 (GHSA) | node-forge 1.4.3 至 1.4.5 之前 | 升級至 node-forge 1.4.5 |
 | [CVE-2026-161290](../entries/2026/160000/CVE-2026-161290) 📄 | node-forge (Forge) | 3.1 9.1 (NVD); 3.1 7.4 (GHSA) | node-forge 1.4.3 至 1.4.5 之前 | 升級至 node-forge 1.4.5 |
+| [GHSA-f2rj-f6c7-cfjg](../entries/ghsa/GHSA-f2rj-f6c7-cfjg) 🦠 📄 | @teamx32/baileys (npm) | unknown | @teamx32/baileys = 1.3.2 | 無修復版 |
+| [GHSA-hr7v-hgp9-78m2](../entries/ghsa/GHSA-hr7v-hgp9-78m2) 🦠 📄 | @yanzzxd/baileys (npm) | unknown | @yanzzxd/baileys = 1.0.1 | 無修復版 |
+| [GHSA-xcw4-7xwj-xq3f](../entries/ghsa/GHSA-xcw4-7xwj-xq3f) 🦠 📄 | machine-learning-safe-json (PyPI) | unknown | machine-learning-safe-json = 1.1.2 | 無修復版 |
