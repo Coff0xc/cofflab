@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5265 entries, 5357 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5268 entries, 5360 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -10570,6 +10570,15 @@ CVE-2026-163672
 CVE-2026-163674
   sources/ghsa-advisory-163674  license unknown
                                 https://github.com/advisories/GHSA-hr35-8j7r-42wv
+CVE-2026-163680
+  sources/vulncheck-advisory-163680  license unknown
+                                https://www.vulncheck.com/advisories/blood-before-0.0.27-capability-bypass-via-transitive-deriver-helpers
+CVE-2026-163684
+  sources/vulncheck-advisory-163684  license unknown
+                                https://www.vulncheck.com/advisories/agentbox-before-0.39.0-host-command-execution-via-git-argument-injection
+CVE-2026-163694
+  sources/vulncheck-advisory-163694  license unknown
+                                https://www.vulncheck.com/advisories/kilo-cli-before-7.4.1-hard-coded-credentials-in-background-daemon
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

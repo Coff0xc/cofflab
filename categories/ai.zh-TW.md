@@ -1,8 +1,8 @@
-# AI / LLM（297）
+# AI / LLM（299）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (297)
+### AI / LLM (299)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -303,3 +303,5 @@
 | [CVE-2026-163495](../entries/2026/160000/CVE-2026-163495) 📄 | ComfyUI-Login | 3.1 9.4 (VulnCheck); 4.0 9.3 (VulnCheck) | ComfyUI-Login 1.0.1 之前 | 1.0.1 |
 | [CVE-2026-163527](../entries/2026/160000/CVE-2026-163527) 📄 | MONAI Label | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | MONAI Label 0.1.0 至 0.8.9 之前 | 0.8.9 |
 | [CVE-2026-163645](../entries/2026/160000/CVE-2026-163645) 📄 | Opik TypeScript SDK | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Opik TypeScript SDK 2.2.123 至 2.5.13 之前 | 2.5.13 |
+| [CVE-2026-163684](../entries/2026/160000/CVE-2026-163684) 📄 | AgentBox | 3.1 8.8 (VulnCheck); 4.0 9.3 (VulnCheck) | AgentBox 0.39.0 之前 | 0.39.0 |
+| [CVE-2026-163694](../entries/2026/160000/CVE-2026-163694) 📄 | Kilo CLI | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Kilo CLI 7.4.1 之前 | 7.4.1 |

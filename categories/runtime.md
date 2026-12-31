@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1705)
+# Runtime / Framework / Browser (1706)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1705)
+### Runtime / Framework / Browser (1706)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1711,3 +1711,4 @@
 | [CVE-2026-163663](../entries/2026/160000/CVE-2026-163663) 📄 | HDF4 | 4.0 8.5 (CNA) | HDF4 4.4.0 及更早版本 | 通告未載明修復版（修復 PR 已提出） |
 | [CVE-2026-163664](../entries/2026/160000/CVE-2026-163664) 📄 | HDF4 | 4.0 8.5 (CNA) | HDF4 4.4.0 及更早版本 | 通告未載明修復版（修復 PR 已提出） |
 | [CVE-2026-163665](../entries/2026/160000/CVE-2026-163665) 📄 | HDF4 | 4.0 8.5 (CNA) | HDF4 4.4.0 及更早版本 | 通告未載明修復版（修復 PR 已提出） |
+| [CVE-2026-163680](../entries/2026/160000/CVE-2026-163680) 📄 | Blood | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Blood 0.0.27 之前 | 0.0.27 |
