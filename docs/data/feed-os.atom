@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab os entries</title><id>urn:cofflab:feed:cofflab os entries</id><updated>2026-12-31T08:44:31Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab os entries</title><id>urn:cofflab:feed:cofflab os entries</id><updated>2026-12-31T13:43:14Z</updated>
 <entry><title>CVE-2026-162643 DVDFab Passkey</title><id>urn:cofflab:CVE-2026-162643</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162643"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2026-160024 Websoft9</title><id>urn:cofflab:CVE-2026-160024</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160024"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2027-20602 MediaTek wlan</title><id>urn:cofflab:CVE-2027-20602</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2027-20602"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162586 Pika</title><id>urn:cofflab:CVE-2026-162586</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162586"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162492 Jpom</title><id>urn:cofflab:CVE-2026-162492</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162492"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2020-0683 Windows Installer (MSI)</title><id>urn:cofflab:CVE-2020-0683</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-0683"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2020-0601 Windows CryptoAPI (Crypt32.dll)</title><id>urn:cofflab:CVE-2020-0601</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-0601"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2020-0069 MediaTek Command Queue driver / Multiple Chipsets</title><id>urn:cofflab:CVE-2020-0069</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-0069"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2020-0041 Android Kernel (Binder driver)</title><id>urn:cofflab:CVE-2020-0041</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-0041"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>

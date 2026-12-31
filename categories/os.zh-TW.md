@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（706）
+# 作業系統 / 系統 / DevOps（707）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (706)
+### 作業系統 / 系統 / DevOps (707)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -712,3 +712,4 @@
 | [CVE-2026-162586](../entries/2026/160000/CVE-2026-162586) 📄 | Pika | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Pika 0.3.1 之前 | 0.3.1 |
 | [CVE-2026-157840](../entries/2026/150000/CVE-2026-157840) 📄 | Linux kernel | 3.1 9.8 (NVD) | Linux 核心（ipv4／ipv6 雙棧且有對外 TCP／UDP 埠者；修復提交見 git.kernel.org stable，通告未載明受影響版本界限） | 7.4／7.3.11／6.18.71（研究者通告口徑）；各 stable 線修復提交見 NVD 記錄引用 |
 | [CVE-2026-162643](../entries/2026/160000/CVE-2026-162643) 📄 | DVDFab Passkey | 4.0 8.5 (VulDB); 3.1 8.8 (VulDB) | DVDFab Passkey 8.0.3.10 | 通告未載明修復版 |
+| [CVE-2026-160024](../entries/2026/160000/CVE-2026-160024) 📄 | Websoft9 | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Websoft9 2.4.7 之前 | 2.4.7 |

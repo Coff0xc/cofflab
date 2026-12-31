@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-31T11:41:14Z",
+  "generated": "2026-12-31T13:43:14Z",
   "kev_catalog_version": "2026.12.30",
-  "entries": 5234,
+  "entries": 5246,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1882,
@@ -131818,6 +131818,520 @@
       "env_ref": "masterstudy-lms"
     },
     {
+      "id": "CVE-2026-163459",
+      "product": {
+        "en": "Ionize CMS",
+        "zh-TW": "Ionize CMS"
+      },
+      "score": "3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck)",
+      "affected": "Ionize CMS 1.0.8.1 及之前",
+      "fixed": "通告未載明修復版",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-915"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-163459",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-163459",
+          "upstream": "https://www.vulncheck.com/advisories/ionize-cms-through-1.0.8.1-privilege-escalation-via-id-role-in-profile-form",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.0.8.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ionize-cms"
+    },
+    {
+      "id": "CVE-2026-163466",
+      "product": {
+        "en": "Chartbrew",
+        "zh-TW": "Chartbrew"
+      },
+      "score": "3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck)",
+      "affected": "Chartbrew 6.0.1 之前",
+      "fixed": "6.0.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-639"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-163466",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-163466",
+          "upstream": "https://www.vulncheck.com/advisories/chartbrew-before-6.0.1-authorization-bypass-via-dataset-id-in-data-request-routes",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.0.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chartbrew"
+    },
+    {
+      "id": "CVE-2026-163473",
+      "product": {
+        "en": "Stormkit",
+        "zh-TW": "Stormkit"
+      },
+      "score": "3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "Stormkit 2026.09.29.1 之前",
+      "fixed": "2026.09.29.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-163473",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-163473",
+          "upstream": "https://www.vulncheck.com/advisories/stormkit-before-2026.09.29.1-missing-authentication-via-github-app-manifest-callback",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2026.09.29.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "stormkit"
+    },
+    {
+      "id": "CVE-2026-163474",
+      "product": {
+        "en": "Stormkit",
+        "zh-TW": "Stormkit"
+      },
+      "score": "3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "Stormkit 2026.09.28.1 之前",
+      "fixed": "2026.09.28.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-163474",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-163474",
+          "upstream": "https://www.vulncheck.com/advisories/stormkit-before-2026.09.28.1-missing-authentication-via-inbound-git-provider-webhooks",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2026.09.28.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "stormkit"
+    },
+    {
+      "id": "CVE-2026-163487",
+      "product": {
+        "en": "LUYA luya-module-admin",
+        "zh-TW": "LUYA luya-module-admin"
+      },
+      "score": "3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck)",
+      "affected": "luya-module-admin 3.0.0 至 5.0.9 之前及 6.0.0 至 6.0.4 之前",
+      "fixed": "5.0.9 / 6.0.4",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-200"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "info-disclosure"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-163487",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-163487",
+          "upstream": "https://www.vulncheck.com/advisories/luya-luya-module-admin-3.0.0-before-5.0.9-and-6.0.0-before-6.0.4-information-disclosure-via-user-api-fields",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "5.0.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "fixed": "6.0.4"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "luya-luya-module-admin"
+    },
+    {
       "id": "CVE-2026-40217",
       "product": {
         "en": "BerriAI LiteLLM",
@@ -161135,6 +161649,408 @@
       },
       "buildable": true,
       "env_ref": "mcp-usdt-invoice-npm"
+    },
+    {
+      "id": "CVE-2026-163464",
+      "product": {
+        "en": "Guaardvark",
+        "zh-TW": "Guaardvark"
+      },
+      "score": "3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "Guaardvark 3.6.0 之前",
+      "fixed": "3.6.0",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-163464",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-163464",
+          "upstream": "https://www.vulncheck.com/advisories/guaardvark-before-3.6.0-missing-authentication-via-swarm-launch-endpoint",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.6.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "guaardvark"
+    },
+    {
+      "id": "CVE-2026-163465",
+      "product": {
+        "en": "Guaardvark",
+        "zh-TW": "Guaardvark"
+      },
+      "score": "3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "Guaardvark 3.7.0 之前",
+      "fixed": "3.7.0",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-163465",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-163465",
+          "upstream": "https://www.vulncheck.com/advisories/guaardvark-before-3.7.0-missing-authentication-via-plugin-control-endpoints",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.7.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "guaardvark"
+    },
+    {
+      "id": "CVE-2026-163495",
+      "product": {
+        "en": "ComfyUI-Login",
+        "zh-TW": "ComfyUI-Login"
+      },
+      "score": "3.1 9.4 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "ComfyUI-Login 1.0.1 之前",
+      "fixed": "1.0.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.4,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-288"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-163495",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-163495",
+          "upstream": "https://www.vulncheck.com/advisories/comfyui-login-before-1.0.1-authentication-bypass-via-static-file-suffix",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.4,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.4,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.4 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "comfyui-login"
+    },
+    {
+      "id": "CVE-2026-163527",
+      "product": {
+        "en": "MONAI Label",
+        "zh-TW": "MONAI Label"
+      },
+      "score": "3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "MONAI Label 0.1.0 至 0.8.9 之前",
+      "fixed": "0.8.9",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-1188"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-163527",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-163527",
+          "upstream": "https://www.vulncheck.com/advisories/monai-label-0.1.0-before-0.8.9-unauthenticated-access-via-insecure-default-bind-address",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.1.0"
+            },
+            {
+              "fixed": "0.8.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "monai-label"
     },
     {
       "id": "CVE-2026-95645",
@@ -467484,6 +468400,184 @@
       "env_ref": "usdt-invoice-no-kyc-npm"
     },
     {
+      "id": "CVE-2026-146619",
+      "product": {
+        "en": "Red Hat Ansible Automation Platform",
+        "zh-TW": "Red Hat Ansible Automation Platform"
+      },
+      "score": "3.1 8.8 (Red Hat)",
+      "affected": "通告未載明版本範圍",
+      "fixed": "通告未載明修復版",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Red Hat"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/140000/CVE-2026-146619",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "redhat-advisory-146619",
+          "upstream": "https://access.redhat.com/security/cve/CVE-2026-146619",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Red Hat",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "red-hat-ansible-automation-platform"
+    },
+    {
+      "id": "CVE-2026-163513",
+      "product": {
+        "en": "Zillion",
+        "zh-TW": "Zillion"
+      },
+      "score": "3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck)",
+      "affected": "Zillion 0.16.0 之前",
+      "fixed": "0.16.0",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-95"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-163513",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-163513",
+          "upstream": "https://www.vulncheck.com/advisories/zillion-before-0.16.0-code-injection-via-row-filters-in-report-apply-row-filters",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.16.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "zillion"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -573725,6 +574819,107 @@
           "score": 8.8,
           "source": "VulDB",
           "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-160024",
+      "product": {
+        "en": "Websoft9",
+        "zh-TW": "Websoft9"
+      },
+      "score": "3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck)",
+      "affected": "Websoft9 2.4.7 之前",
+      "fixed": "2.4.7",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-160024",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-160024",
+          "upstream": "https://www.vulncheck.com/advisories/websoft9-before-2.4.7-missing-authentication-via-apphub-api-key-skip-list",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.4.7"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
         }
       ],
       "priority": "P3",

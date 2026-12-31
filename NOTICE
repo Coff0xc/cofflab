@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5234 entries, 5326 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5246 entries, 5338 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -8207,6 +8207,9 @@ CVE-2026-146608
 CVE-2026-146610
   sources/yulun-dootask         license unknown
                                 https://vul.yulun.ac.cn/20261119/dootask/
+CVE-2026-146619
+  sources/redhat-advisory-146619  license unknown
+                                https://access.redhat.com/security/cve/CVE-2026-146619
 CVE-2026-146629
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4m9w-mhpg-chgj
@@ -9415,6 +9418,9 @@ CVE-2026-159892
 CVE-2026-160019
   sources/patchstack-advisory-160019  license unknown
                                 https://patchstack.com/database/wordpress/plugin/woocommerce-pdf-invoices/vulnerability/wordpress-invoices-for-woocommerce-plugin-3-2-1-php-object-injection-vulnerability?_s_id=cve
+CVE-2026-160024
+  sources/vulncheck-advisory-160024  license unknown
+                                https://www.vulncheck.com/advisories/websoft9-before-2.4.7-missing-authentication-via-apphub-api-key-skip-list
 CVE-2026-160086
   sources/authentik-nginx-forward-auth-path-normalization-bypass  license unknown
                                 https://github.com/goauthentik/authentik/security/advisories/GHSA-55mc-jpww-xm3p
@@ -10486,6 +10492,36 @@ CVE-2026-162918
 CVE-2026-162920
   sources/ghsa-advisory-162920  license unknown
                                 https://github.com/yuzutech/kroki/security/advisories/GHSA-h3hf-44rq-5jfq
+CVE-2026-163459
+  sources/vulncheck-advisory-163459  license unknown
+                                https://www.vulncheck.com/advisories/ionize-cms-through-1.0.8.1-privilege-escalation-via-id-role-in-profile-form
+CVE-2026-163464
+  sources/vulncheck-advisory-163464  license unknown
+                                https://www.vulncheck.com/advisories/guaardvark-before-3.6.0-missing-authentication-via-swarm-launch-endpoint
+CVE-2026-163465
+  sources/vulncheck-advisory-163465  license unknown
+                                https://www.vulncheck.com/advisories/guaardvark-before-3.7.0-missing-authentication-via-plugin-control-endpoints
+CVE-2026-163466
+  sources/vulncheck-advisory-163466  license unknown
+                                https://www.vulncheck.com/advisories/chartbrew-before-6.0.1-authorization-bypass-via-dataset-id-in-data-request-routes
+CVE-2026-163473
+  sources/vulncheck-advisory-163473  license unknown
+                                https://www.vulncheck.com/advisories/stormkit-before-2026.09.29.1-missing-authentication-via-github-app-manifest-callback
+CVE-2026-163474
+  sources/vulncheck-advisory-163474  license unknown
+                                https://www.vulncheck.com/advisories/stormkit-before-2026.09.28.1-missing-authentication-via-inbound-git-provider-webhooks
+CVE-2026-163487
+  sources/vulncheck-advisory-163487  license unknown
+                                https://www.vulncheck.com/advisories/luya-luya-module-admin-3.0.0-before-5.0.9-and-6.0.0-before-6.0.4-information-disclosure-via-user-api-fields
+CVE-2026-163495
+  sources/vulncheck-advisory-163495  license unknown
+                                https://www.vulncheck.com/advisories/comfyui-login-before-1.0.1-authentication-bypass-via-static-file-suffix
+CVE-2026-163513
+  sources/vulncheck-advisory-163513  license unknown
+                                https://www.vulncheck.com/advisories/zillion-before-0.16.0-code-injection-via-row-filters-in-report-apply-row-filters
+CVE-2026-163527
+  sources/vulncheck-advisory-163527  license unknown
+                                https://www.vulncheck.com/advisories/monai-label-0.1.0-before-0.8.9-unauthenticated-access-via-insecure-default-bind-address
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

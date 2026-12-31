@@ -1,8 +1,8 @@
-# Web / CMS（1220）
+# Web / CMS（1225）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1220)
+### Web / CMS (1225)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1226,3 +1226,8 @@
 | [CVE-2026-159092](../entries/2026/150000/CVE-2026-159092) 📄 | Quick Paypal Payments | 3.1 8.8 (Patchstack) | Quick Paypal Payments 6.1.1 之前 | 6.1.1 |
 | [CVE-2026-159819](../entries/2026/150000/CVE-2026-159819) 📄 | Cost Calculator Builder | 3.1 8.8 (Patchstack) | Cost Calculator Builder 4.0.22 之前 | 4.0.22 |
 | [CVE-2026-159823](../entries/2026/150000/CVE-2026-159823) 📄 | MasterStudy LMS | 3.1 8.8 (Patchstack) | MasterStudy LMS 3.7.62 之前 | 3.7.62 |
+| [CVE-2026-163459](../entries/2026/160000/CVE-2026-163459) 📄 | Ionize CMS | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Ionize CMS 1.0.8.1 及之前 | 通告未載明修復版 |
+| [CVE-2026-163466](../entries/2026/160000/CVE-2026-163466) 📄 | Chartbrew | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Chartbrew 6.0.1 之前 | 6.0.1 |
+| [CVE-2026-163473](../entries/2026/160000/CVE-2026-163473) 📄 | Stormkit | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Stormkit 2026.09.29.1 之前 | 2026.09.29.1 |
+| [CVE-2026-163474](../entries/2026/160000/CVE-2026-163474) 📄 | Stormkit | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Stormkit 2026.09.28.1 之前 | 2026.09.28.1 |
+| [CVE-2026-163487](../entries/2026/160000/CVE-2026-163487) 📄 | LUYA luya-module-admin | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | luya-module-admin 3.0.0 至 5.0.9 之前及 6.0.0 至 6.0.4 之前 | 5.0.9 / 6.0.4 |

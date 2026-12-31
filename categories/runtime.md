@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1695)
+# Runtime / Framework / Browser (1697)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1695)
+### Runtime / Framework / Browser (1697)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1701,3 +1701,5 @@
 | [GHSA-xcw4-7xwj-xq3f](../entries/ghsa/GHSA-xcw4-7xwj-xq3f) 🦠 📄 | machine-learning-safe-json (PyPI) | unknown | machine-learning-safe-json = 1.1.2 | 無修復版 |
 | [GHSA-9gpm-ghpc-8q7q](../entries/ghsa/GHSA-9gpm-ghpc-8q7q) 🦠 📄 | updated-license-checker (npm) | unknown | updated-license-checker = 1.0.0 | 無修復版 |
 | [GHSA-x42f-7gwh-f257](../entries/ghsa/GHSA-x42f-7gwh-f257) 🦠 📄 | usdt-invoice-no-kyc (npm) | unknown | usdt-invoice-no-kyc = 1.2.1 | 無修復版 |
+| [CVE-2026-146619](../entries/2026/140000/CVE-2026-146619) 📄 | Red Hat Ansible Automation Platform | 3.1 8.8 (Red Hat) | 通告未載明版本範圍 | 通告未載明修復版 |
+| [CVE-2026-163513](../entries/2026/160000/CVE-2026-163513) 📄 | Zillion | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Zillion 0.16.0 之前 | 0.16.0 |
