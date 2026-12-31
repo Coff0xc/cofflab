@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5233 entries, 5325 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5234 entries, 5326 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -10435,6 +10435,9 @@ CVE-2026-162739
 CVE-2026-162740
   sources/vuldb-advisory-162740  license unknown
                                 https://vuldb.com/vuln/467777
+CVE-2026-162750
+  sources/vuldb-advisory-162750  license unknown
+                                https://vuldb.com/vuln/467788
 CVE-2026-162791
   sources/ghsa-advisory-162791  license unknown
                                 https://github.com/puma/puma/security/advisories/GHSA-rf6g-xhmp-gm7v

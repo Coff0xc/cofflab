@@ -1,8 +1,8 @@
-# Network & Security (1224)
+# Network & Security (1225)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1224)
+### Network & Security (1225)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1230,3 +1230,4 @@
 | [CVE-2026-128816](../entries/2026/120000/CVE-2026-128816) 📄 | ICP DAS U-7526M | 4.0 10.0 (Zuso) | U-7526M 韌體 16.0.3.0 之前 | 16.0.3.0 |
 | [CVE-2026-162739](../entries/2026/160000/CVE-2026-162739) 📄 | ICP DAS UA-2200 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | UA-2200 1.5.6.5／1.5.9.2 | 通告未載明修復版 |
 | [CVE-2026-162740](../entries/2026/160000/CVE-2026-162740) 📄 | ICP DAS UA-5200 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | UA-5200 1.5.6.5／1.5.8.7 | 通告未載明修復版 |
+| [CVE-2026-162750](../entries/2026/160000/CVE-2026-162750) 📄 | InHand Networks IR302 | 4.0 8.6 (VulDB); 3.1 9.9 (VulDB) | IR302 3.5.119 及之前 | 3.5.120 |
