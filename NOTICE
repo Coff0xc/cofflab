@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5202 entries, 5294 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5222 entries, 5314 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -6284,6 +6284,57 @@ CVE-2026-128134
 CVE-2026-128138
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-128800
+  sources/zuso-advisory-128800  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128801
+  sources/zuso-advisory-128801  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128802
+  sources/zuso-advisory-128802  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128803
+  sources/zuso-advisory-128803  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128804
+  sources/zuso-advisory-128804  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128805
+  sources/zuso-advisory-128805  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128806
+  sources/zuso-advisory-128806  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128807
+  sources/zuso-advisory-128807  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128808
+  sources/zuso-advisory-128808  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128809
+  sources/zuso-advisory-128809  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128810
+  sources/zuso-advisory-128810  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128811
+  sources/zuso-advisory-128811  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128812
+  sources/zuso-advisory-128812  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128813
+  sources/zuso-advisory-128813  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128814
+  sources/zuso-advisory-128814  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128815
+  sources/zuso-advisory-128815  license unknown
+                                https://zuso.ai/cve-advisory/advisory
+CVE-2026-128816
+  sources/zuso-advisory-128816  license unknown
+                                https://zuso.ai/cve-advisory/advisory
 CVE-2026-128840
   sources/apache-advisory-128840  license unknown
                                 https://lists.apache.org/thread.html/l1ovnt975m3ltkq8d0j7tvgqh0rbh6d4
@@ -8629,6 +8680,9 @@ CVE-2026-152317
 CVE-2026-152376
   sources/patchstack-advisory-152376  license unknown
                                 https://patchstack.com/database/wordpress/plugin/formenhancer/vulnerability/wordpress-form-enhancer-plugin-1-7-1-sql-injection-vulnerability?_s_id=cve
+CVE-2026-152453
+  sources/patchstack-advisory-152453  license unknown
+                                https://patchstack.com/database/wordpress/plugin/post-type-x/vulnerability/wordpress-product-catalog-simple-plugin-1-9-3-sql-injection-vulnerability?_s_id=cve
 CVE-2026-152603
   sources/h3rmesk1t-report      license unknown
                                 https://gist.github.com/H3rmesk1t/32e1127afb1d63cca71945c7fe98b853
@@ -9334,6 +9388,12 @@ CVE-2026-15978
 CVE-2026-159840
   sources/nvd-record-159840     license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-159840
+CVE-2026-159843
+  sources/patchstack-advisory-159843  license unknown
+                                https://patchstack.com/database/wordpress/plugin/calculated-fields-form/vulnerability/wordpress-calculated-fields-form-plugin-5-6-1-9-cross-site-request-forgery-csrf-vulnerability?_s_id=cve
+CVE-2026-159880
+  sources/patchstack-advisory-159880  license unknown
+                                https://patchstack.com/database/wordpress/plugin/ws-form/vulnerability/wordpress-ws-form-lite-plugin-1-12-28-cross-site-request-forgery-csrf-vulnerability?_s_id=cve
 CVE-2026-159891
   sources/patchstack-advisory-159891  license unknown
                                 https://patchstack.com/database/wordpress/plugin/smart-manager-for-wp-e-commerce/vulnerability/wordpress-smart-manager-plugin-9-5-0-sql-injection-vulnerability?_s_id=cve

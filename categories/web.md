@@ -1,8 +1,8 @@
-# Web / CMS (1212)
+# Web / CMS (1215)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1212)
+### Web / CMS (1215)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1218,3 +1218,6 @@
 | [CVE-2027-21410](../entries/2027/020000/CVE-2027-21410) 📄 | CyberPanel | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | CyberPanel 3.0.9 之前 | 升級至 CyberPanel 3.0.9 |
 | [CVE-2026-162918](../entries/2026/160000/CVE-2026-162918) 📄 | OpenSID | 4.0 9.2 (MITRE) | OpenSID 2607.0.1 之前（ENVIRONMENT 為 development／testing 或啟用 demo mode 的部署，含 Docker 部署 CI_ENV=development） | 升級至 OpenSID 2607.0.1 |
 | [CVE-2026-162920](../entries/2026/160000/CVE-2026-162920) 📄 | Kroki Server | 3.1 9.8 (MITRE) | Kroki Server 0.37.1 之前（GHSA 載明 <= 0.36.0，預設 TikZ 渲染端點） | 升級至 Kroki Server 0.37.1 |
+| [CVE-2026-152453](../entries/2026/150000/CVE-2026-152453) 📄 | Product Catalog Simple | 3.1 9.3 (Patchstack) | Product Catalog Simple 至 1.9.3 | 通告未載明修復版 |
+| [CVE-2026-159843](../entries/2026/150000/CVE-2026-159843) 📄 | Calculated Fields Form | 3.1 8.8 (Patchstack) | Calculated Fields Form 5.6.1.9 之前 | 5.6.1.9 |
+| [CVE-2026-159880](../entries/2026/150000/CVE-2026-159880) 📄 | WS Form LITE | 3.1 8.8 (Patchstack) | WS Form LITE 1.12.28 之前 | 1.12.28 |
