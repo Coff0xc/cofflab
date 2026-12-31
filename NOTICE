@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5193 entries, 5285 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5195 entries, 5287 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -10390,6 +10390,12 @@ CVE-2026-162910
 CVE-2026-162911
   sources/vulncheck-advisory-162911  license unknown
                                 https://www.vulncheck.com/advisories/mikopbx-2021.1.54-before-2026.12.32-unauthenticated-dialplan-injection-via-caller-number
+CVE-2026-162918
+  sources/mitre-advisory-162918  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-162918
+CVE-2026-162920
+  sources/ghsa-advisory-162920  license unknown
+                                https://github.com/yuzutech/kroki/security/advisories/GHSA-h3hf-44rq-5jfq
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
