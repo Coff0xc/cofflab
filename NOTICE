@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5251 entries, 5343 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5255 entries, 5347 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -10528,6 +10528,18 @@ CVE-2026-163527
 CVE-2026-163604
   sources/ghsa-advisory-163604  license unknown
                                 https://github.com/advisories/GHSA-hmvg-qcc3-3m2r
+CVE-2026-163630
+  sources/vulncheck-advisory-163630  license unknown
+                                https://www.vulncheck.com/advisories/imagemagick-webui-before-1.1.10-authentication-bypass-via-default-jwt-secret
+CVE-2026-163631
+  sources/vulncheck-advisory-163631  license unknown
+                                https://www.vulncheck.com/advisories/imagemagick-webui-before-1.1.10-arbitrary-file-read-write-via-terminal-mode-format-prefix
+CVE-2026-163642
+  sources/vulncheck-advisory-163642  license unknown
+                                https://www.vulncheck.com/advisories/anqicms-before-3.9.2-privilege-escalation-via-system-api-website-login
+CVE-2026-163645
+  sources/vulncheck-advisory-163645  license unknown
+                                https://www.vulncheck.com/advisories/opik-typescript-sdk-2.2.123-before-2.5.13-code-execution-via-jinja2-filter-names
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

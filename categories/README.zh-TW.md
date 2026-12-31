@@ -1,6 +1,6 @@
 # 分類
-- [Web / CMS (1227)](web.zh-TW.md)
-- [AI / LLM (296)](ai.zh-TW.md)
+- [Web / CMS (1230)](web.zh-TW.md)
+- [AI / LLM (297)](ai.zh-TW.md)
 - [網路與安全 (1225)](net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (1700)](runtime.zh-TW.md)
 - [資料庫 (96)](db.zh-TW.md)

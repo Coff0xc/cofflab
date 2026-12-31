@@ -64,8 +64,8 @@ they are not repeated here by hand.
 <!-- categories:start -->
 ## Browse by category
 
-- [Web / CMS (1227)](categories/web.md)
-- [AI / LLM (296)](categories/ai.md)
+- [Web / CMS (1230)](categories/web.md)
+- [AI / LLM (297)](categories/ai.md)
 - [Network & Security (1225)](categories/net.md)
 - [Runtime / Framework / Browser (1700)](categories/runtime.md)
 - [Database (96)](categories/db.md)
@@ -73,7 +73,7 @@ they are not repeated here by hand.
 <!-- categories:end -->
 
 <!-- ai-spotlight:start -->
-**AI / Agent Security:** 296 curated entries cover LLM applications, MCP servers, and agent frameworks — prompt injection, tool poisoning, and agent exploitation surfaces. Full list: [AI / LLM (296)](categories/ai.md).
+**AI / Agent Security:** 297 curated entries cover LLM applications, MCP servers, and agent frameworks — prompt injection, tool poisoning, and agent exploitation surfaces. Full list: [AI / LLM (297)](categories/ai.md).
 <!-- ai-spotlight:end -->
 
 ## Method, citation, and corrections

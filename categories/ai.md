@@ -1,8 +1,8 @@
-# AI / LLM (296)
+# AI / LLM (297)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### AI / LLM (296)
+### AI / LLM (297)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -302,3 +302,4 @@
 | [CVE-2026-163465](../entries/2026/160000/CVE-2026-163465) 📄 | Guaardvark | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Guaardvark 3.7.0 之前 | 3.7.0 |
 | [CVE-2026-163495](../entries/2026/160000/CVE-2026-163495) 📄 | ComfyUI-Login | 3.1 9.4 (VulnCheck); 4.0 9.3 (VulnCheck) | ComfyUI-Login 1.0.1 之前 | 1.0.1 |
 | [CVE-2026-163527](../entries/2026/160000/CVE-2026-163527) 📄 | MONAI Label | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | MONAI Label 0.1.0 至 0.8.9 之前 | 0.8.9 |
+| [CVE-2026-163645](../entries/2026/160000/CVE-2026-163645) 📄 | Opik TypeScript SDK | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Opik TypeScript SDK 2.2.123 至 2.5.13 之前 | 2.5.13 |

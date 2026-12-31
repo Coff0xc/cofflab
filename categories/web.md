@@ -1,8 +1,8 @@
-# Web / CMS (1227)
+# Web / CMS (1230)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1227)
+### Web / CMS (1230)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1233,3 +1233,6 @@
 | [CVE-2026-163487](../entries/2026/160000/CVE-2026-163487) 📄 | LUYA luya-module-admin | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | luya-module-admin 3.0.0 至 5.0.9 之前及 6.0.0 至 6.0.4 之前 | 5.0.9 / 6.0.4 |
 | [CVE-2026-160909](../entries/2026/160000/CVE-2026-160909) 📄 | JoomVideos | 4.0 9.0 (Joomla (NVD)) | JoomVideos 1.0.0 至 6.2.0 | 升級至 JoomVideos 6.2.1 |
 | [CVE-2026-163604](../entries/2026/160000/CVE-2026-163604) 📄 | Craft CMS | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | Craft CMS 5.12.8 與 6.0.0-beta.6 | 升級至 Craft CMS 5.12.9 |
+| [CVE-2026-163630](../entries/2026/160000/CVE-2026-163630) 📄 | imagemagick-webui | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | imagemagick-webui 1.1.10 之前 | 1.1.10 |
+| [CVE-2026-163631](../entries/2026/160000/CVE-2026-163631) 📄 | imagemagick-webui | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | imagemagick-webui 1.1.10 之前 | 1.1.10 |
+| [CVE-2026-163642](../entries/2026/160000/CVE-2026-163642) 📄 | AnQiCMS | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | AnQiCMS 3.9.2 之前 | 3.9.2 |
