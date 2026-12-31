@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-31T13:43:14Z",
-  "kev_catalog_version": "2026.12.30",
-  "entries": 5246,
+  "generated": "2026-12-31T15:42:36Z",
+  "kev_catalog_version": "2026.12.31",
+  "entries": 5248,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1882,
@@ -468576,6 +468576,171 @@
       },
       "buildable": true,
       "env_ref": "zillion"
+    },
+    {
+      "id": "GHSA-fpj9-hv6c-jw74",
+      "product": {
+        "en": "ankitx-helper (PyPI)",
+        "zh-TW": "ankitx-helper (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "ankitx-helper = 1.0.0、= 1.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/ghsa/GHSA-fpj9-hv6c-jw74",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/ankitx-helper"
+      ],
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-fpj9-hv6c-jw74",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.1"
+            },
+            {
+              "last_affected": "1.0.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ankitx-helper-pypi"
+    },
+    {
+      "id": "GHSA-pcjx-77x6-2f4g",
+      "product": {
+        "en": "litespan (PyPI)",
+        "zh-TW": "litespan (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "litespan = 2.4.7",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/ghsa/GHSA-pcjx-77x6-2f4g",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/litespan"
+      ],
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-pcjx-77x6-2f4g",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.4.7"
+            },
+            {
+              "last_affected": "2.4.7"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "litespan-pypi"
     },
     {
       "id": "CVE-2026-118383",

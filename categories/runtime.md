@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1697)
+# Runtime / Framework / Browser (1699)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1697)
+### Runtime / Framework / Browser (1699)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1703,3 +1703,5 @@
 | [GHSA-x42f-7gwh-f257](../entries/ghsa/GHSA-x42f-7gwh-f257) 🦠 📄 | usdt-invoice-no-kyc (npm) | unknown | usdt-invoice-no-kyc = 1.2.1 | 無修復版 |
 | [CVE-2026-146619](../entries/2026/140000/CVE-2026-146619) 📄 | Red Hat Ansible Automation Platform | 3.1 8.8 (Red Hat) | 通告未載明版本範圍 | 通告未載明修復版 |
 | [CVE-2026-163513](../entries/2026/160000/CVE-2026-163513) 📄 | Zillion | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Zillion 0.16.0 之前 | 0.16.0 |
+| [GHSA-fpj9-hv6c-jw74](../entries/ghsa/GHSA-fpj9-hv6c-jw74) 🦠 📄 | ankitx-helper (PyPI) | unknown | ankitx-helper = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-pcjx-77x6-2f4g](../entries/ghsa/GHSA-pcjx-77x6-2f4g) 🦠 📄 | litespan (PyPI) | unknown | litespan = 2.4.7 | 無修復版 |
