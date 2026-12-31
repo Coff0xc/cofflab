@@ -1,8 +1,8 @@
-# Web / CMS (1215)
+# Web / CMS (1217)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1215)
+### Web / CMS (1217)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1221,3 +1221,5 @@
 | [CVE-2026-152453](../entries/2026/150000/CVE-2026-152453) 📄 | Product Catalog Simple | 3.1 9.3 (Patchstack) | Product Catalog Simple 至 1.9.3 | 通告未載明修復版 |
 | [CVE-2026-159843](../entries/2026/150000/CVE-2026-159843) 📄 | Calculated Fields Form | 3.1 8.8 (Patchstack) | Calculated Fields Form 5.6.1.9 之前 | 5.6.1.9 |
 | [CVE-2026-159880](../entries/2026/150000/CVE-2026-159880) 📄 | WS Form LITE | 3.1 8.8 (Patchstack) | WS Form LITE 1.12.28 之前 | 1.12.28 |
+| [CVE-2026-152486](../entries/2026/150000/CVE-2026-152486) 📄 | APIExperts Square for WooCommerce | 3.1 8.5 (Patchstack) | APIExperts Square for WooCommerce 4.8.0 之前 | 4.8.0 |
+| [CVE-2026-159892](../entries/2026/150000/CVE-2026-159892) 📄 | Yatra | 3.1 8.8 (Patchstack) | Yatra 3.3.7 之前 | 3.3.7 |
