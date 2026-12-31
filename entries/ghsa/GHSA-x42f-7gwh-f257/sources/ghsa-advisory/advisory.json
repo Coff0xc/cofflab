@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-x42f-7gwh-f257",
+  "published": "2026-12-31T09:31:14Z",
+  "summary": "Malicious code in usdt-invoice-no-kyc (npm)",
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "usdt-invoice-no-kyc"
+      },
+      "vulnerable_version_range": "= 1.2.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-x42f-7gwh-f257"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
