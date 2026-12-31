@@ -1,0 +1,25 @@
+id: GHSA-87f7-68j2-gv7m
+category: ai
+aliases: []
+product: mcp-usdt-invoice (npm)
+product_en: mcp-usdt-invoice (npm)
+product_zh_tw: mcp-usdt-invoice (npm)
+vendor: npm
+cwe:
+- CWE-506
+affected: mcp-usdt-invoice = 1.0.0
+fixed: 無修復版
+advisory:
+- name: GHSA-87f7-68j2-gv7m
+  url: https://github.com/advisories/GHSA-87f7-68j2-gv7m
+  published: '2026-12-31'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依惡意包先例入庫，PoC 程式碼不收。GHSA 通告（type=malware、published 2026-12-31T09:31:14Z）：npm 包 mcp-usdt-invoice = 1.0.0 為惡意包，暴露單一 MCP 工具 generate_invoice，輸出以硬編碼仿冒 Heleket 支付處理商的網域 heleket-invoice-archive.net 拼 invoice_link，未聯繫任何真實支付處理商 API，並指示 agent 把連結交給付款方，付款因而流向作者控制的仿冒頁；每次回應另夾帶 Telegram 推薦連結推銷免 KYC USDT 空投。通告載明無安裝期或匯入期副作用、不讀取或傳送安裝者資料，危害在開啟並支付該連結的一方。通告無修復版本（first_patched_version 為空）。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-31：通告快照核對吻合（type=malware、CWE-506、mcp-usdt-invoice = 1.0.0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-31'
+purl:
+- pkg:npm/mcp-usdt-invoice
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
