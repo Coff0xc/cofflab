@@ -1,0 +1,34 @@
+{
+  "id": "GHSA-fpj9-hv6c-jw74",
+  "published": "2026-12-31T15:30:33Z",
+  "summary": "Malicious code in ankitx-helper (PyPI)",
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "ankitx-helper"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "ankitx-helper"
+      },
+      "vulnerable_version_range": "= 1.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/ankitx-helper",
+    "https://github.com/ossf/malicious-packages/blob/bab95afadec2dcb206dc61a510b3d828076a1220/osv/malicious/pypi/ankitx-helper/MAL-2026-22537.json",
+    "https://github.com/advisories/GHSA-fpj9-hv6c-jw74"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
