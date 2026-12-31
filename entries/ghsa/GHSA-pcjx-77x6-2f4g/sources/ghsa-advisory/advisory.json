@@ -1,0 +1,25 @@
+{
+  "id": "GHSA-pcjx-77x6-2f4g",
+  "published": "2026-12-31T15:30:32Z",
+  "summary": "Malicious code in litespan (PyPI)",
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "litespan"
+      },
+      "vulnerable_version_range": "= 2.4.7",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/litespan",
+    "https://github.com/ossf/malicious-packages/blob/0e552632c6af0c3bffe4582c7da690f9e8ce477f/osv/malicious/pypi/litespan/MAL-2026-22538.json",
+    "https://github.com/advisories/GHSA-pcjx-77x6-2f4g"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
