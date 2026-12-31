@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-j8c3-prjg-j386",
+  "published": "2026-12-31T06:30:27Z",
+  "summary": "Malicious code in coinbase-mcp (PyPI)",
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "coinbase-mcp"
+      },
+      "vulnerable_version_range": "= 0.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-j8c3-prjg-j386"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
