@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5248 entries, 5340 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5249 entries, 5341 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9895,6 +9895,9 @@ CVE-2026-160897
 CVE-2026-160898
   sources/teable-link-field-authz-bypass-160898  license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-160898
+CVE-2026-160909
+  sources/joomla-advisory-160909  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-160909
 CVE-2026-160912
   sources/xwiki-platform-xjetty-webapps-disclosure-160912  license unknown
                                 https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-5fjq-35cx-2cj3

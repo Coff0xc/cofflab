@@ -1,8 +1,8 @@
-# Web / CMS (1225)
+# Web / CMS (1226)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1225)
+### Web / CMS (1226)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1231,3 +1231,4 @@
 | [CVE-2026-163473](../entries/2026/160000/CVE-2026-163473) 📄 | Stormkit | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Stormkit 2026.09.29.1 之前 | 2026.09.29.1 |
 | [CVE-2026-163474](../entries/2026/160000/CVE-2026-163474) 📄 | Stormkit | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Stormkit 2026.09.28.1 之前 | 2026.09.28.1 |
 | [CVE-2026-163487](../entries/2026/160000/CVE-2026-163487) 📄 | LUYA luya-module-admin | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | luya-module-admin 3.0.0 至 5.0.9 之前及 6.0.0 至 6.0.4 之前 | 5.0.9 / 6.0.4 |
+| [CVE-2026-160909](../entries/2026/160000/CVE-2026-160909) 📄 | JoomVideos | 4.0 9.0 (Joomla (NVD)) | JoomVideos 1.0.0 至 6.2.0 | 升級至 JoomVideos 6.2.1 |

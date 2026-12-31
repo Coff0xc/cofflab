@@ -1,12 +1,12 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-31T15:42:36Z",
+  "generated": "2026-12-31T16:41:56Z",
   "kev_catalog_version": "2026.12.31",
-  "entries": 5248,
+  "entries": 5249,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 2.0,
-    "kev_disclosed_to_added_n": 1882,
-    "kev_population": 1882,
+    "kev_disclosed_to_added_median_days": 2,
+    "kev_disclosed_to_added_n": 1883,
+    "kev_population": 1883,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 184,
@@ -119352,13 +119352,14 @@
       "review_executed": false,
       "repro": "Partial",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": true,
       "malware": false,
       "code_available": false,
       "epss": null,
       "tags": [
         "web",
+        "kev",
         "in-the-wild",
         "sqli",
         "auth-bypass",
@@ -119375,8 +119376,8 @@
       "updated": "2026-12-28",
       "timeline": {
         "disclosed": "2026-12-28",
-        "kev_added": null,
-        "kev_due": null,
+        "kev_added": "2026-12-31",
+        "kev_due": "2027-01-03",
         "wild_first_reported": "2026-12-28",
         "patch_available": "2026-12-28",
         "ingested": "2026-12-28"
@@ -119429,7 +119430,7 @@
         }
       ],
       "priority": "P1",
-      "rationale": "confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
@@ -132330,6 +132331,95 @@
       },
       "buildable": true,
       "env_ref": "luya-luya-module-admin"
+    },
+    {
+      "id": "CVE-2026-160909",
+      "product": {
+        "en": "JoomVideos",
+        "zh-TW": "JoomVideos"
+      },
+      "score": "4.0 9.0 (Joomla (NVD))",
+      "affected": "JoomVideos 1.0.0 至 6.2.0",
+      "fixed": "升級至 JoomVideos 6.2.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "Joomla (NVD)"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-160909",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "joomla-advisory-160909",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-160909",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "6.2.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.0,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.0,
+          "source": "Joomla (NVD)",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "joomvideos"
     },
     {
       "id": "CVE-2026-40217",
