@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-xcw4-7xwj-xq3f",
+  "published": "2026-12-31T06:30:26Z",
+  "summary": "Malicious code in machine-learning-safe-json (PyPI)",
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "machine-learning-safe-json"
+      },
+      "vulnerable_version_range": "= 1.1.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-xcw4-7xwj-xq3f"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
