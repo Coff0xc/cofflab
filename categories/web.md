@@ -1,8 +1,8 @@
-# Web / CMS (1207)
+# Web / CMS (1210)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1207)
+### Web / CMS (1210)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1213,3 +1213,6 @@
 | [CVE-2022-51038](../entries/2022/050000/CVE-2022-51038) 📄 | Virto Commerce Platform | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Virto Commerce Platform 3.0.0 至 3.216.0 之前 | 升級至 Virto Commerce Platform 3.216.0 |
 | [CVE-2026-162879](../entries/2026/160000/CVE-2026-162879) 📄 | Magic | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Magic 23.5.19 之前 | 升級至 Magic 23.5.19 |
 | [CVE-2026-162899](../entries/2026/160000/CVE-2026-162899) 📄 | Streama | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Streama 1.6.0 至 1.11.5 之前 | 升級至 Streama 1.11.5 |
+| [CVE-2026-52351](../entries/2026/050000/CVE-2026-52351) 📄 | ILIAS | 3.1 9.3 (MITRE) | ILIAS 9.20 之前、10.8 之前、11.1 之前（8 版亦受影響） | 升級至 ILIAS 9.20／10.8／11.1 |
+| [CVE-2027-21409](../entries/2027/020000/CVE-2027-21409) 📄 | CyberPanel | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | CyberPanel 3.0.9 之前 | 升級至 CyberPanel 3.0.9 |
+| [CVE-2027-21410](../entries/2027/020000/CVE-2027-21410) 📄 | CyberPanel | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | CyberPanel 3.0.9 之前 | 升級至 CyberPanel 3.0.9 |

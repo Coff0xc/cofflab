@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-31T03:50:44Z",
+  "generated": "2026-12-31T04:46:16Z",
   "kev_catalog_version": "2026.12.30",
-  "entries": 5185,
+  "entries": 5193,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1882,
@@ -130613,6 +130613,319 @@
       },
       "buildable": true,
       "env_ref": "streama"
+    },
+    {
+      "id": "CVE-2026-52351",
+      "product": {
+        "en": "ILIAS",
+        "zh-TW": "ILIAS"
+      },
+      "score": "3.1 9.3 (MITRE)",
+      "affected": "ILIAS 9.20 之前、10.8 之前、11.1 之前（8 版亦受影響）",
+      "fixed": "升級至 ILIAS 9.20／10.8／11.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+          "source": "MITRE"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "sqli"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/050000/CVE-2026-52351",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "turingpoint-advisory-52351",
+          "upstream": "https://turingpoint.de/advisories/tp-2026-005/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.20"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "11.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "source": "MITRE",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ilias"
+    },
+    {
+      "id": "CVE-2027-21409",
+      "product": {
+        "en": "CyberPanel",
+        "zh-TW": "CyberPanel"
+      },
+      "score": "3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck)",
+      "affected": "CyberPanel 3.0.9 之前",
+      "fixed": "升級至 CyberPanel 3.0.9",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2027/020000/CVE-2027-21409",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-21409",
+          "upstream": "https://www.vulncheck.com/advisories/cyberpanel-before-3.0.9-os-command-injection-via-submitdomaincreation",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.0.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "cyberpanel"
+    },
+    {
+      "id": "CVE-2027-21410",
+      "product": {
+        "en": "CyberPanel",
+        "zh-TW": "CyberPanel"
+      },
+      "score": "3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck)",
+      "affected": "CyberPanel 3.0.9 之前",
+      "fixed": "升級至 CyberPanel 3.0.9",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2027/020000/CVE-2027-21410",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-21410",
+          "upstream": "https://www.vulncheck.com/advisories/cyberpanel-before-3.0.9-os-command-injection-via-submitwebsitecreation",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.0.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "cyberpanel"
     },
     {
       "id": "CVE-2026-40217",
@@ -301905,6 +302218,297 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2026-162910",
+      "product": {
+        "en": "MikoPBX",
+        "zh-TW": "MikoPBX"
+      },
+      "score": "3.1 9.0 (VulnCheck); 4.0 9.4 (VulnCheck)",
+      "affected": "MikoPBX 2026.1.223 至 2026.12.32 之前",
+      "fixed": "升級至 MikoPBX 2026.12.32",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "xss"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-162910",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-162910",
+          "upstream": "https://www.vulncheck.com/advisories/mikopbx-2026.1.223-before-2026.12.32-stored-xss-via-sip-user-agent",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2026.1.223"
+            },
+            {
+              "fixed": "2026.12.32"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.4,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.4 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-162911",
+      "product": {
+        "en": "MikoPBX",
+        "zh-TW": "MikoPBX"
+      },
+      "score": "3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "MikoPBX 2021.1.54 至 2026.12.32 之前",
+      "fixed": "升級至 MikoPBX 2026.12.32",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-162911",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-162911",
+          "upstream": "https://www.vulncheck.com/advisories/mikopbx-2021.1.54-before-2026.12.32-unauthenticated-dialplan-injection-via-caller-number",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2021.1.54"
+            },
+            {
+              "fixed": "2026.12.32"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-52352",
+      "product": {
+        "en": "Casdoor",
+        "zh-TW": "Casdoor"
+      },
+      "score": "3.1 8.7 (MITRE)",
+      "affected": "Casdoor 3.128.0 之前",
+      "fixed": "升級至 Casdoor 3.128.0",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.7,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+          "source": "MITRE"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "xss"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/050000/CVE-2026-52352",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "turingpoint-advisory-52352",
+          "upstream": "https://turingpoint.de/advisories/tp-2026-036/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.128.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.7,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.7,
+          "source": "MITRE",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.7 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -463167,6 +463771,206 @@
       },
       "buildable": true,
       "env_ref": "eventsource"
+    },
+    {
+      "id": "CVE-2026-161288",
+      "product": {
+        "en": "node-forge (Forge)",
+        "zh-TW": "node-forge (Forge)"
+      },
+      "score": "3.1 9.1 (NVD); 3.1 7.4 (GHSA)",
+      "affected": "node-forge 1.4.3 至 1.4.5 之前",
+      "fixed": "升級至 node-forge 1.4.5",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 7.4,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-295"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-161288",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-161288",
+          "upstream": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-v534-89xw-5wvm",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.4.3"
+            },
+            {
+              "fixed": "1.4.5"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.4,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.1 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "node-forge-forge"
+    },
+    {
+      "id": "CVE-2026-161290",
+      "product": {
+        "en": "node-forge (Forge)",
+        "zh-TW": "node-forge (Forge)"
+      },
+      "score": "3.1 9.1 (NVD); 3.1 7.4 (GHSA)",
+      "affected": "node-forge 1.4.3 至 1.4.5 之前",
+      "fixed": "升級至 node-forge 1.4.5",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 7.4,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-295"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/160000/CVE-2026-161290",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-161290",
+          "upstream": "https://github.com/digitalbazaar/forge/security/advisories/GHSA-g43v-85q5-vxpx",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.4.3"
+            },
+            {
+              "fixed": "1.4.5"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.4,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.1 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "node-forge-forge"
     },
     {
       "id": "CVE-2026-118383",

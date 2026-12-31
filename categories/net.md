@@ -1,8 +1,8 @@
-# Network & Security (1201)
+# Network & Security (1204)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1201)
+### Network & Security (1204)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1207,3 +1207,6 @@
 | [CVE-2026-162871](../entries/2026/160000/CVE-2026-162871) 📄 | HTND | 4.0 8.8 (MITRE); 3.1 8.2 (MITRE) | HTND 1.0.0 至 2.18.2 之前；kaspad 0.6.9-rc1 至 0.12.23 | 升級至 HTND 2.18.2；kaspad 無修復版（廠商已棄用、無修復計畫） |
 | [CVE-2026-162876](../entries/2026/160000/CVE-2026-162876) 📄 | htn-stratum-bridge | 4.0 8.7 (MITRE); 3.1 7.5 (MITRE) | htn-stratum-bridge 1.0.0 至 1.8.1 之前 | 升級至 htn-stratum-bridge 1.8.1 |
 | [CVE-2026-162896](../entries/2026/160000/CVE-2026-162896) 📄 | OAuth2 Proxy | 3.1 9.1 (VulnCheck); 4.0 9.3 (VulnCheck) | OAuth2 Proxy 7.5.1 至 7.15.5 之前 | 升級至 OAuth2 Proxy 7.15.5 |
+| [CVE-2026-162910](../entries/2026/160000/CVE-2026-162910) 📄 | MikoPBX | 3.1 9.0 (VulnCheck); 4.0 9.4 (VulnCheck) | MikoPBX 2026.1.223 至 2026.12.32 之前 | 升級至 MikoPBX 2026.12.32 |
+| [CVE-2026-162911](../entries/2026/160000/CVE-2026-162911) 📄 | MikoPBX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | MikoPBX 2021.1.54 至 2026.12.32 之前 | 升級至 MikoPBX 2026.12.32 |
+| [CVE-2026-52352](../entries/2026/050000/CVE-2026-52352) 📄 | Casdoor | 3.1 8.7 (MITRE) | Casdoor 3.128.0 之前 | 升級至 Casdoor 3.128.0 |

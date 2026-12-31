@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5185 entries, 5277 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5193 entries, 5285 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9886,6 +9886,12 @@ CVE-2026-161273
 CVE-2026-161281
   sources/ghsa-advisory-161281  license unknown
                                 https://github.com/arangodb/arangodb/security/advisories/GHSA-rvhw-4hpw-9vrx
+CVE-2026-161288
+  sources/ghsa-advisory-161288  license unknown
+                                https://github.com/digitalbazaar/forge/security/advisories/GHSA-v534-89xw-5wvm
+CVE-2026-161290
+  sources/ghsa-advisory-161290  license unknown
+                                https://github.com/digitalbazaar/forge/security/advisories/GHSA-g43v-85q5-vxpx
 CVE-2026-161295
   sources/rocket-advisory-161295  license unknown
                                 https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712
@@ -10378,6 +10384,12 @@ CVE-2026-162899
 CVE-2026-162908
   sources/ghsa-advisory-162908  license unknown
                                 https://github.com/advisories/GHSA-p9q3-56wc-jxfp
+CVE-2026-162910
+  sources/vulncheck-advisory-162910  license unknown
+                                https://www.vulncheck.com/advisories/mikopbx-2026.1.223-before-2026.12.32-stored-xss-via-sip-user-agent
+CVE-2026-162911
+  sources/vulncheck-advisory-162911  license unknown
+                                https://www.vulncheck.com/advisories/mikopbx-2021.1.54-before-2026.12.32-unauthenticated-dialplan-injection-via-caller-number
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -11119,6 +11131,12 @@ CVE-2026-50522
 CVE-2026-50751
   sources/checkpoint-advisory   license unknown
                                 https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol
+CVE-2026-52351
+  sources/turingpoint-advisory-52351  license unknown
+                                https://turingpoint.de/advisories/tp-2026-005/
+CVE-2026-52352
+  sources/turingpoint-advisory-52352  license unknown
+                                https://turingpoint.de/advisories/tp-2026-036/
 CVE-2026-52728
   sources/ghsa-advisory-52728   license unknown
                                 https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5
@@ -12995,6 +13013,12 @@ CVE-2026-99491
 CVE-2027-20602
   sources/mediatek-advisory-20602  license unknown
                                 https://www.mediatek.com/product-security-bulletin/December-2026
+CVE-2027-21409
+  sources/vulncheck-advisory-21409  license unknown
+                                https://www.vulncheck.com/advisories/cyberpanel-before-3.0.9-os-command-injection-via-submitdomaincreation
+CVE-2027-21410
+  sources/vulncheck-advisory-21410  license unknown
+                                https://www.vulncheck.com/advisories/cyberpanel-before-3.0.9-os-command-injection-via-submitwebsitecreation
 GHSA-22v3-c7vq-hxhc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-22v3-c7vq-hxhc

@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1688）
+# 運行環境 / 框架 / 瀏覽器（1690）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1688)
+### 運行環境 / 框架 / 瀏覽器 (1690)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1694,3 +1694,5 @@
 | [CVE-2026-162791](../entries/2026/160000/CVE-2026-162791) 📄 | Puma | 4.0 8.7 (GHSA) | Puma 7.2.2 之前及 8.0.0 至 8.0.3 之前 | 升級至 Puma 7.2.2 或 8.0.3 |
 | [GHSA-97h3-pwwp-vjwc](../entries/ghsa/GHSA-97h3-pwwp-vjwc) 🦠 📄 | dsh-codex-style-computer-use (npm) | unknown | dsh-codex-style-computer-use = 2.2.6 | 無修復版 |
 | [CVE-2023-54430](../entries/2023/050000/CVE-2023-54430) 📄 | eventsource | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | eventsource 1.0.0 至 2.0.3 之前 | 升級至 eventsource 2.0.3（或 3.0.0） |
+| [CVE-2026-161288](../entries/2026/160000/CVE-2026-161288) 📄 | node-forge (Forge) | 3.1 9.1 (NVD); 3.1 7.4 (GHSA) | node-forge 1.4.3 至 1.4.5 之前 | 升級至 node-forge 1.4.5 |
+| [CVE-2026-161290](../entries/2026/160000/CVE-2026-161290) 📄 | node-forge (Forge) | 3.1 9.1 (NVD); 3.1 7.4 (GHSA) | node-forge 1.4.3 至 1.4.5 之前 | 升級至 node-forge 1.4.5 |
