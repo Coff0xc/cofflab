@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2026-12-30T23:42:23Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2026-12-31T02:41:51Z</updated>
+<entry><title>CVE-2023-54430 eventsource</title><id>urn:cofflab:CVE-2023-54430</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-54430"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>GHSA-xfm8-p7h9-4455 fcw-dashboard-components (npm)</title><id>urn:cofflab:GHSA-xfm8-p7h9-4455</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-xfm8-p7h9-4455"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-x7fg-987r-9p5j tdhg-demp (npm)</title><id>urn:cofflab:GHSA-x7fg-987r-9p5j</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-x7fg-987r-9p5j"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-x6p3-v86j-wrfc by-idb (npm)</title><id>urn:cofflab:GHSA-x6p3-v86j-wrfc</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-x6p3-v86j-wrfc"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2026-155603 Template Toolkit (Template::Plugins, Perl)</title><id>urn:cofflab:CVE-2026-155603</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-155603"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-155601 Template Toolkit (Template::Directive, Perl)</title><id>urn:cofflab:CVE-2026-155601</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-155601"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-155567 Template Toolkit (Template::Directive, Perl)</title><id>urn:cofflab:CVE-2026-155567</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-155567"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-155563 Template Toolkit (Template::Stash, Perl)</title><id>urn:cofflab:CVE-2026-155563</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-155563"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 </feed>

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5166 entries, 5258 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5171 entries, 5263 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3723,6 +3723,9 @@ CVE-2023-54424
 CVE-2023-54425
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-54425
+CVE-2023-54430
+  sources/vulncheck-advisory-54430  license unknown
+                                https://www.vulncheck.com/advisories/eventsource-1.0.0-before-3.0.0-improper-certificate-validation-via-eventsource-constructor
 CVE-2023-54431
   sources/spug-deploy-id-command-injection-54431  license unknown
                                 https://www.vulncheck.com/advisories/spug-through-4.1.2-os-command-injection-via-deploy-id-in-deploy-request-upload
@@ -10333,6 +10336,9 @@ CVE-2026-162660
 CVE-2026-162663
   sources/ghsa-advisory-162663  license unknown
                                 https://github.com/sadoyan/aralez/security/advisories/GHSA-7grq-7wfg-q3mv
+CVE-2026-162669
+  sources/vulncheck-advisory-162669  license unknown
+                                https://www.vulncheck.com/advisories/libvncserver-through-0.9.15-heap-buffer-overflow-via-stale-scaled-framebuffer-cache
 CVE-2026-162791
   sources/ghsa-advisory-162791  license unknown
                                 https://github.com/puma/puma/security/advisories/GHSA-rf6g-xhmp-gm7v
@@ -10345,6 +10351,15 @@ CVE-2026-162826
 CVE-2026-162866
   sources/htn-research-advisory-162866  license unknown
                                 https://github.com/Evern00b-fi/htn-research/blob/main/security/HTN-SA-03.md
+CVE-2026-162870
+  sources/htn-research-advisory-162870  license unknown
+                                https://github.com/Evern00b-fi/htn-research/blob/main/security/HTN-SA-01.md
+CVE-2026-162871
+  sources/htn-research-advisory-162871  license unknown
+                                https://github.com/Evern00b-fi/htn-research/blob/main/security/HTN-SA-02.md
+CVE-2026-162876
+  sources/htn-research-advisory-162876  license unknown
+                                https://github.com/Evern00b-fi/htn-research/blob/main/security/HTN-SA-05.md
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

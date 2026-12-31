@@ -1,8 +1,8 @@
-# Network & Security (1196)
+# Network & Security (1200)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1196)
+### Network & Security (1200)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1202,3 +1202,7 @@
 | [CVE-2026-162663](../entries/2026/160000/CVE-2026-162663) 📄 | Aralez | 3.1 9.1 (VulnCheck) | Aralez < 0.96.2 | 0.96.2 |
 | [CVE-2024-3596](../entries/2024/000000/CVE-2024-3596) 📄 | RADIUS Protocol (RFC 2865) | 3.1 9.0 (NVD) | 使用 MD5 Response Authenticator 的 RADIUS（RFC 2865）部署 | 遷移至 RADIUS over TLS（RadSec）或 Message-Authenticator 保護（見 IETF 草案） |
 | [CVE-2026-162866](../entries/2026/160000/CVE-2026-162866) 📄 | HTND | 4.0 8.7 (MITRE); 3.1 7.5 (MITRE) | HTND 2.0.0 至 2.18.3 之前，以及 1.8.2 | 升級至 HTND 2.18.3 |
+| [CVE-2026-162669](../entries/2026/160000/CVE-2026-162669) 📄 | LibVNCServer | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | LibVNCServer 0.9.15 及之前 | 通告未載明修復版（NVD 參考含修復提交與倉庫通告 GHSA-8hxq-pj3x-c2pj） |
+| [CVE-2026-162870](../entries/2026/160000/CVE-2026-162870) 📄 | HTND | 4.0 8.7 (MITRE); 3.1 7.5 (MITRE) | HTND 1.0.0 至 2.18.2 之前；kaspad 0.9.0 至 0.12.18 之前 | 升級至 HTND 2.18.2；kaspad 升級至 0.12.18 |
+| [CVE-2026-162871](../entries/2026/160000/CVE-2026-162871) 📄 | HTND | 4.0 8.8 (MITRE); 3.1 8.2 (MITRE) | HTND 1.0.0 至 2.18.2 之前；kaspad 0.6.9-rc1 至 0.12.23 | 升級至 HTND 2.18.2；kaspad 無修復版（廠商已棄用、無修復計畫） |
+| [CVE-2026-162876](../entries/2026/160000/CVE-2026-162876) 📄 | htn-stratum-bridge | 4.0 8.7 (MITRE); 3.1 7.5 (MITRE) | htn-stratum-bridge 1.0.0 至 1.8.1 之前 | 升級至 htn-stratum-bridge 1.8.1 |
