@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-vrcv-w96g-8f64",
+  "published": "2026-12-31T03:30:37Z",
+  "summary": "Malicious code in wallet-tools-mcp (PyPI)",
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "wallet-tools-mcp"
+      },
+      "vulnerable_version_range": "= 0.2.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-vrcv-w96g-8f64"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
