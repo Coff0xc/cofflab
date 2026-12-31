@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5249 entries, 5341 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5251 entries, 5343 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -10525,6 +10525,9 @@ CVE-2026-163513
 CVE-2026-163527
   sources/vulncheck-advisory-163527  license unknown
                                 https://www.vulncheck.com/advisories/monai-label-0.1.0-before-0.8.9-unauthenticated-access-via-insecure-default-bind-address
+CVE-2026-163604
+  sources/ghsa-advisory-163604  license unknown
+                                https://github.com/advisories/GHSA-hmvg-qcc3-3m2r
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -13232,6 +13235,9 @@ GHSA-2f99-7qgp-xf63
 GHSA-2gqr-537q-9746
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-2gqr-537q-9746
+GHSA-2h3w-8pjc-7fc8
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-2h3w-8pjc-7fc8
 GHSA-2h5q-p3gc-6g5h
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-2h5q-p3gc-6g5h
