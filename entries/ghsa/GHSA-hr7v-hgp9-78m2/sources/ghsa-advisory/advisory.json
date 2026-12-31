@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-hr7v-hgp9-78m2",
+  "published": "2026-12-31T06:30:27Z",
+  "summary": "Malicious code in @yanzzxd/baileys (npm)",
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@yanzzxd/baileys"
+      },
+      "vulnerable_version_range": "= 1.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-hr7v-hgp9-78m2"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
