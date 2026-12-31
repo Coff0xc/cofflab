@@ -1,0 +1,23 @@
+{
+  "id": "GHSA-f2rj-f6c7-cfjg",
+  "published": "2026-12-31T06:30:26Z",
+  "summary": "Malicious code in @teamx32/baileys (npm)",
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@teamx32/baileys"
+      },
+      "vulnerable_version_range": "= 1.3.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-f2rj-f6c7-cfjg"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
