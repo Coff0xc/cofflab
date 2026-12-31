@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-31T11:41:14Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-31T21:43:16Z</updated>
 <entry><title>CVE-2026-52352 Casdoor</title><id>urn:cofflab:CVE-2026-52352</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-52352"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2026-162952 D-Link DIR-868L</title><id>urn:cofflab:CVE-2026-162952</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162952"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
+<entry><title>CVE-2026-162950 Tenda AC15</title><id>urn:cofflab:CVE-2026-162950</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162950"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-162911 MikoPBX</title><id>urn:cofflab:CVE-2026-162911</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162911"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-162910 MikoPBX</title><id>urn:cofflab:CVE-2026-162910</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162910"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-162896 OAuth2 Proxy</title><id>urn:cofflab:CVE-2026-162896</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162896"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
@@ -98,6 +100,4 @@
 <entry><title>CVE-2026-160889 Gately</title><id>urn:cofflab:CVE-2026-160889</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160889"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160887 Pangolin</title><id>urn:cofflab:CVE-2026-160887</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160887"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-160877 bird-lg-go</title><id>urn:cofflab:CVE-2026-160877</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160877"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
-<entry><title>CVE-2026-160829 LuCI luci-app-firewall</title><id>urn:cofflab:CVE-2026-160829</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160829"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-160790 MikoPBX</title><id>urn:cofflab:CVE-2026-160790</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160790"/><summary>KEV=False wild=True repro=Partial priority=P1</summary></entry>
 </feed>

@@ -1,8 +1,8 @@
-# Web / CMS（1230）
+# Web / CMS（1233）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1230)
+### Web / CMS (1233)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1236,3 +1236,6 @@
 | [CVE-2026-163630](../entries/2026/160000/CVE-2026-163630) 📄 | imagemagick-webui | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | imagemagick-webui 1.1.10 之前 | 1.1.10 |
 | [CVE-2026-163631](../entries/2026/160000/CVE-2026-163631) 📄 | imagemagick-webui | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | imagemagick-webui 1.1.10 之前 | 1.1.10 |
 | [CVE-2026-163642](../entries/2026/160000/CVE-2026-163642) 📄 | AnQiCMS | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | AnQiCMS 3.9.2 之前 | 3.9.2 |
+| [CVE-2026-109880](../entries/2026/100000/CVE-2026-109880) 📄 | Elementor Website Builder | 3.1 8.8 (Patchstack) | Elementor Website Builder 4.4.3 及更早版本 | 通告未載明修復版 |
+| [CVE-2026-163672](../entries/2026/160000/CVE-2026-163672) 📄 | eanygo SadernT | 3.1 9.8 (cyber.gov.il) | eanygo SadernT 4.2.27.25 及更早版本 | 通告未載明修復版 |
+| [CVE-2026-163674](../entries/2026/160000/CVE-2026-163674) 📄 | eanygo SadernT | 3.1 8.8 (cyber.gov.il) | eanygo SadernT 4.2.27.25 | 通告未載明修復版 |

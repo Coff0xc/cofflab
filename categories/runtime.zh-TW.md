@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1700）
+# 運行環境 / 框架 / 瀏覽器（1705）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1700)
+### 運行環境 / 框架 / 瀏覽器 (1705)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1706,3 +1706,8 @@
 | [GHSA-fpj9-hv6c-jw74](../entries/ghsa/GHSA-fpj9-hv6c-jw74) 🦠 📄 | ankitx-helper (PyPI) | unknown | ankitx-helper = 1.0.0、= 1.0.1 | 無修復版 |
 | [GHSA-pcjx-77x6-2f4g](../entries/ghsa/GHSA-pcjx-77x6-2f4g) 🦠 📄 | litespan (PyPI) | unknown | litespan = 2.4.7 | 無修復版 |
 | [GHSA-2h3w-8pjc-7fc8](../entries/ghsa/GHSA-2h3w-8pjc-7fc8) 🦠 📄 | squirrel-signaling (PyPI) | unknown | squirrel-signaling = 0.1.1, = 0.1.3 | 無修復版 |
+| [CVE-2026-163661](../entries/2026/160000/CVE-2026-163661) 📄 | HDF4 | 4.0 8.5 (CNA) | HDF4 4.4.0 及更早版本 | 通告未載明修復版（修復 PR 已提出） |
+| [CVE-2026-163662](../entries/2026/160000/CVE-2026-163662) 📄 | HDF4 | 4.0 8.5 (CNA) | HDF4 4.4.0 及更早版本 | 通告未載明修復版（修復 PR 已提出） |
+| [CVE-2026-163663](../entries/2026/160000/CVE-2026-163663) 📄 | HDF4 | 4.0 8.5 (CNA) | HDF4 4.4.0 及更早版本 | 通告未載明修復版（修復 PR 已提出） |
+| [CVE-2026-163664](../entries/2026/160000/CVE-2026-163664) 📄 | HDF4 | 4.0 8.5 (CNA) | HDF4 4.4.0 及更早版本 | 通告未載明修復版（修復 PR 已提出） |
+| [CVE-2026-163665](../entries/2026/160000/CVE-2026-163665) 📄 | HDF4 | 4.0 8.5 (CNA) | HDF4 4.4.0 及更早版本 | 通告未載明修復版（修復 PR 已提出） |

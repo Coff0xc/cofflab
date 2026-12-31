@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5255 entries, 5347 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5265 entries, 5357 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -5327,6 +5327,9 @@ CVE-2026-109618
 CVE-2026-109619
   sources/the-cookie-bakery-actual-php2shell  license unknown
                                 https://github.com/the-cookie-bakery/actual-php2shell
+CVE-2026-109880
+  sources/patchstack-advisory-109880  license unknown
+                                https://patchstack.com/database/wordpress/plugin/elementor/vulnerability/wordpress-elementor-website-builder-plugin-4-4-3-cross-site-request-forgery-csrf-vulnerability
 CVE-2026-109921
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -10495,6 +10498,12 @@ CVE-2026-162918
 CVE-2026-162920
   sources/ghsa-advisory-162920  license unknown
                                 https://github.com/yuzutech/kroki/security/advisories/GHSA-h3hf-44rq-5jfq
+CVE-2026-162950
+  sources/vuldb-advisory-162950  license unknown
+                                https://vuldb.com/vuln/467996
+CVE-2026-162952
+  sources/vuldb-advisory-162952  license unknown
+                                https://vuldb.com/vuln/467998
 CVE-2026-163459
   sources/vulncheck-advisory-163459  license unknown
                                 https://www.vulncheck.com/advisories/ionize-cms-through-1.0.8.1-privilege-escalation-via-id-role-in-profile-form
@@ -10540,6 +10549,27 @@ CVE-2026-163642
 CVE-2026-163645
   sources/vulncheck-advisory-163645  license unknown
                                 https://www.vulncheck.com/advisories/opik-typescript-sdk-2.2.123-before-2.5.13-code-execution-via-jinja2-filter-names
+CVE-2026-163661
+  sources/ghsa-advisory-163661  license unknown
+                                https://github.com/advisories/GHSA-cpfr-3f6m-2888
+CVE-2026-163662
+  sources/ghsa-advisory-163662  license unknown
+                                https://github.com/advisories/GHSA-mj4q-264f-27q7
+CVE-2026-163663
+  sources/ghsa-advisory-163663  license unknown
+                                https://github.com/advisories/GHSA-3ch4-g674-gcmp
+CVE-2026-163664
+  sources/ghsa-advisory-163664  license unknown
+                                https://github.com/advisories/GHSA-m3x5-jgpv-f644
+CVE-2026-163665
+  sources/ghsa-advisory-163665  license unknown
+                                https://github.com/advisories/GHSA-v9v8-cq6w-phxw
+CVE-2026-163672
+  sources/ghsa-advisory-163672  license unknown
+                                https://github.com/advisories/GHSA-6xm4-54hv-4fhr
+CVE-2026-163674
+  sources/ghsa-advisory-163674  license unknown
+                                https://github.com/advisories/GHSA-hr35-8j7r-42wv
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
