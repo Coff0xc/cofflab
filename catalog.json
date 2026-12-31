@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-31T09:41:04Z",
+  "generated": "2026-12-31T10:45:07Z",
   "kev_catalog_version": "2026.12.30",
-  "entries": 5230,
+  "entries": 5233,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1882,
@@ -131549,6 +131549,273 @@
       },
       "buildable": true,
       "env_ref": "yatra"
+    },
+    {
+      "id": "CVE-2026-159092",
+      "product": {
+        "en": "Quick Paypal Payments",
+        "zh-TW": "Quick Paypal Payments"
+      },
+      "score": "3.1 8.8 (Patchstack)",
+      "affected": "Quick Paypal Payments 6.1.1 之前",
+      "fixed": "6.1.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "deserialization"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/150000/CVE-2026-159092",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-159092",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/quick-paypal-payments/vulnerability/wordpress-quick-paypal-payments-plugin-6-1-1-php-object-injection-vulnerability?_s_id=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.1.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "quick-paypal-payments"
+    },
+    {
+      "id": "CVE-2026-159819",
+      "product": {
+        "en": "Cost Calculator Builder",
+        "zh-TW": "Cost Calculator Builder"
+      },
+      "score": "3.1 8.8 (Patchstack)",
+      "affected": "Cost Calculator Builder 4.0.22 之前",
+      "fixed": "4.0.22",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "deserialization"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/150000/CVE-2026-159819",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-159819",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/cost-calculator-builder/vulnerability/wordpress-cost-calculator-builder-plugin-4-0-22-php-object-injection-vulnerability?_s_id=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.0.22"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "cost-calculator-builder"
+    },
+    {
+      "id": "CVE-2026-159823",
+      "product": {
+        "en": "MasterStudy LMS",
+        "zh-TW": "MasterStudy LMS"
+      },
+      "score": "3.1 8.8 (Patchstack)",
+      "affected": "MasterStudy LMS 3.7.62 之前",
+      "fixed": "3.7.62",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "deserialization"
+      ],
+      "collected": "2026-12-31",
+      "path": "entries/2026/150000/CVE-2026-159823",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-31",
+      "timeline": {
+        "disclosed": "2026-12-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-31"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-159823",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/masterstudy-lms-learning-management-system/vulnerability/wordpress-masterstudy-lms-plugin-3-7-62-php-object-injection-vulnerability?_s_id=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.7.62"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "masterstudy-lms"
     },
     {
       "id": "CVE-2026-40217",

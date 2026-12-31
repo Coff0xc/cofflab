@@ -1,8 +1,8 @@
-# Web / CMS (1217)
+# Web / CMS (1220)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1217)
+### Web / CMS (1220)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1223,3 +1223,6 @@
 | [CVE-2026-159880](../entries/2026/150000/CVE-2026-159880) 📄 | WS Form LITE | 3.1 8.8 (Patchstack) | WS Form LITE 1.12.28 之前 | 1.12.28 |
 | [CVE-2026-152486](../entries/2026/150000/CVE-2026-152486) 📄 | APIExperts Square for WooCommerce | 3.1 8.5 (Patchstack) | APIExperts Square for WooCommerce 4.8.0 之前 | 4.8.0 |
 | [CVE-2026-159892](../entries/2026/150000/CVE-2026-159892) 📄 | Yatra | 3.1 8.8 (Patchstack) | Yatra 3.3.7 之前 | 3.3.7 |
+| [CVE-2026-159092](../entries/2026/150000/CVE-2026-159092) 📄 | Quick Paypal Payments | 3.1 8.8 (Patchstack) | Quick Paypal Payments 6.1.1 之前 | 6.1.1 |
+| [CVE-2026-159819](../entries/2026/150000/CVE-2026-159819) 📄 | Cost Calculator Builder | 3.1 8.8 (Patchstack) | Cost Calculator Builder 4.0.22 之前 | 4.0.22 |
+| [CVE-2026-159823](../entries/2026/150000/CVE-2026-159823) 📄 | MasterStudy LMS | 3.1 8.8 (Patchstack) | MasterStudy LMS 3.7.62 之前 | 3.7.62 |
