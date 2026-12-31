@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://github.com/advisories/GHSA-9gpm-ghpc-8q7q
+commit: n/a
+content_sha256: e845235d4d00d85f7dc937a7c71ddb0de5d7bdea3c3bef84eebeb39fb9b9eb64
+collected: '2026-12-31'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：通告／記錄快照載明影響版本與修復狀態，公開材料已靜態核實（見 meta.yaml notes）；已掃描常見密鑰格式，無命中；PoC 程式碼未收，未執行任何程式碼。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; PoC code not included'
+dropped: []
+maturity: exploit-unverified
