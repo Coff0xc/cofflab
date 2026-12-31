@@ -1,8 +1,8 @@
-# Web / CMS (1203)
+# Web / CMS (1204)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1203)
+### Web / CMS (1204)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1209,3 +1209,4 @@
 | [CVE-2026-162660](../entries/2026/160000/CVE-2026-162660) 📄 | DoliMods FileManager | 3.1 8.8 (VulnCheck) | DoliMods FileManager <= 6.0.1 | 未公開（修復 commit 067b44f） |
 | [CVE-2026-64625](../entries/2026/060000/CVE-2026-64625) 📄 | AVideo | 3.1 9.8 (GHSA) | AVideo <= 29.0 | 29.1.0 |
 | [CVE-2026-59712](../entries/2026/050000/CVE-2026-59712) 📄 | Leantime | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Leantime（JSON-RPC API，通告未載明版本界限） | 通告未載明修復版號（修復提交見引用） |
+| [CVE-2026-90774](../entries/2026/090000/CVE-2026-90774) 📄 | rustypaste | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | rustypaste 0.18.1 之前 | 升級至 rustypaste 0.18.1 |

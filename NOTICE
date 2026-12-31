@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-30): 5162 entries, 5254 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5166 entries, 5258 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -10336,6 +10336,15 @@ CVE-2026-162663
 CVE-2026-162791
   sources/ghsa-advisory-162791  license unknown
                                 https://github.com/puma/puma/security/advisories/GHSA-rf6g-xhmp-gm7v
+CVE-2026-162819
+  sources/vulncheck-advisory-162819  license unknown
+                                https://www.vulncheck.com/advisories/baarai-artex-0.7.2-sandbox-escape-via-shared-browser-playwright-mcp-tools
+CVE-2026-162826
+  sources/vulncheck-advisory-162826  license unknown
+                                https://www.vulncheck.com/advisories/baarai-artex-0.7.2-shared-browser-filename-argument-guard-bypass-leading-to-rce
+CVE-2026-162866
+  sources/htn-research-advisory-162866  license unknown
+                                https://github.com/Evern00b-fi/htn-research/blob/main/security/HTN-SA-03.md
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -12438,6 +12447,9 @@ CVE-2026-90436
                                 https://github.com/dinosn/axis-cve-2026-90436-lab-poc
   sources/fixedbyreboot-axis-poc  MIT  Copyright (c) 2026 fixedbyreboot
                                 https://github.com/fixedbyreboot/CVE-2026-90436-POC
+CVE-2026-90774
+  sources/vulncheck-advisory-90774  license unknown
+                                https://www.vulncheck.com/advisories/rustypaste-before-0.18.1-path-traversal-via-filename-header
 CVE-2026-90817
   sources/exdev994-poc          license unknown
                                 https://github.com/ExDev994/CVE-2026-90817

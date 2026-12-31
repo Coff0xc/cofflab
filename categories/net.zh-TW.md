@@ -1,8 +1,8 @@
-# 網路與安全（1195）
+# 網路與安全（1196）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1195)
+### 網路與安全 (1196)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1201,3 +1201,4 @@
 | [CVE-2026-162192](../entries/2026/160000/CVE-2026-162192) 📄 | Tenda AC6 | 4.0 8.5 (VulDB); 3.1 9.1 (VulDB) | Tenda AC6 15.03.05.19／15.03.05.20 | 通告未載明修復版 |
 | [CVE-2026-162663](../entries/2026/160000/CVE-2026-162663) 📄 | Aralez | 3.1 9.1 (VulnCheck) | Aralez < 0.96.2 | 0.96.2 |
 | [CVE-2024-3596](../entries/2024/000000/CVE-2024-3596) 📄 | RADIUS Protocol (RFC 2865) | 3.1 9.0 (NVD) | 使用 MD5 Response Authenticator 的 RADIUS（RFC 2865）部署 | 遷移至 RADIUS over TLS（RadSec）或 Message-Authenticator 保護（見 IETF 草案） |
+| [CVE-2026-162866](../entries/2026/160000/CVE-2026-162866) 📄 | HTND | 4.0 8.7 (MITRE); 3.1 7.5 (MITRE) | HTND 2.0.0 至 2.18.3 之前，以及 1.8.2 | 升級至 HTND 2.18.3 |

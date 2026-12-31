@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-30T21:41:53Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-31T01:42:57Z</updated>
+<entry><title>CVE-2026-162826 ARTEX</title><id>urn:cofflab:CVE-2026-162826</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162826"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
+<entry><title>CVE-2026-162819 ARTEX</title><id>urn:cofflab:CVE-2026-162819</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162819"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>GHSA-vrcp-gq53-36x5 ishanx-helper (PyPI)</title><id>urn:cofflab:GHSA-vrcp-gq53-36x5</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-vrcp-gq53-36x5"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-qjgr-6f7f-j87q phantom-mcp (PyPI)</title><id>urn:cofflab:GHSA-qjgr-6f7f-j87q</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-qjgr-6f7f-j87q"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-mx29-vmmg-mmhj @ironwallet/mcp-server (npm)</title><id>urn:cofflab:GHSA-mx29-vmmg-mmhj</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-mx29-vmmg-mmhj"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -98,6 +100,4 @@
 <entry><title>GHSA-7x2r-9frc-mwc6 tencent-pcmgr-mcp (npm)</title><id>urn:cofflab:GHSA-7x2r-9frc-mwc6</id><updated>2026-12-18T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-7x2r-9frc-mwc6"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-42271 LiteLLM</title><id>urn:cofflab:CVE-2026-42271</id><updated>2026-12-18T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-42271"/><summary>KEV=True wild=True repro=Full priority=P1</summary></entry>
 <entry><title>CVE-2026-154786 Open WebUI</title><id>urn:cofflab:CVE-2026-154786</id><updated>2026-12-18T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-154786"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-138442 ServiceNow AI Platform</title><id>urn:cofflab:CVE-2026-138442</id><updated>2026-12-18T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-138442"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2026-93088 SGLang</title><id>urn:cofflab:CVE-2026-93088</id><updated>2026-12-17T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-93088"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 </feed>

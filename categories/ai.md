@@ -1,8 +1,8 @@
-# AI / LLM (276)
+# AI / LLM (278)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### AI / LLM (276)
+### AI / LLM (278)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -282,3 +282,5 @@
 | [GHSA-h5ww-7748-p628](../entries/ghsa/GHSA-h5ww-7748-p628) 🦠 📄 | okx-mcp (PyPI) | unknown | okx-mcp = 0.1.0 | 無修復版 |
 | [GHSA-qjgr-6f7f-j87q](../entries/ghsa/GHSA-qjgr-6f7f-j87q) 🦠 📄 | phantom-mcp (PyPI) | unknown | phantom-mcp = 0.1.0 | 無修復版 |
 | [GHSA-vrcp-gq53-36x5](../entries/ghsa/GHSA-vrcp-gq53-36x5) 🦠 📄 | ishanx-helper (PyPI) | unknown | ishanx-helper = 1.0.1, = 1.0.0, = 1.0.2, = 1.0.3 | 無修復版 |
+| [CVE-2026-162819](../entries/2026/160000/CVE-2026-162819) 📄 | ARTEX | 3.1 9.3 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX 0.7.2 | 升級至 ARTEX 0.7.3 |
+| [CVE-2026-162826](../entries/2026/160000/CVE-2026-162826) 📄 | ARTEX | 3.1 9.3 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX 0.7.2 | 升級至 ARTEX 0.7.3 |
