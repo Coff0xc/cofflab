@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1718）
+# 運行環境 / 框架 / 瀏覽器（1720）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1718)
+### 運行環境 / 框架 / 瀏覽器 (1720)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1724,3 +1724,5 @@
 | [GHSA-6xp9-h779-vrww](../entries/ghsa/GHSA-6xp9-h779-vrww) 🦠 📄 | cryptonia (npm) | unknown | cryptonia = 0.1.0 | 無修復版 |
 | [GHSA-q29r-8qfc-7xgx](../entries/ghsa/GHSA-q29r-8qfc-7xgx) 🦠 📄 | voidx-helper (PyPI) | unknown | voidx-helper = 1.0.0 | 無修復版 |
 | [GHSA-rm9m-qgwq-m8jg](../entries/ghsa/GHSA-rm9m-qgwq-m8jg) 🦠 📄 | cryptonia (PyPI) | unknown | cryptonia = 0.0.1 | 無修復版 |
+| [GHSA-mf6g-8rv3-cwp4](../entries/ghsa/GHSA-mf6g-8rv3-cwp4) 🦠 📄 | @gpzhang2001/sharpkit-tools-win32-x64 (npm) | unknown | @gpzhang2001/sharpkit-tools-win32-x64 = 0.4.0 | 無修復版 |
+| [GHSA-pjvj-x52f-32rw](../entries/ghsa/GHSA-pjvj-x52f-32rw) 🦠 📄 | @gpzhang2001/sharpkit-tools-darwin-arm64 (npm) | unknown | @gpzhang2001/sharpkit-tools-darwin-arm64 = 0.4.0 | 無修復版 |

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2027-01-01T18:41:59Z",
+  "generated": "2027-01-01T20:43:00Z",
   "kev_catalog_version": "2026.12.31",
-  "entries": 5308,
+  "entries": 5311,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1883,
@@ -134555,6 +134555,94 @@
       },
       "buildable": true,
       "env_ref": "drag-drop-content-types-strapi5"
+    },
+    {
+      "id": "CVE-2026-156503",
+      "product": {
+        "en": "TranslatePress",
+        "zh-TW": "TranslatePress"
+      },
+      "score": "3.1 9.8 (Wordfence)",
+      "affected": "TranslatePress 3.4.3（含）之前",
+      "fixed": "3.4.3 之後（版號未載明）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Wordfence"
+        }
+      ],
+      "cwe": [
+        "CWE-640"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/2026/150000/CVE-2026-156503",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2027-01-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "wordfence-advisory-156503",
+          "upstream": "https://www.wordfence.com/threat-intel/vulnerabilities/id/56fc4123-f880-4372-9fb9-ba00bb00084b?source=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.4.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Wordfence",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "translatepress"
     },
     {
       "id": "CVE-2026-40217",
@@ -474173,6 +474261,160 @@
       },
       "buildable": true,
       "env_ref": "cryptonia-pypi"
+    },
+    {
+      "id": "GHSA-mf6g-8rv3-cwp4",
+      "product": {
+        "en": "@gpzhang2001/sharpkit-tools-win32-x64 (npm)",
+        "zh-TW": "@gpzhang2001/sharpkit-tools-win32-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@gpzhang2001/sharpkit-tools-win32-x64 = 0.4.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/ghsa/GHSA-mf6g-8rv3-cwp4",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40gpzhang2001/sharpkit-tools-win32-x64"
+      ],
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2027-01-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-mf6g-8rv3-cwp4",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.4.0"
+            },
+            {
+              "last_affected": "0.4.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "gpzhang2001-sharpkit-tools-win32-x64-npm"
+    },
+    {
+      "id": "GHSA-pjvj-x52f-32rw",
+      "product": {
+        "en": "@gpzhang2001/sharpkit-tools-darwin-arm64 (npm)",
+        "zh-TW": "@gpzhang2001/sharpkit-tools-darwin-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@gpzhang2001/sharpkit-tools-darwin-arm64 = 0.4.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/ghsa/GHSA-pjvj-x52f-32rw",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40gpzhang2001/sharpkit-tools-darwin-arm64"
+      ],
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2027-01-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-pjvj-x52f-32rw",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.4.0"
+            },
+            {
+              "last_affected": "0.4.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "gpzhang2001-sharpkit-tools-darwin-arm64-npm"
     },
     {
       "id": "CVE-2026-118383",

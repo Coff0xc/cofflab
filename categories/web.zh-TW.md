@@ -1,8 +1,8 @@
-# Web / CMS（1249）
+# Web / CMS（1250）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1249)
+### Web / CMS (1250)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1255,3 +1255,4 @@
 | [CVE-2026-163951](../entries/2026/160000/CVE-2026-163951) 📄 | HomeTube | 3.1 9.1 (VulnCheck) | HomeTube 2.16.0 之前 | 2.16.0 |
 | [CVE-2026-163975](../entries/2026/160000/CVE-2026-163975) 📄 | OpenLearnX | 3.1 9.1 (VulnCheck) | OpenLearnX 3.0.1 之前 | 3.0.1 |
 | [CVE-2027-26760](../entries/2027/020000/CVE-2027-26760) 📄 | drag-drop-content-types-strapi5 | 3.1 9.8 (VulnCheck) | drag-drop-content-types-strapi5 1.1.1 之前 | 1.1.1 |
+| [CVE-2026-156503](../entries/2026/150000/CVE-2026-156503) 📄 | TranslatePress | 3.1 9.8 (Wordfence) | TranslatePress 3.4.3（含）之前 | 3.4.3 之後（版號未載明） |

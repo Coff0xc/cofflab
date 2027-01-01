@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5308 entries, 5400 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5311 entries, 5403 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9043,6 +9043,9 @@ CVE-2026-156489
 CVE-2026-156502
   sources/cert-pl-advisory-156502  license unknown
                                 https://cert.pl/en/posts/2026/12/CVE-2026-156502
+CVE-2026-156503
+  sources/wordfence-advisory-156503  license unknown
+                                https://www.wordfence.com/threat-intel/vulnerabilities/id/56fc4123-f880-4372-9fb9-ba00bb00084b?source=cve
 CVE-2026-156530
   sources/ghsa-8vg5-8rxw-wx38   license unknown
                                 https://github.com/Openpanel-dev/openpanel/security/advisories/GHSA-8vg5-8rxw-wx38
@@ -15233,6 +15236,9 @@ GHSA-mcrx-f8qh-m42q
 GHSA-mf5x-q2vr-q7v8
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-mf5x-q2vr-q7v8
+GHSA-mf6g-8rv3-cwp4
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-mf6g-8rv3-cwp4
 GHSA-mfg3-4hmp-q22h
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-mfg3-4hmp-q22h
@@ -15353,6 +15359,9 @@ GHSA-phf2-q8v7-954q
 GHSA-pj63-3mv9-76fc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-pj63-3mv9-76fc
+GHSA-pjvj-x52f-32rw
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-pjvj-x52f-32rw
 GHSA-pmv3-h4p4-3g37
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-pmv3-h4p4-3g37
