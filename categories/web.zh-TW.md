@@ -1,8 +1,8 @@
-# Web / CMS（1246）
+# Web / CMS（1249）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1246)
+### Web / CMS (1249)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1252,3 +1252,6 @@
 | [CVE-2026-163935](../entries/2026/160000/CVE-2026-163935) 📄 | @cloudcmd/fileop | 3.1 8.8 (VulnCheck) | @cloudcmd/fileop 9.1.3 之前 | 9.1.3 |
 | [CVE-2027-1983](../entries/2027/000000/CVE-2027-1983) 📄 | Craft CMS | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | Craft CMS 5.0.0-beta.1 至 5.12.5 之前、6.0.0-beta.1 至 6.0.0-beta.3 之前 | 5.12.5／6.0.0-beta.3 |
 | [CVE-2027-26756](../entries/2027/020000/CVE-2027-26756) 📄 | Jellyfin-MonWUI-Plugin (JMSFusion) | 3.1 9.8 (VulnCheck) | Jellyfin-MonWUI-Plugin (JMSFusion) 3.7.0 及之前 | 無修復版 |
+| [CVE-2026-163951](../entries/2026/160000/CVE-2026-163951) 📄 | HomeTube | 3.1 9.1 (VulnCheck) | HomeTube 2.16.0 之前 | 2.16.0 |
+| [CVE-2026-163975](../entries/2026/160000/CVE-2026-163975) 📄 | OpenLearnX | 3.1 9.1 (VulnCheck) | OpenLearnX 3.0.1 之前 | 3.0.1 |
+| [CVE-2027-26760](../entries/2027/020000/CVE-2027-26760) 📄 | drag-drop-content-types-strapi5 | 3.1 9.8 (VulnCheck) | drag-drop-content-types-strapi5 1.1.1 之前 | 1.1.1 |

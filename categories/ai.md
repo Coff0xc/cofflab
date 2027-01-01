@@ -1,8 +1,8 @@
-# AI / LLM (304)
+# AI / LLM (306)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### AI / LLM (304)
+### AI / LLM (306)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -310,3 +310,5 @@
 | [CVE-2026-163887](../entries/2026/160000/CVE-2026-163887) 📄 | huggingface_hub | 3.1 8.8 (VulnCheck) | huggingface_hub 1.9.0 至 1.29.0 之前 | 1.29.0 |
 | [CVE-2027-26739](../entries/2027/020000/CVE-2027-26739) 📄 | DeskDuet | 3.1 8.8 (VulnCheck) | DeskDuet 9.0.0 至 9.1.0 之前 | 9.1.0 |
 | [CVE-2027-26730](../entries/2027/020000/CVE-2027-26730) 📄 | Cozy-Nest | 3.1 9.8 (VulnCheck) | Cozy-Nest 2.4.4 及之前 | 無修復版 |
+| [CVE-2026-163955](../entries/2026/160000/CVE-2026-163955) 📄 | Sozoro Bridge | 3.1 8.8 (VulnCheck) | Sozoro Bridge 1.162.2 之前 | 1.162.2 |
+| [CVE-2026-163973](../entries/2026/160000/CVE-2026-163973) 📄 | Data-Analysis-Agent | 3.1 9.8 (VulnCheck) | Data-Analysis-Agent 1.7.2 之前 | 1.7.2 |

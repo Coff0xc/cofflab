@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1714）
+# 運行環境 / 框架 / 瀏覽器（1718）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1714)
+### 運行環境 / 框架 / 瀏覽器 (1718)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1720,3 +1720,7 @@
 | [GHSA-2jcw-6jv3-39qf](../entries/ghsa/GHSA-2jcw-6jv3-39qf) 🦠 📄 | chatly-sdk (npm) | unknown | chatly-sdk = 3.1.0 | 無修復版 |
 | [GHSA-h7f5-hmcx-h4rr](../entries/ghsa/GHSA-h7f5-hmcx-h4rr) 🦠 📄 | @kestiro/cli-linux-arm64 (npm) | unknown | @kestiro/cli-linux-arm64 = 0.1.1 | 無修復版 |
 | [CVE-2026-163888](../entries/2026/160000/CVE-2026-163888) 📄 | calibre | 3.1 8.8 (VulnCheck) | calibre 9.22.0 之前 | 9.22.0 |
+| [GHSA-5x3p-5cg6-hx63](../entries/ghsa/GHSA-5x3p-5cg6-hx63) 🦠 📄 | kryptonia (npm) | unknown | kryptonia = 0.1.0 | 無修復版 |
+| [GHSA-6xp9-h779-vrww](../entries/ghsa/GHSA-6xp9-h779-vrww) 🦠 📄 | cryptonia (npm) | unknown | cryptonia = 0.1.0 | 無修復版 |
+| [GHSA-q29r-8qfc-7xgx](../entries/ghsa/GHSA-q29r-8qfc-7xgx) 🦠 📄 | voidx-helper (PyPI) | unknown | voidx-helper = 1.0.0 | 無修復版 |
+| [GHSA-rm9m-qgwq-m8jg](../entries/ghsa/GHSA-rm9m-qgwq-m8jg) 🦠 📄 | cryptonia (PyPI) | unknown | cryptonia = 0.0.1 | 無修復版 |

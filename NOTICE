@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5299 entries, 5391 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5308 entries, 5400 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -10639,6 +10639,18 @@ CVE-2026-163923
 CVE-2026-163935
   sources/vulncheck-advisory-163935  license unknown
                                 https://www.vulncheck.com/advisories/CVE-2026-163935
+CVE-2026-163951
+  sources/vulncheck-advisory-163951  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2026-163951
+CVE-2026-163955
+  sources/vulncheck-advisory-163955  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2026-163955
+CVE-2026-163973
+  sources/vulncheck-advisory-163973  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2026-163973
+CVE-2026-163975
+  sources/vulncheck-advisory-163975  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2026-163975
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -13283,6 +13295,9 @@ CVE-2027-26739
 CVE-2027-26756
   sources/vulncheck-advisory-26756  license unknown
                                 https://www.vulncheck.com/advisories/CVE-2027-26756
+CVE-2027-26760
+  sources/vulncheck-advisory-26760  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2027-26760
 GHSA-22v3-c7vq-hxhc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-22v3-c7vq-hxhc
@@ -13847,6 +13862,9 @@ GHSA-5x2f-2vr8-542m
 GHSA-5x3f-wfm5-m2cq
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5x3f-wfm5-m2cq
+GHSA-5x3p-5cg6-hx63
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-5x3p-5cg6-hx63
 GHSA-6276-97vr-ffc6
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-6276-97vr-ffc6
@@ -13982,6 +14000,9 @@ GHSA-6xc7-gh7m-c6cq
 GHSA-6xmm-65cm-hg96
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-6xmm-65cm-hg96
+GHSA-6xp9-h779-vrww
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-6xp9-h779-vrww
 GHSA-6xq9-4wqj-jc25
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6xq9-4wqj-jc25
@@ -15389,6 +15410,9 @@ GHSA-pxrx-qr5c-4836
 GHSA-pxwj-c7w6-4r3c
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-pxwj-c7w6-4r3c
+GHSA-q29r-8qfc-7xgx
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-q29r-8qfc-7xgx
 GHSA-q34f-vgj9-wh8h
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-q34f-vgj9-wh8h
@@ -15602,6 +15626,9 @@ GHSA-rjhg-9q87-5vf8
 GHSA-rjxw-9grg-5jqr
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-rjxw-9grg-5jqr
+GHSA-rm9m-qgwq-m8jg
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-rm9m-qgwq-m8jg
 GHSA-rmfj-8v3r-h2fc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-rmfj-8v3r-h2fc
