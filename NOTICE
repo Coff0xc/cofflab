@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5313 entries, 5405 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5315 entries, 5407 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -5354,6 +5354,9 @@ CVE-2026-110272
 CVE-2026-110355
   sources/rcesecurity-imperia-cms-ssti-advisory  license unknown
                                 https://www.rcesecurity.com/advisories/cve-2026-110355/
+CVE-2026-110385
+  sources/rapid7-advisory-110385  license unknown
+                                https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/
 CVE-2026-110392
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-2m98-3p37-f6h9
@@ -13259,6 +13262,9 @@ CVE-2026-97693
                                 https://github.com/fankh/vulnerability-poc
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-97693
+CVE-2026-97727
+  sources/rapid7-advisory-97727  license unknown
+                                https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/
 CVE-2026-98260
   sources/woshigenm-android     MIT  Copyright (c) 2026 woshigenm
                                 https://github.com/woshigenm/CVE-2026-98260

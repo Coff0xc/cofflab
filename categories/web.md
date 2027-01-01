@@ -1,8 +1,8 @@
-# Web / CMS (1250)
+# Web / CMS (1252)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1250)
+### Web / CMS (1252)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1256,3 +1256,5 @@
 | [CVE-2026-163975](../entries/2026/160000/CVE-2026-163975) 📄 | OpenLearnX | 3.1 9.1 (VulnCheck) | OpenLearnX 3.0.1 之前 | 3.0.1 |
 | [CVE-2027-26760](../entries/2027/020000/CVE-2027-26760) 📄 | drag-drop-content-types-strapi5 | 3.1 9.8 (VulnCheck) | drag-drop-content-types-strapi5 1.1.1 之前 | 1.1.1 |
 | [CVE-2026-156503](../entries/2026/150000/CVE-2026-156503) 📄 | TranslatePress | 3.1 9.8 (Wordfence) | TranslatePress 3.4.3（含）之前 | 3.4.3 之後（版號未載明） |
+| [CVE-2026-110385](../entries/2026/110000/CVE-2026-110385) 📄 | ONLYOFFICE Document Server | 4.0 8.7 (MITRE) | ONLYOFFICE Document Server 10.0.0 之前 | 10.0.0 |
+| [CVE-2026-97727](../entries/2026/090000/CVE-2026-97727) 📄 | ONLYOFFICE Document Server | 3.1 8.6 (MITRE) | ONLYOFFICE Document Server 10.0.0 之前 | 10.0.0 |
