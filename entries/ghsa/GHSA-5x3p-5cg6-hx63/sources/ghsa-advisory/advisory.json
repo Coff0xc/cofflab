@@ -1,0 +1,15 @@
+{
+  "id": "GHSA-5x3p-5cg6-hx63",
+  "published": "2027-01-01",
+  "summary": "Malicious code in kryptonia (npm)",
+  "description": "npm 包 kryptonia = 0.1.0 為惡意包：主入口 index.js 在 require／import 時以繼承 stdio 啟動隨包附帶的 2.5 MB 未簽名 Windows Go 執行檔 bin/setup.exe；包的 README 與描述皆空、不匯出任何函式，載入的唯一效果就是執行該不透明原生二進位檔，其行為無法由靜態材料確定。",
+  "package": {
+    "ecosystem": "npm",
+    "name": "kryptonia",
+    "vulnerable_version_range": "= 0.1.0"
+  },
+  "references": [
+    "https://github.com/advisories/GHSA-5x3p-5cg6-hx63"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
