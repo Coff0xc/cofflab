@@ -1,0 +1,13 @@
+{
+  "id": "GHSA-9r7x-wxr2-3pch",
+  "published": "2027-01-01",
+  "description": "Malicious code in ssrce-pkgpub-probe-cec9d9 (npm): on require()/import, index.js gathers host identifiers and environment variable names and POSTs them to a hardcoded interactsh/OAST host, with a DNS lookup to the same domain.",
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-9r7x-wxr2-3pch",
+    "https://github.com/ossf/malicious-packages/blob/339698851b54adb9e04be6ab9f66eea55c4de4c8/osv/malicious/npm/ssrce-pkgpub-probe-cec9d9/MAL-2027-1.json"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; PoC code not included."
+}

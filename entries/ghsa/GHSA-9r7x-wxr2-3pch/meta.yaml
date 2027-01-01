@@ -1,0 +1,25 @@
+id: GHSA-9r7x-wxr2-3pch
+category: runtime
+aliases: []
+product: ssrce-pkgpub-probe-cec9d9 (npm)
+product_en: ssrce-pkgpub-probe-cec9d9 (npm)
+product_zh_tw: ssrce-pkgpub-probe-cec9d9 (npm)
+vendor: npm
+cwe:
+- CWE-506
+affected: ssrce-pkgpub-probe-cec9d9 = 1.1.15
+fixed: 無修復版
+advisory:
+- name: GHSA-9r7x-wxr2-3pch
+  url: https://github.com/advisories/GHSA-9r7x-wxr2-3pch
+  published: '2027-01-01'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依惡意包先例入庫，PoC 程式碼不收。GHSA 通告（type=malware、published 2027-01-01T03:31:11Z）：npm 包 ssrce-pkgpub-probe-cec9d9 = 1.1.15 為惡意包，require／import 時 index.js 頂層副作用收集主機識別（hostname、username、platform、arch）與全部環境變數名，POST 至硬編碼 interactsh／OAST 主機並做 DNS 查詢（OpenSSF MAL-2027-1）。通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2027-01-01：通告快照核對吻合（type=malware、CWE-506、ssrce-pkgpub-probe-cec9d9 = 1.1.15、無修復版），判 Partial；惡意包未執行。
+collected: '2027-01-01'
+purl:
+- pkg:npm/ssrce-pkgpub-probe-cec9d9
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
