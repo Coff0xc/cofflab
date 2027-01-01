@@ -1,0 +1,12 @@
+{
+  "id": "GHSA-mf6g-8rv3-cwp4",
+  "published": "2027-01-01",
+  "description": "npm 包 @gpzhang2001/sharpkit-tools-win32-x64 = 0.4.0 為惡意包（GHSA type=malware、severity critical）：通告稱任何已安裝或執行此包的電腦應視為完全淪陷，機上全部密鑰應立即從另一台電腦輪換，移除包不保證清除全部惡意軟體。",
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-mf6g-8rv3-cwp4"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; PoC/malicious code not included."
+}
