@@ -1,8 +1,8 @@
-# Network & Security (1233)
+# Network & Security (1234)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1233)
+### Network & Security (1234)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1239,3 +1239,4 @@
 | [CVE-2026-138584](../entries/2026/130000/CVE-2026-138584) 📄 | Pexip Infinity | 3.1 8.6 (Pexip) | Pexip Infinity 42.2 之前 | 42.2 |
 | [CVE-2026-156884](../entries/2026/150000/CVE-2026-156884) 📄 | Pexip Infinity | 3.1 9.8 (Pexip) | Pexip Infinity 41.3 之前，另含 42.0 與 42.1 | 42.2 與 41.3 |
 | [CVE-2026-163799](../entries/2026/160000/CVE-2026-163799) 📄 | D-Link DAP-1360 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DAP-1360 6.08b01／6.15E.UB01 | 無修復版（產品已停產，最終版韌體仍受影響） |
+| [CVE-2026-163802](../entries/2026/160000/CVE-2026-163802) 📄 | D-Link DCS-932L | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link DCS-932L 1.14.04 | 無修復版公開資料 |
