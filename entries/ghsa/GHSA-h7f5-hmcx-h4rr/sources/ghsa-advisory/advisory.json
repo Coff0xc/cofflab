@@ -1,0 +1,12 @@
+{
+  "id": "GHSA-h7f5-hmcx-h4rr",
+  "published": "2027-01-01",
+  "description": "Malware in @kestiro/cli-linux-arm64 (npm): GitHub malware advisory; any computer that has this package installed or running should be considered fully compromised.",
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-h7f5-hmcx-h4rr"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; PoC code not included."
+}
