@@ -1,0 +1,25 @@
+id: GHSA-pjvj-x52f-32rw
+category: runtime
+aliases: []
+product: '@gpzhang2001/sharpkit-tools-darwin-arm64 (npm)'
+product_en: '@gpzhang2001/sharpkit-tools-darwin-arm64 (npm)'
+product_zh_tw: '@gpzhang2001/sharpkit-tools-darwin-arm64 (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@gpzhang2001/sharpkit-tools-darwin-arm64 = 0.4.0'
+fixed: 無修復版
+advisory:
+- name: GHSA-pjvj-x52f-32rw
+  url: https://github.com/advisories/GHSA-pjvj-x52f-32rw
+  published: '2027-01-01'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依惡意包先例入庫，PoC 程式碼不收。GHSA 通告（type=malware、published 2027-01-01T19:46:51Z、severity critical）：npm 包 @gpzhang2001/sharpkit-tools-darwin-arm64 = 0.4.0 為惡意包，通告稱已安裝或執行的電腦應視為完全淪陷、全部密鑰應從另一台電腦輪換，移除包不保證清除全部惡意軟體。通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2027-01-01：通告快照核對吻合（type=malware、CWE-506、= 0.4.0、無修復版），判 Partial；惡意包未執行。
+collected: '2027-01-01'
+purl:
+- pkg:npm/%40gpzhang2001/sharpkit-tools-darwin-arm64
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
