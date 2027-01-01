@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5282 entries, 5374 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5284 entries, 5376 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -7657,6 +7657,9 @@ CVE-2026-138445
 CVE-2026-138540
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-138540
+CVE-2026-138584
+  sources/pexip-advisory-138584  license unknown
+                                https://docs.pexip.com/admin/security_bulletins.htm
 CVE-2026-138599
   sources/pexip-infinity-input-validation-rce-138599  license unknown
                                 https://docs.pexip.com/admin/security_bulletins.htm
@@ -9121,6 +9124,9 @@ CVE-2026-156833
 CVE-2026-156859
   sources/advisory              license unknown
                                 https://www.vulncheck.com/advisories/hkuds-nanobot-before-0.3.0-rce-via-dns-rebinding-of-webui-bootstrap
+CVE-2026-156884
+  sources/pexip-advisory-156884  license unknown
+                                https://docs.pexip.com/admin/security_bulletins.htm
 CVE-2026-156903
   sources/pantacro4life-qihoo-cve-2026-156903  license unknown
                                 https://github.com/PantACRO4life/advisories/blob/main/2026/NFIT-2026-001-360-s5-usb-command-injection.md
