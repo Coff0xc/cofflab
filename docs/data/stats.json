@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2027-01-01T11:41:28Z",
+  "generated": "2027-01-01T13:41:21Z",
   "kev_catalog_version": "2026.12.31",
-  "entries": 5286,
+  "entries": 5287,
   "kev": 1883,
   "in_the_wild": 1851,
   "malware": 919,
@@ -10,12 +10,12 @@
   "public_rce": 22,
   "repro": {
     "Full": 193,
-    "Partial": 3732,
+    "Partial": 3733,
     "No target": 1361,
     "Pending": 0
   },
   "category": {
-    "web": 1237,
+    "web": 1238,
     "ai": 301,
     "net": 1232,
     "runtime": 1713,
@@ -32,17 +32,17 @@
   },
   "purl": {
     "entries_with_purl": 1070,
-    "entries": 5286,
+    "entries": 5287,
     "coverage_pct": 20.24
   },
   "priority": {
     "P0": 96,
     "P1": 1869,
     "P2": 1402,
-    "P3": 1919
+    "P3": 1920
   },
   "fix_status": {
-    "patched": 3848,
+    "patched": 3849,
     "unpatched": 1112,
     "wontfix": 58,
     "unknown": 268
@@ -56,14 +56,14 @@
     },
     "vulnerability": {
       "Full": 193,
-      "Partial": 2819,
+      "Partial": 2820,
       "No target": 1355,
       "Pending": 0
     }
   },
   "ranges": {
-    "entries_with_ranges": 4916,
-    "entries": 5286,
+    "entries_with_ranges": 4917,
+    "entries": 5287,
     "coverage_pct": 93.0
   },
   "evidence_high_value": {

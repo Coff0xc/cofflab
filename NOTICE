@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5286 entries, 5378 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5287 entries, 5379 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -13244,6 +13244,9 @@ CVE-2027-21409
 CVE-2027-21410
   sources/vulncheck-advisory-21410  license unknown
                                 https://www.vulncheck.com/advisories/cyberpanel-before-3.0.9-os-command-injection-via-submitwebsitecreation
+CVE-2027-26722
+  sources/patchstack-advisory-26722  license unknown
+                                https://patchstack.com/database/wordpress/plugin/top-10/vulnerability/wordpress-top-10-plugin-4-8-1-sql-injection-vulnerability
 GHSA-22v3-c7vq-hxhc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-22v3-c7vq-hxhc

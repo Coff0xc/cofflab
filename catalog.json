@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2027-01-01T11:41:28Z",
+  "generated": "2027-01-01T13:41:21Z",
   "kev_catalog_version": "2026.12.31",
-  "entries": 5286,
+  "entries": 5287,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1883,
@@ -133456,6 +133456,95 @@
       },
       "buildable": true,
       "env_ref": "kivicare"
+    },
+    {
+      "id": "CVE-2027-26722",
+      "product": {
+        "en": "Top 10",
+        "zh-TW": "Top 10"
+      },
+      "score": "3.1 8.5 (Patchstack)",
+      "affected": "Top 10 4.8.1 之前",
+      "fixed": "4.8.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:L",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "sqli"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/2027/020000/CVE-2027-26722",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2027-01-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-26722",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/top-10/vulnerability/wordpress-top-10-plugin-4-8-1-sql-injection-vulnerability",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.8.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:L"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.5 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "top-10"
     },
     {
       "id": "CVE-2026-40217",
