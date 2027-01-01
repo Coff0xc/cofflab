@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1707)
+# Runtime / Framework / Browser (1708)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1707)
+### Runtime / Framework / Browser (1708)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1687,7 +1687,7 @@
 | [CVE-2026-160443](../entries/2026/160000/CVE-2026-160443) 📄 | Mojolicious::Plugin::DefaultHelpers (Mojolicious, Perl) | 3.1 9.8 (CISA-ADP) | Mojolicious 8.18 至 9.56 之前（DefaultHelpers 代理輔助函式） | 升級至 Mojolicious 9.56 |
 | [CVE-2026-132512](../entries/2026/130000/CVE-2026-132512) 📄 | Safari / WebKit | 3.1 8.8 (CISA-ADP) | Safari／iOS／iPadOS／macOS Golden Gate／tvOS／visionOS／watchOS／HomeView 27.3 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／macOS Golden Gate 27.3／tvOS 27.3／visionOS 27.3／watchOS 27.3／HomeView 27.3 |
 | [CVE-2026-132517](../entries/2026/130000/CVE-2026-132517) 📄 | Safari / WebKit | 3.1 8.8 (CISA-ADP) | Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.3 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／macOS Golden Gate 27.3／visionOS 27.3 |
-| [CVE-2026-132519](../entries/2026/130000/CVE-2026-132519) 📄 | Safari / WebKit | 3.1 8.8 (CISA-ADP) | Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.3 之前／iPadOS 26.7.4 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／iPadOS 26.7.4／macOS Golden Gate 27.3／visionOS 27.3 |
+| [CVE-2026-132519](../entries/2026/130000/CVE-2026-132519) 🔥 📄 | Safari / WebKit | 3.1 8.8 (CISA-ADP) | Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.3 之前／iPadOS 26.7.4 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／iPadOS 26.7.4／macOS Golden Gate 27.3／visionOS 27.3 |
 | [CVE-2026-132520](../entries/2026/130000/CVE-2026-132520) 📄 | Safari / WebKit | 3.1 8.8 (CISA-ADP) | Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.3 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／macOS Golden Gate 27.3／visionOS 27.3 |
 | [CVE-2026-146561](../entries/2026/140000/CVE-2026-146561) 📄 | Mojo::Content::MultiPart (Mojolicious, Perl) | 3.1 9.1 (CISA-ADP) | Mojolicious 9.56 之前（Mojo::Content::MultiPart） | 升級至 Mojolicious 9.56 |
 | [GHSA-6x4v-445f-mwh8](../entries/ghsa/GHSA-6x4v-445f-mwh8) 🦠 📄 | supermap-plugin (npm) | unknown | supermap-plugin = 1.1.4, = 1.1.5 | 無修復版 |
@@ -1713,3 +1713,4 @@
 | [CVE-2026-163665](../entries/2026/160000/CVE-2026-163665) 📄 | HDF4 | 4.0 8.5 (CNA) | HDF4 4.4.0 及更早版本 | 通告未載明修復版（修復 PR 已提出） |
 | [CVE-2026-163680](../entries/2026/160000/CVE-2026-163680) 📄 | Blood | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Blood 0.0.27 之前 | 0.0.27 |
 | [CVE-2026-163700](../entries/2026/160000/CVE-2026-163700) 📄 | LabyMod 4 | 3.1 8.8 (VulnCheck); 4.0 8.6 (VulnCheck) | LabyMod 4 4.0.0 至 4.4.12 之前（Windows） | 4.4.12 |
+| [CVE-2026-113897](../entries/2026/110000/CVE-2026-113897) 🔥 📄 | Safari / WebKit | 3.1 10.0 (NVD) | Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.2 之前 | Safari 27.2／iOS 27.2／iPadOS 27.2／macOS Golden Gate 27.2／visionOS 27.2（iVerify 建議升至 27.3.1 或更新） |

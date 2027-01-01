@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2027-01-01T00:42:32Z",
+  "generated": "2027-01-01T02:44:56Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -11398,9 +11398,17 @@
       "date": "2027-01-01",
       "added": [
         "CVE-2026-163733",
-        "CVE-2026-163725"
+        "CVE-2026-163725",
+        "CVE-2026-113897"
       ],
-      "state_flipped": [],
+      "state_flipped": [
+        {
+          "id": "CVE-2026-132519",
+          "fields": [
+            "in_the_wild"
+          ]
+        }
+      ],
       "new_kev": []
     }
   ]

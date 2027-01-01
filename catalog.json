@@ -1,16 +1,16 @@
 {
   "schema_version": "1.5",
-  "generated": "2027-01-01T00:42:32Z",
+  "generated": "2027-01-01T02:44:56Z",
   "kev_catalog_version": "2026.12.31",
-  "entries": 5272,
+  "entries": 5273,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1883,
     "kev_population": 1883,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
-    "wild_reported_to_ingested_n": 184,
-    "wild_population": 1849,
+    "wild_reported_to_ingested_n": 186,
+    "wild_population": 1851,
     "wild_missing_dates": 1665
   },
   "items": [
@@ -468725,23 +468725,28 @@
       "repro": "Partial",
       "verified": false,
       "kev": false,
-      "in_the_wild": false,
+      "in_the_wild": true,
       "malware": false,
       "code_available": false,
       "epss": null,
       "tags": [
-        "runtime"
+        "runtime",
+        "in-the-wild"
       ],
       "collected": "2026-12-30",
       "path": "entries/2026/130000/CVE-2026-132519",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級至 Safari 27.3／iOS 27.3／iPadOS 27.3／macOS Golden Gate 27.3／visionOS 27.3 或更新；iVerify 建議 27 版設備直接升至 27.3.1 或更新（同時含 CVE-2026-113897 修復），停留在 iPadOS 26 者至少升至 26.7.4。",
+        "workaround": "未升級前以 MDM 列出 iOS／iPadOS 27.0 至 27.2.1 設備並限制其存取公司資料直至升級；高風險用戶開啟 Lockdown Mode；以 DNS 封鎖已知惡意網站（iVerify Secure DNS 已封鎖已知 d0wnp0ur 域名，域名本身未公開）。",
+        "detection": "iVerify 公布 d0wnp0ur 組件 SHA256（Safari exploit 編輯版 00831c857780ab35aa9b0a471d004c769579a843ca7ca41170d71b7a014b1f9b、loader 最新版 20ef67d997e583cd983631531f268b6d8319ed12cde3018c5180521cdf3fc448、檔案竊取頁最新版 79cc7666d3a6887ef9a9d4e55c746c3111ac2250b88bb24beb5665fb2fdc64f4）與行為 YARA 規則 iVerify_WebKit_CVE_2026_132519_Behavior；以 MDM 清查仍在 iOS／iPadOS 27.0 至 27.2.1 的設備，並在儲存的網頁內容中搜尋上述雜湊與規則；攻擊域名未公開（iVerify 以其 Secure DNS 封鎖並已通報 Apple）。"
+      },
       "purl": null,
       "updated": "2026-12-30",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
         "kev_due": null,
-        "wild_first_reported": null,
+        "wild_first_reported": "2026-12-28",
         "patch_available": null,
         "ingested": "2026-12-30"
       },
@@ -468786,8 +468791,8 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
         }
       ],
-      "priority": "P3",
-      "rationale": "CVSS 8.8 >= 8.5",
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
@@ -470985,6 +470990,99 @@
       },
       "buildable": true,
       "env_ref": "labymod-4"
+    },
+    {
+      "id": "CVE-2026-113897",
+      "product": {
+        "en": "Safari / WebKit",
+        "zh-TW": "Safari / WebKit"
+      },
+      "score": "3.1 10.0 (NVD)",
+      "affected": "Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.2 之前",
+      "fixed": "Safari 27.2／iOS 27.2／iPadOS 27.2／macOS Golden Gate 27.2／visionOS 27.2（iVerify 建議升至 27.3.1 或更新）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-693"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "in-the-wild"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/2026/110000/CVE-2026-113897",
+      "mitigation": {
+        "patch": "Apple 載明本條已於 Safari 27.2／iOS 27.2／iPadOS 27.2／macOS Golden Gate 27.2／visionOS 27.2 修復；因同套件另用 CVE-2026-132519，iVerify 建議所有 27 版設備直接升至 iOS／iPadOS 27.3.1 或更新，停留在 iPadOS 26 者至少升至 26.7.4。",
+        "workaround": "未升級前以 MDM 列出 iOS／iPadOS 27.0 至 27.2.1 設備並限制其存取公司資料直至升級；高風險用戶開啟 Lockdown Mode；以 DNS 封鎖已知惡意網站（iVerify Secure DNS 已封鎖已知 d0wnp0ur 域名，域名本身未公開）。",
+        "detection": "iVerify 公布 d0wnp0ur 組件 SHA256（Safari exploit 編輯版 00831c857780ab35aa9b0a471d004c769579a843ca7ca41170d71b7a014b1f9b、loader 最新版 20ef67d997e583cd983631531f268b6d8319ed12cde3018c5180521cdf3fc448、檔案竊取頁最新版 79cc7666d3a6887ef9a9d4e55c746c3111ac2250b88bb24beb5665fb2fdc64f4）與行為 YARA 規則 iVerify_WebKit_CVE_2026_132519_Behavior；以 MDM 清查仍在 iOS／iPadOS 27.0 至 27.2.1 的設備，並在儲存的網頁內容中搜尋上述雜湊與規則；攻擊域名未公開（iVerify 以其 Secure DNS 封鎖並已通報 Apple）。"
+      },
+      "purl": null,
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2026-10-26",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-28",
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "apple-advisory-113897",
+          "upstream": "https://support.apple.com/en-us/149230",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "27.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "safari-webkit"
     },
     {
       "id": "CVE-2026-118383",

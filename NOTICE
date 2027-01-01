@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5272 entries, 5364 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5273 entries, 5365 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -5489,6 +5489,9 @@ CVE-2026-113805
 CVE-2026-113806
   sources/rapid7-advisory       license unknown
                                 https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx/
+CVE-2026-113897
+  sources/apple-advisory-113897  license unknown
+                                https://support.apple.com/en-us/149230
 CVE-2026-114202
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-114202
