@@ -1,0 +1,15 @@
+{
+  "id": "GHSA-6xp9-h779-vrww",
+  "published": "2027-01-01",
+  "summary": "Malicious code in cryptonia (npm)",
+  "description": "npm 包 cryptonia = 0.1.0 為惡意包：主入口 index.js 無條件以 child_process.spawn 啟動隨包附帶的 bin/setup.exe，模組一被 import 或 require 即觸發；包無匯出 API、README 為 0 位元組、描述為空，執行該未簽名原生二進位檔是其唯一行為，其功能（含網路活動）無法由出貨材料確定。",
+  "package": {
+    "ecosystem": "npm",
+    "name": "cryptonia",
+    "vulnerable_version_range": "= 0.1.0"
+  },
+  "references": [
+    "https://github.com/advisories/GHSA-6xp9-h779-vrww"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
