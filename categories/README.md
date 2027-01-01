@@ -1,6 +1,6 @@
 # Categories
-- [Web / CMS (1240)](web.md)
-- [AI / LLM (303)](ai.md)
+- [Web / CMS (1246)](web.md)
+- [AI / LLM (304)](ai.md)
 - [Network & Security (1232)](net.md)
 - [Runtime / Framework / Browser (1714)](runtime.md)
 - [Database (96)](db.md)

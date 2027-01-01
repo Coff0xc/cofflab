@@ -1,8 +1,8 @@
-# Web / CMS（1240）
+# Web / CMS（1246）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1240)
+### Web / CMS (1246)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1246,3 +1246,9 @@
 | [CVE-2027-26722](../entries/2027/020000/CVE-2027-26722) 📄 | Top 10 | 3.1 8.5 (Patchstack) | Top 10 4.8.1 之前 | 4.8.1 |
 | [CVE-2026-160013](../entries/2026/160000/CVE-2026-160013) 📄 | Contest Gallery | 3.1 9.9 (Patchstack) | Contest Gallery 35.0.3 之前 | 35.0.3 |
 | [CVE-2026-163905](../entries/2026/160000/CVE-2026-163905) 📄 | NocoBase | 3.1 9.8 (VulnCheck) | NocoBase 2.2.59 之前 | 2.2.59 |
+| [CVE-2026-163919](../entries/2026/160000/CVE-2026-163919) 📄 | jmal-cloud-server | 3.1 9.1 (VulnCheck) | jmal-cloud-server 2.16.11 之前 | 2.16.11 |
+| [CVE-2026-163922](../entries/2026/160000/CVE-2026-163922) 📄 | jmal-cloud-server | 3.1 8.8 (VulnCheck) | jmal-cloud-server 2.16.11 之前 | 2.16.11 |
+| [CVE-2026-163923](../entries/2026/160000/CVE-2026-163923) 📄 | jmal-cloud-server | 3.1 8.8 (VulnCheck) | jmal-cloud-server 2.16.11 之前 | 2.16.11 |
+| [CVE-2026-163935](../entries/2026/160000/CVE-2026-163935) 📄 | @cloudcmd/fileop | 3.1 8.8 (VulnCheck) | @cloudcmd/fileop 9.1.3 之前 | 9.1.3 |
+| [CVE-2027-1983](../entries/2027/000000/CVE-2027-1983) 📄 | Craft CMS | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | Craft CMS 5.0.0-beta.1 至 5.12.5 之前、6.0.0-beta.1 至 6.0.0-beta.3 之前 | 5.12.5／6.0.0-beta.3 |
+| [CVE-2027-26756](../entries/2027/020000/CVE-2027-26756) 📄 | Jellyfin-MonWUI-Plugin (JMSFusion) | 3.1 9.8 (VulnCheck) | Jellyfin-MonWUI-Plugin (JMSFusion) 3.7.0 及之前 | 無修復版 |

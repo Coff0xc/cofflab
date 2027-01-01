@@ -1,8 +1,8 @@
-# AI / LLM（303）
+# AI / LLM（304）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (303)
+### AI / LLM (304)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -309,3 +309,4 @@
 | [GHSA-9vvw-3pgf-57x2](../entries/ghsa/GHSA-9vvw-3pgf-57x2) 📄 | FrontMCP (frontmcp) | 3.1 8.8 (GHSA) | frontmcp 1.8.7 至 1.15.9、2.0.0-rc.1 至 2.0.0-rc.2 | 1.15.10／2.0.0-rc.3 |
 | [CVE-2026-163887](../entries/2026/160000/CVE-2026-163887) 📄 | huggingface_hub | 3.1 8.8 (VulnCheck) | huggingface_hub 1.9.0 至 1.29.0 之前 | 1.29.0 |
 | [CVE-2027-26739](../entries/2027/020000/CVE-2027-26739) 📄 | DeskDuet | 3.1 8.8 (VulnCheck) | DeskDuet 9.0.0 至 9.1.0 之前 | 9.1.0 |
+| [CVE-2027-26730](../entries/2027/020000/CVE-2027-26730) 📄 | Cozy-Nest | 3.1 9.8 (VulnCheck) | Cozy-Nest 2.4.4 及之前 | 無修復版 |
