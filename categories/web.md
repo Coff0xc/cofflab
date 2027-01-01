@@ -1,8 +1,8 @@
-# Web / CMS (1238)
+# Web / CMS (1239)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1238)
+### Web / CMS (1239)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1244,3 +1244,4 @@
 | [CVE-2026-159995](../entries/2026/150000/CVE-2026-159995) 📄 | Subscriptions for WooCommerce by Sublium | 3.1 8.8 (Patchstack) | Subscriptions for WooCommerce by Sublium 1.3.0 之前 | 1.3.0 |
 | [CVE-2026-159999](../entries/2026/150000/CVE-2026-159999) 📄 | KiviCare | 3.1 8.8 (Patchstack) | KiviCare 4.5.7 之前 | 4.5.7 |
 | [CVE-2027-26722](../entries/2027/020000/CVE-2027-26722) 📄 | Top 10 | 3.1 8.5 (Patchstack) | Top 10 4.8.1 之前 | 4.8.1 |
+| [CVE-2026-160013](../entries/2026/160000/CVE-2026-160013) 📄 | Contest Gallery | 3.1 9.9 (Patchstack) | Contest Gallery 35.0.3 之前 | 35.0.3 |

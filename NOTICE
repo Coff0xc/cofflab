@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5287 entries, 5379 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5288 entries, 5380 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9433,6 +9433,9 @@ CVE-2026-159995
 CVE-2026-159999
   sources/patchstack-advisory-159999  license unknown
                                 https://patchstack.com/database/wordpress/plugin/kivicare-clinic-management-system/vulnerability/wordpress-kivicare-plugin-4-5-7-cross-site-request-forgery-csrf-vulnerability-2
+CVE-2026-160013
+  sources/patchstack-advisory-160013  license unknown
+                                https://patchstack.com/database/wordpress/plugin/contest-gallery/vulnerability/wordpress-contest-gallery-plugin-35-0-3-remote-code-execution-rce-vulnerability
 CVE-2026-160019
   sources/patchstack-advisory-160019  license unknown
                                 https://patchstack.com/database/wordpress/plugin/woocommerce-pdf-invoices/vulnerability/wordpress-invoices-for-woocommerce-plugin-3-2-1-php-object-injection-vulnerability?_s_id=cve

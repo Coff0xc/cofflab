@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2027-01-01T13:41:21Z",
+  "generated": "2027-01-01T14:40:52Z",
   "kev_catalog_version": "2026.12.31",
-  "entries": 5287,
+  "entries": 5288,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1883,
@@ -133545,6 +133545,95 @@
       },
       "buildable": true,
       "env_ref": "top-10"
+    },
+    {
+      "id": "CVE-2026-160013",
+      "product": {
+        "en": "Contest Gallery",
+        "zh-TW": "Contest Gallery"
+      },
+      "score": "3.1 9.9 (Patchstack)",
+      "affected": "Contest Gallery 35.0.3 之前",
+      "fixed": "35.0.3",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/2026/160000/CVE-2026-160013",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2026-12-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-160013",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/contest-gallery/vulnerability/wordpress-contest-gallery-plugin-35-0-3-remote-code-execution-rce-vulnerability",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "35.0.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "contest-gallery"
     },
     {
       "id": "CVE-2026-40217",

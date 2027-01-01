@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2027-01-01T13:41:21Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2027-01-01T14:40:52Z</updated>
 <entry><title>CVE-2027-26722 Top 10</title><id>urn:cofflab:CVE-2027-26722</id><updated>2027-01-01T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2027-26722"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-163741 OpenGRC</title><id>urn:cofflab:CVE-2026-163741</id><updated>2027-01-01T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-163741"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-163740 Dolibarr ERP CRM</title><id>urn:cofflab:CVE-2026-163740</id><updated>2027-01-01T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-163740"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
+<entry><title>CVE-2026-160013 Contest Gallery</title><id>urn:cofflab:CVE-2026-160013</id><updated>2027-01-01T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160013"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-159999 KiviCare</title><id>urn:cofflab:CVE-2026-159999</id><updated>2027-01-01T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-159999"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-159995 Subscriptions for WooCommerce by Sublium</title><id>urn:cofflab:CVE-2026-159995</id><updated>2027-01-01T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-159995"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2027-21410 CyberPanel</title><id>urn:cofflab:CVE-2027-21410</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2027-21410"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2026-162005 pygeoapi</title><id>urn:cofflab:CVE-2026-162005</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162005"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162003 HentaiPark</title><id>urn:cofflab:CVE-2026-162003</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162003"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-162000 upload-server-1</title><id>urn:cofflab:CVE-2026-162000</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162000"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-161995 Taskosaur</title><id>urn:cofflab:CVE-2026-161995</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-161995"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 </feed>
