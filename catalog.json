@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2027-01-01T07:40:38Z",
+  "generated": "2027-01-01T11:41:28Z",
   "kev_catalog_version": "2026.12.31",
-  "entries": 5284,
+  "entries": 5286,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1883,
@@ -133278,6 +133278,184 @@
       },
       "buildable": true,
       "env_ref": "opengrc"
+    },
+    {
+      "id": "CVE-2026-159995",
+      "product": {
+        "en": "Subscriptions for WooCommerce by Sublium",
+        "zh-TW": "Subscriptions for WooCommerce by Sublium"
+      },
+      "score": "3.1 8.8 (Patchstack)",
+      "affected": "Subscriptions for WooCommerce by Sublium 1.3.0 之前",
+      "fixed": "1.3.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-352"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "csrf"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/2026/150000/CVE-2026-159995",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2027-01-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-159995",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/sublium-subscriptions-for-woocommerce/vulnerability/wordpress-subscriptions-for-woocommerce-by-sublium-plugin-1-3-0-cross-site-request-forgery-csrf-vulnerability",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.3.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "subscriptions-for-woocommerce-by-sublium"
+    },
+    {
+      "id": "CVE-2026-159999",
+      "product": {
+        "en": "KiviCare",
+        "zh-TW": "KiviCare"
+      },
+      "score": "3.1 8.8 (Patchstack)",
+      "affected": "KiviCare 4.5.7 之前",
+      "fixed": "4.5.7",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-352"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "csrf"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/2026/150000/CVE-2026-159999",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2027-01-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory-159999",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/kivicare-clinic-management-system/vulnerability/wordpress-kivicare-plugin-4-5-7-cross-site-request-forgery-csrf-vulnerability-2",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.5.7"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "kivicare"
     },
     {
       "id": "CVE-2026-40217",

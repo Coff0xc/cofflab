@@ -1,8 +1,8 @@
-# Web / CMS（1235）
+# Web / CMS（1237）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1235)
+### Web / CMS (1237)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1241,3 +1241,5 @@
 | [CVE-2026-163674](../entries/2026/160000/CVE-2026-163674) 📄 | eanygo SadernT | 3.1 8.8 (cyber.gov.il) | eanygo SadernT 4.2.27.25 | 通告未載明修復版 |
 | [CVE-2026-163740](../entries/2026/160000/CVE-2026-163740) 📄 | Dolibarr ERP CRM | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Dolibarr ERP CRM 8.0.0 至 24.0.4 | 通告未載明修復版（修復 commit 5d83bee、PR #44939） |
 | [CVE-2026-163741](../entries/2026/160000/CVE-2026-163741) 📄 | OpenGRC | 3.1 9.1 (VulnCheck); 4.0 9.3 (VulnCheck) | OpenGRC 1.1.0 之前 | 1.1.0 |
+| [CVE-2026-159995](../entries/2026/150000/CVE-2026-159995) 📄 | Subscriptions for WooCommerce by Sublium | 3.1 8.8 (Patchstack) | Subscriptions for WooCommerce by Sublium 1.3.0 之前 | 1.3.0 |
+| [CVE-2026-159999](../entries/2026/150000/CVE-2026-159999) 📄 | KiviCare | 3.1 8.8 (Patchstack) | KiviCare 4.5.7 之前 | 4.5.7 |
