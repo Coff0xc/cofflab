@@ -1,0 +1,19 @@
+# GHSA-2jcw-6jv3-39qf — 惡意包 chatly-sdk (npm)
+
+| 項 | 值 |
+| --- | --- |
+| 產品 | chatly-sdk (npm) |
+| CWE | CWE-506 |
+| 影響版本 | chatly-sdk = 3.1.0 |
+| 修復版本 | 無修復版 |
+| CVSS | unknown |
+
+惡意包條目，無 CVE 編號、無 CVSS 分數，依惡意包先例入庫，PoC 程式碼不收。GHSA 通告（type=malware、published 2027-01-01T04:26:45Z）：npm 包 chatly-sdk = 3.1.0 為惡意包，通告載明裝有或運行此包的電腦應視為完全受陷、所有密鑰應在另一台電腦上立即輪換，移除包不保證清除其植入的全部惡意軟體。通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2027-01-01：通告快照核對吻合（type=malware、CWE-506、chatly-sdk = 3.1.0、無修復版），判 Partial；惡意包未執行。
+
+## 來源
+
+| 目錄 | 上游 | 許可證 | 成色 |
+| --- | --- | --- | --- |
+| [sources/ghsa-advisory](sources/ghsa-advisory) | [https://github.com/advisories/GHSA-2jcw-6jv3-39qf](https://github.com/advisories/GHSA-2jcw-6jv3-39qf) | unknown | exploit-unverified |
+
+字段以 [meta.yaml](meta.yaml) 為準。
