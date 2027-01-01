@@ -1,0 +1,12 @@
+{
+  "id": "GHSA-9vvw-3pgf-57x2",
+  "published": "2026-12-31",
+  "description": "frontmcp versions 1.8.7 through 1.15.9 and 2.0.0-rc.1 through 2.0.0-rc.2 allow a malicious package installed via frontmcp install to execute arbitrary code during installation by including a yarn.lock, .npm-extension.cjs, or .npm-extension.mjs file in its bundle.",
+  "cwe": [
+    "CWE-829"
+  ],
+  "references": [
+    "https://github.com/agentfront/frontmcp/security/advisories/GHSA-9vvw-3pgf-57x2"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; PoC code not included."
+}
