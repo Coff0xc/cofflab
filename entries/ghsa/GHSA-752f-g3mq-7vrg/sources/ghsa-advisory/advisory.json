@@ -1,0 +1,13 @@
+{
+  "id": "GHSA-752f-g3mq-7vrg",
+  "published": "2027-01-01",
+  "description": "Malicious code in vite-plugin-asset-stamp (npm): the bundled native .node addon loaded by lib/cache.js is a dropper that downloads an archive from a hardcoded HTTPS endpoint on port 8443.",
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-752f-g3mq-7vrg",
+    "https://github.com/ossf/malicious-packages/blob/339698851b54adb9e04be6ab9f66eea55c4de4c8/osv/malicious/npm/vite-plugin-asset-stamp/MAL-2027-2.json"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; PoC code not included."
+}
