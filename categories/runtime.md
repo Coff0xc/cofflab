@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1708)
+# Runtime / Framework / Browser (1711)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1708)
+### Runtime / Framework / Browser (1711)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1714,3 +1714,6 @@
 | [CVE-2026-163680](../entries/2026/160000/CVE-2026-163680) 📄 | Blood | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Blood 0.0.27 之前 | 0.0.27 |
 | [CVE-2026-163700](../entries/2026/160000/CVE-2026-163700) 📄 | LabyMod 4 | 3.1 8.8 (VulnCheck); 4.0 8.6 (VulnCheck) | LabyMod 4 4.0.0 至 4.4.12 之前（Windows） | 4.4.12 |
 | [CVE-2026-113897](../entries/2026/110000/CVE-2026-113897) 🔥 📄 | Safari / WebKit | 3.1 10.0 (NVD) | Safari／iOS／iPadOS／macOS Golden Gate／visionOS 27.2 之前 | Safari 27.2／iOS 27.2／iPadOS 27.2／macOS Golden Gate 27.2／visionOS 27.2（iVerify 建議升至 27.3.1 或更新） |
+| [GHSA-4v6v-5m99-57gj](../entries/ghsa/GHSA-4v6v-5m99-57gj) 🦠 📄 | nb-micromamba-kernels (PyPI) | unknown | nb-micromamba-kernels = 99.0.0 | 無修復版 |
+| [GHSA-752f-g3mq-7vrg](../entries/ghsa/GHSA-752f-g3mq-7vrg) 🦠 📄 | vite-plugin-asset-stamp (npm) | unknown | vite-plugin-asset-stamp = 1.0.0, = 1.0.1 | 無修復版 |
+| [GHSA-9r7x-wxr2-3pch](../entries/ghsa/GHSA-9r7x-wxr2-3pch) 🦠 📄 | ssrce-pkgpub-probe-cec9d9 (npm) | unknown | ssrce-pkgpub-probe-cec9d9 = 1.1.15 | 無修復版 |

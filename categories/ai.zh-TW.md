@@ -1,8 +1,8 @@
-# AI / LLM（300）
+# AI / LLM（301）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (300)
+### AI / LLM (301)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -306,3 +306,4 @@
 | [CVE-2026-163684](../entries/2026/160000/CVE-2026-163684) 📄 | AgentBox | 3.1 8.8 (VulnCheck); 4.0 9.3 (VulnCheck) | AgentBox 0.39.0 之前 | 0.39.0 |
 | [CVE-2026-163694](../entries/2026/160000/CVE-2026-163694) 📄 | Kilo CLI | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Kilo CLI 7.4.1 之前 | 7.4.1 |
 | [CVE-2026-163733](../entries/2026/160000/CVE-2026-163733) 📄 | burn-ndarray | 3.1 8.8 (GHSA) | burn-ndarray 0.22.0-pre.3 之前（Rust，Burn 深度學習框架） | 0.22.0-pre.3 |
+| [GHSA-9vvw-3pgf-57x2](../entries/ghsa/GHSA-9vvw-3pgf-57x2) 📄 | FrontMCP (frontmcp) | 3.1 8.8 (GHSA) | frontmcp 1.8.7 至 1.15.9、2.0.0-rc.1 至 2.0.0-rc.2 | 1.15.10／2.0.0-rc.3 |
