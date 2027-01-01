@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2027-01-01T03:43:33Z",
+  "generated": "2027-01-01T04:41:39Z",
   "kev_catalog_version": "2026.12.31",
-  "entries": 5280,
+  "entries": 5282,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1883,
@@ -471726,6 +471726,160 @@
       },
       "buildable": true,
       "env_ref": "ssrce-pkgpub-probe-cec9d9-npm"
+    },
+    {
+      "id": "GHSA-2jcw-6jv3-39qf",
+      "product": {
+        "en": "chatly-sdk (npm)",
+        "zh-TW": "chatly-sdk (npm)"
+      },
+      "score": "unknown",
+      "affected": "chatly-sdk = 3.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/ghsa/GHSA-2jcw-6jv3-39qf",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/chatly-sdk"
+      ],
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2027-01-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-2jcw-6jv3-39qf",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.1.0"
+            },
+            {
+              "last_affected": "3.1.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chatly-sdk-npm"
+    },
+    {
+      "id": "GHSA-h7f5-hmcx-h4rr",
+      "product": {
+        "en": "@kestiro/cli-linux-arm64 (npm)",
+        "zh-TW": "@kestiro/cli-linux-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@kestiro/cli-linux-arm64 = 0.1.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/ghsa/GHSA-h7f5-hmcx-h4rr",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40kestiro/cli-linux-arm64"
+      ],
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2027-01-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-h7f5-hmcx-h4rr",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.1.1"
+            },
+            {
+              "last_affected": "0.1.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "kestiro-cli-linux-arm64-npm"
     },
     {
       "id": "CVE-2026-118383",

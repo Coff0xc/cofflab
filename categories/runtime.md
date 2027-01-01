@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1711)
+# Runtime / Framework / Browser (1713)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1711)
+### Runtime / Framework / Browser (1713)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1717,3 +1717,5 @@
 | [GHSA-4v6v-5m99-57gj](../entries/ghsa/GHSA-4v6v-5m99-57gj) 🦠 📄 | nb-micromamba-kernels (PyPI) | unknown | nb-micromamba-kernels = 99.0.0 | 無修復版 |
 | [GHSA-752f-g3mq-7vrg](../entries/ghsa/GHSA-752f-g3mq-7vrg) 🦠 📄 | vite-plugin-asset-stamp (npm) | unknown | vite-plugin-asset-stamp = 1.0.0, = 1.0.1 | 無修復版 |
 | [GHSA-9r7x-wxr2-3pch](../entries/ghsa/GHSA-9r7x-wxr2-3pch) 🦠 📄 | ssrce-pkgpub-probe-cec9d9 (npm) | unknown | ssrce-pkgpub-probe-cec9d9 = 1.1.15 | 無修復版 |
+| [GHSA-2jcw-6jv3-39qf](../entries/ghsa/GHSA-2jcw-6jv3-39qf) 🦠 📄 | chatly-sdk (npm) | unknown | chatly-sdk = 3.1.0 | 無修復版 |
+| [GHSA-h7f5-hmcx-h4rr](../entries/ghsa/GHSA-h7f5-hmcx-h4rr) 🦠 📄 | @kestiro/cli-linux-arm64 (npm) | unknown | @kestiro/cli-linux-arm64 = 0.1.1 | 無修復版 |
