@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-31T23:41:23Z",
+  "generated": "2027-01-01T00:42:32Z",
   "kev_catalog_version": "2026.12.31",
-  "entries": 5270,
+  "entries": 5272,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1883,
@@ -163100,6 +163100,94 @@
       "env_ref": "kilo-cli"
     },
     {
+      "id": "CVE-2026-163733",
+      "product": {
+        "en": "burn-ndarray",
+        "zh-TW": "burn-ndarray"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "burn-ndarray 0.22.0-pre.3 之前（Rust，Burn 深度學習框架）",
+      "fixed": "0.22.0-pre.3",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/2026/160000/CVE-2026-163733",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2027-01-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-163733",
+          "upstream": "https://github.com/advisories/GHSA-p6w9-p3qg-f8fm",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.22.0-pre.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "burn-ndarray"
+    },
+    {
       "id": "CVE-2026-95645",
       "product": {
         "en": "ManageEngine DDI Central",
@@ -307880,6 +307968,94 @@
       ],
       "priority": "P2",
       "rationale": "CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-163725",
+      "product": {
+        "en": "uFTP",
+        "zh-TW": "uFTP"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "uFTP 4.2.0 之前",
+      "fixed": "4.2.0",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-121"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/2026/160000/CVE-2026-163725",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2027-01-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-163725",
+          "upstream": "https://github.com/advisories/GHSA-5phv-xj2r-8rpr",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.2.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

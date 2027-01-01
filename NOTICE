@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-31): 5270 entries, 5362 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5272 entries, 5364 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -10585,6 +10585,12 @@ CVE-2026-163694
 CVE-2026-163700
   sources/vulncheck-advisory-163700  license unknown
                                 https://www.vulncheck.com/advisories/labymod-4-4.0.0-before-4.4.12-rce-via-interactionmenupacket-open-browser-url
+CVE-2026-163725
+  sources/ghsa-advisory-163725  license unknown
+                                https://github.com/advisories/GHSA-5phv-xj2r-8rpr
+CVE-2026-163733
+  sources/ghsa-advisory-163733  license unknown
+                                https://github.com/advisories/GHSA-p6w9-p3qg-f8fm
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

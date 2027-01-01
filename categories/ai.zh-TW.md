@@ -1,8 +1,8 @@
-# AI / LLM（299）
+# AI / LLM（300）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (299)
+### AI / LLM (300)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -305,3 +305,4 @@
 | [CVE-2026-163645](../entries/2026/160000/CVE-2026-163645) 📄 | Opik TypeScript SDK | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Opik TypeScript SDK 2.2.123 至 2.5.13 之前 | 2.5.13 |
 | [CVE-2026-163684](../entries/2026/160000/CVE-2026-163684) 📄 | AgentBox | 3.1 8.8 (VulnCheck); 4.0 9.3 (VulnCheck) | AgentBox 0.39.0 之前 | 0.39.0 |
 | [CVE-2026-163694](../entries/2026/160000/CVE-2026-163694) 📄 | Kilo CLI | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Kilo CLI 7.4.1 之前 | 7.4.1 |
+| [CVE-2026-163733](../entries/2026/160000/CVE-2026-163733) 📄 | burn-ndarray | 3.1 8.8 (GHSA) | burn-ndarray 0.22.0-pre.3 之前（Rust，Burn 深度學習框架） | 0.22.0-pre.3 |

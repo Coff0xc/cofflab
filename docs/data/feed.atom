@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab latest entries</title><id>urn:cofflab:feed:cofflab latest entries</id><updated>2026-12-31T23:41:23Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab latest entries</title><id>urn:cofflab:feed:cofflab latest entries</id><updated>2027-01-01T00:42:32Z</updated>
+<entry><title>CVE-2026-163733 burn-ndarray</title><id>urn:cofflab:CVE-2026-163733</id><updated>2027-01-01T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-163733"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2026-163725 uFTP</title><id>urn:cofflab:CVE-2026-163725</id><updated>2027-01-01T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-163725"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-xg47-5m9c-w7m2 metamask-wallet-mcp (PyPI)</title><id>urn:cofflab:GHSA-xg47-5m9c-w7m2</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-xg47-5m9c-w7m2"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-xcw4-7xwj-xq3f machine-learning-safe-json (PyPI)</title><id>urn:cofflab:GHSA-xcw4-7xwj-xq3f</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-xcw4-7xwj-xq3f"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-x42f-7gwh-f257 usdt-invoice-no-kyc (npm)</title><id>urn:cofflab:GHSA-x42f-7gwh-f257</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-x42f-7gwh-f257"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -98,6 +100,4 @@
 <entry><title>CVE-2026-128809 ICP DAS U-7526M</title><id>urn:cofflab:CVE-2026-128809</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-128809"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-128808 ICP DAS U-7526M</title><id>urn:cofflab:CVE-2026-128808</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-128808"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-128807 ICP DAS U-7526M</title><id>urn:cofflab:CVE-2026-128807</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-128807"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-128806 ICP DAS U-7526M</title><id>urn:cofflab:CVE-2026-128806</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-128806"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-128805 ICP DAS U-7526M</title><id>urn:cofflab:CVE-2026-128805</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-128805"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 </feed>

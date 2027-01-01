@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-31T22:43:36Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2027-01-01T00:42:32Z</updated>
+<entry><title>CVE-2026-163733 burn-ndarray</title><id>urn:cofflab:CVE-2026-163733</id><updated>2027-01-01T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-163733"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-xg47-5m9c-w7m2 metamask-wallet-mcp (PyPI)</title><id>urn:cofflab:GHSA-xg47-5m9c-w7m2</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-xg47-5m9c-w7m2"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-vrcv-w96g-8f64 wallet-tools-mcp (PyPI)</title><id>urn:cofflab:GHSA-vrcv-w96g-8f64</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-vrcv-w96g-8f64"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-vcjx-q9f5-xw4v trustwallet-mcp (PyPI)</title><id>urn:cofflab:GHSA-vcjx-q9f5-xw4v</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-vcjx-q9f5-xw4v"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2026-103484 pgvector</title><id>urn:cofflab:CVE-2026-103484</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-103484"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2025-64513 Milvus</title><id>urn:cofflab:CVE-2025-64513</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-64513"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-100580 OpenClaw</title><id>urn:cofflab:CVE-2026-100580</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-100580"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
-<entry><title>GHSA-jhmh-wq24-gp3p eve (npm)</title><id>urn:cofflab:GHSA-jhmh-wq24-gp3p</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-jhmh-wq24-gp3p"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 </feed>
