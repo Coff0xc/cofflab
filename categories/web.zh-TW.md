@@ -1,8 +1,8 @@
-# Web / CMS（1239）
+# Web / CMS（1240）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1239)
+### Web / CMS (1240)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1245,3 +1245,4 @@
 | [CVE-2026-159999](../entries/2026/150000/CVE-2026-159999) 📄 | KiviCare | 3.1 8.8 (Patchstack) | KiviCare 4.5.7 之前 | 4.5.7 |
 | [CVE-2027-26722](../entries/2027/020000/CVE-2027-26722) 📄 | Top 10 | 3.1 8.5 (Patchstack) | Top 10 4.8.1 之前 | 4.8.1 |
 | [CVE-2026-160013](../entries/2026/160000/CVE-2026-160013) 📄 | Contest Gallery | 3.1 9.9 (Patchstack) | Contest Gallery 35.0.3 之前 | 35.0.3 |
+| [CVE-2026-163905](../entries/2026/160000/CVE-2026-163905) 📄 | NocoBase | 3.1 9.8 (VulnCheck) | NocoBase 2.2.59 之前 | 2.2.59 |

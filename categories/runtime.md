@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1713)
+# Runtime / Framework / Browser (1714)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1713)
+### Runtime / Framework / Browser (1714)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1719,3 +1719,4 @@
 | [GHSA-9r7x-wxr2-3pch](../entries/ghsa/GHSA-9r7x-wxr2-3pch) 🦠 📄 | ssrce-pkgpub-probe-cec9d9 (npm) | unknown | ssrce-pkgpub-probe-cec9d9 = 1.1.15 | 無修復版 |
 | [GHSA-2jcw-6jv3-39qf](../entries/ghsa/GHSA-2jcw-6jv3-39qf) 🦠 📄 | chatly-sdk (npm) | unknown | chatly-sdk = 3.1.0 | 無修復版 |
 | [GHSA-h7f5-hmcx-h4rr](../entries/ghsa/GHSA-h7f5-hmcx-h4rr) 🦠 📄 | @kestiro/cli-linux-arm64 (npm) | unknown | @kestiro/cli-linux-arm64 = 0.1.1 | 無修復版 |
+| [CVE-2026-163888](../entries/2026/160000/CVE-2026-163888) 📄 | calibre | 3.1 8.8 (VulnCheck) | calibre 9.22.0 之前 | 9.22.0 |

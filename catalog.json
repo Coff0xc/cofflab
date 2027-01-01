@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2027-01-01T14:40:52Z",
+  "generated": "2027-01-01T15:42:17Z",
   "kev_catalog_version": "2026.12.31",
-  "entries": 5288,
+  "entries": 5292,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1883,
@@ -133636,6 +133636,95 @@
       "env_ref": "contest-gallery"
     },
     {
+      "id": "CVE-2026-163905",
+      "product": {
+        "en": "NocoBase",
+        "zh-TW": "NocoBase"
+      },
+      "score": "3.1 9.8 (VulnCheck)",
+      "affected": "NocoBase 2.2.59 之前",
+      "fixed": "2.2.59",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/2026/160000/CVE-2026-163905",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2027-01-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-163905",
+          "upstream": "https://www.vulncheck.com/advisories/CVE-2026-163905",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.2.59"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "nocobase"
+    },
+    {
       "id": "CVE-2026-40217",
       "product": {
         "en": "BerriAI LiteLLM",
@@ -163843,6 +163932,183 @@
       },
       "buildable": true,
       "env_ref": "frontmcp-frontmcp"
+    },
+    {
+      "id": "CVE-2026-163887",
+      "product": {
+        "en": "huggingface_hub",
+        "zh-TW": "huggingface_hub"
+      },
+      "score": "3.1 8.8 (VulnCheck)",
+      "affected": "huggingface_hub 1.9.0 至 1.29.0 之前",
+      "fixed": "1.29.0",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "deserialization"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/2026/160000/CVE-2026-163887",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2027-01-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-163887",
+          "upstream": "https://www.vulncheck.com/advisories/CVE-2026-163887",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.9.0"
+            },
+            {
+              "fixed": "1.29.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "huggingface-hub"
+    },
+    {
+      "id": "CVE-2027-26739",
+      "product": {
+        "en": "DeskDuet",
+        "zh-TW": "DeskDuet"
+      },
+      "score": "3.1 8.8 (VulnCheck)",
+      "affected": "DeskDuet 9.0.0 至 9.1.0 之前",
+      "fixed": "9.1.0",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-288"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/2027/020000/CVE-2027-26739",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2027-01-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-26739",
+          "upstream": "https://www.vulncheck.com/advisories/CVE-2027-26739",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.0"
+            },
+            {
+              "fixed": "9.1.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "deskduet"
     },
     {
       "id": "CVE-2026-95645",
@@ -472412,6 +472678,94 @@
       },
       "buildable": true,
       "env_ref": "kestiro-cli-linux-arm64-npm"
+    },
+    {
+      "id": "CVE-2026-163888",
+      "product": {
+        "en": "calibre",
+        "zh-TW": "calibre"
+      },
+      "score": "3.1 8.8 (VulnCheck)",
+      "affected": "calibre 9.22.0 之前",
+      "fixed": "9.22.0",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-184"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2027-01-01",
+      "path": "entries/2026/160000/CVE-2026-163888",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2027-01-01",
+      "timeline": {
+        "disclosed": "2027-01-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-01"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-163888",
+          "upstream": "https://www.vulncheck.com/advisories/CVE-2026-163888",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.22.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "calibre"
     },
     {
       "id": "CVE-2026-118383",

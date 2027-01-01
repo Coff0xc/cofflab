@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2027-01-01T03:43:33Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2027-01-01T15:42:17Z</updated>
 <entry><title>GHSA-9vvw-3pgf-57x2 FrontMCP (frontmcp)</title><id>urn:cofflab:GHSA-9vvw-3pgf-57x2</id><updated>2027-01-01T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-9vvw-3pgf-57x2"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2027-26739 DeskDuet</title><id>urn:cofflab:CVE-2027-26739</id><updated>2027-01-01T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2027-26739"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2026-163887 huggingface_hub</title><id>urn:cofflab:CVE-2026-163887</id><updated>2027-01-01T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-163887"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-163733 burn-ndarray</title><id>urn:cofflab:CVE-2026-163733</id><updated>2027-01-01T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-163733"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-xg47-5m9c-w7m2 metamask-wallet-mcp (PyPI)</title><id>urn:cofflab:GHSA-xg47-5m9c-w7m2</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-xg47-5m9c-w7m2"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-vrcv-w96g-8f64 wallet-tools-mcp (PyPI)</title><id>urn:cofflab:GHSA-vrcv-w96g-8f64</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-vrcv-w96g-8f64"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -98,6 +100,4 @@
 <entry><title>CVE-2026-156859 nanobot</title><id>urn:cofflab:CVE-2026-156859</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-156859"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-156489 Logfire</title><id>urn:cofflab:CVE-2026-156489</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-156489"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-142487 Joinly</title><id>urn:cofflab:CVE-2026-142487</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-142487"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-103484 pgvector</title><id>urn:cofflab:CVE-2026-103484</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-103484"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
-<entry><title>CVE-2025-64513 Milvus</title><id>urn:cofflab:CVE-2025-64513</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-64513"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 </feed>

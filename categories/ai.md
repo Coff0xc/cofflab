@@ -1,8 +1,8 @@
-# AI / LLM (301)
+# AI / LLM (303)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### AI / LLM (301)
+### AI / LLM (303)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -307,3 +307,5 @@
 | [CVE-2026-163694](../entries/2026/160000/CVE-2026-163694) 📄 | Kilo CLI | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Kilo CLI 7.4.1 之前 | 7.4.1 |
 | [CVE-2026-163733](../entries/2026/160000/CVE-2026-163733) 📄 | burn-ndarray | 3.1 8.8 (GHSA) | burn-ndarray 0.22.0-pre.3 之前（Rust，Burn 深度學習框架） | 0.22.0-pre.3 |
 | [GHSA-9vvw-3pgf-57x2](../entries/ghsa/GHSA-9vvw-3pgf-57x2) 📄 | FrontMCP (frontmcp) | 3.1 8.8 (GHSA) | frontmcp 1.8.7 至 1.15.9、2.0.0-rc.1 至 2.0.0-rc.2 | 1.15.10／2.0.0-rc.3 |
+| [CVE-2026-163887](../entries/2026/160000/CVE-2026-163887) 📄 | huggingface_hub | 3.1 8.8 (VulnCheck) | huggingface_hub 1.9.0 至 1.29.0 之前 | 1.29.0 |
+| [CVE-2027-26739](../entries/2027/020000/CVE-2027-26739) 📄 | DeskDuet | 3.1 8.8 (VulnCheck) | DeskDuet 9.0.0 至 9.1.0 之前 | 9.1.0 |
