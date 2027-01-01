@@ -1,0 +1,13 @@
+{
+  "id": "GHSA-4v6v-5m99-57gj",
+  "published": "2027-01-01",
+  "description": "Malicious code in nb-micromamba-kernels (PyPI): on a default pip install of the sdist, setup.py invokes an exfiltration routine before setup(), collecting host identifiers and environment variables, querying the GCP metadata server for service-account OAuth tokens, and POSTing them to a hardcoded collector.",
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-4v6v-5m99-57gj",
+    "https://github.com/ossf/malicious-packages/blob/339698851b54adb9e04be6ab9f66eea55c4de4c8/osv/malicious/pypi/nb-micromamba-kernels/MAL-2027-3.json"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; PoC code not included."
+}
