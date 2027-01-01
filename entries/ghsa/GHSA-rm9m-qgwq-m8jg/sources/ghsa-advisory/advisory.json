@@ -1,0 +1,15 @@
+{
+  "id": "GHSA-rm9m-qgwq-m8jg",
+  "published": "2027-01-01",
+  "summary": "Malicious code in cryptonia (PyPI)",
+  "description": "PyPI 包 cryptonia = 0.0.1 為惡意包：cryptonia/__init__.py 在模組頂層呼叫 main()，每次 import 即以 subprocess.Popen 啟動隨包附帶的 cryptonia/bin/setup.exe（與文件字串「僅在明確要求時執行」的說法矛盾）；該未簽名 Go PE 連結 Telegram Bot API、joho/godotenv 與瀏覽器 cookie 欄位，形狀與收割主機密鑰並經 Telegram bot 外傳一致，通告另載其建立持久化並輪詢命令。",
+  "package": {
+    "ecosystem": "pip",
+    "name": "cryptonia",
+    "vulnerable_version_range": "= 0.0.1"
+  },
+  "references": [
+    "https://github.com/advisories/GHSA-rm9m-qgwq-m8jg"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
