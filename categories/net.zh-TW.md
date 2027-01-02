@@ -1,8 +1,8 @@
-# 網路與安全（1248）
+# 網路與安全（1249）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1248)
+### 網路與安全 (1249)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1254,3 +1254,4 @@
 | [CVE-2026-164079](../entries/2026/160000/CVE-2026-164079) 📄 | MailEnable | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | MailEnable before 10.63 (SMTP inbound scripting enabled, double-byte code page such as CP932) | 10.63 |
 | [CVE-2026-163837](../entries/2026/160000/CVE-2026-163837) 📄 | Linksys E9450-SG | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | Linksys E9450-SG 1.2.00.052 | 無修復版公開資料 |
 | [CVE-2026-163842](../entries/2026/160000/CVE-2026-163842) 📄 | Linksys LN1400 / MBE7000 / MX6200 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | Linksys LN1400, MBE7000 and MX6200 1.0.14.216607/1.0.14.216698/1.0.14.216738 | 無修復版公開資料 |
+| [CVE-2026-113346](../entries/2026/110000/CVE-2026-113346) 📄 | NEC UNIVERGE SV9100 UC Suite | 4.0 9.3 (NEC) | NEC UNIVERGE SV9100 UC Suite Contact Center and InControl installed using UC Services v7.7.3 and earlier | UC Services v7.7.4 |

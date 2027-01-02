@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2027-01-02T17:48:21Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2027-01-02T19:45:22Z</updated>
+<entry><title>CVE-2027-26920 LacusCore</title><id>urn:cofflab:CVE-2027-26920</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2027-26920"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-164080 ASGI WebDAV</title><id>urn:cofflab:CVE-2026-164080</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-164080"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-164072 AList</title><id>urn:cofflab:CVE-2026-164072</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-164072"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-164057 OBiBa Opal</title><id>urn:cofflab:CVE-2026-164057</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-164057"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2026-157155 Update URLs (WordPress plugin)</title><id>urn:cofflab:CVE-2026-157155</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-157155"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-157129 Gutenverse (WordPress plugin)</title><id>urn:cofflab:CVE-2026-157129</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-157129"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-156475 Apache Answer</title><id>urn:cofflab:CVE-2026-156475</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-156475"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-152376 Form Enhancer (WordPress plugin)</title><id>urn:cofflab:CVE-2026-152376</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-152376"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 </feed>

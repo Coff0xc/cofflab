@@ -1,8 +1,8 @@
-# Web / CMS (1257)
+# Web / CMS (1258)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1257)
+### Web / CMS (1258)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1263,3 +1263,4 @@
 | [CVE-2026-164057](../entries/2026/160000/CVE-2026-164057) 📄 | OBiBa Opal | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | OBiBa Opal 2.6.0 before 6.3.3 | 6.3.3 |
 | [CVE-2026-164072](../entries/2026/160000/CVE-2026-164072) 📄 | AList | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | AList 3.29.0 through 3.71.0 | 無修復版公開資料 |
 | [CVE-2026-164080](../entries/2026/160000/CVE-2026-164080) 📄 | ASGI WebDAV | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | ASGI WebDAV before 2.4.1 on Windows | 2.4.1 |
+| [CVE-2027-26920](../entries/2027/020000/CVE-2027-26920) 📄 | LacusCore | 4.0 8.7 (CVE record) | LacusCore before 1.28.11 | 1.28.11 |

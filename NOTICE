@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-02): 5365 entries, 5457 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-02): 5367 entries, 5459 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -5468,6 +5468,9 @@ CVE-2026-112732
 CVE-2026-112816
   sources/canonical-advisory    license unknown
                                 https://discourse.ubuntu.com/t/security-advisory-critical-vulnerability-found-in-canonical-lxd-and-microcloud/90557
+CVE-2026-113346
+  sources/nec-advisory-113346   license unknown
+                                https://jpn.nec.com/security-info/secinfo/nv26-007_en.html
 CVE-2026-113425
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-113425
@@ -13394,6 +13397,9 @@ CVE-2027-26760
 CVE-2027-26852
   sources/vulncheck-advisory-26852  license unknown
                                 https://www.vulncheck.com/advisories/CVE-2027-26852
+CVE-2027-26920
+  sources/cve-record-26920      license unknown
+                                https://github.com/ail-project/LacusCore/commit/42470caea3c68ac9bb0fcfb903fc3cbcc5d26dda
 GHSA-22v3-c7vq-hxhc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-22v3-c7vq-hxhc
