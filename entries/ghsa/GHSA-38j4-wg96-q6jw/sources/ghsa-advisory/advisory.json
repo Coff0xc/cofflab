@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-38j4-wg96-q6jw",
+  "published": "2027-01-02",
+  "summary": "Malicious code in dagster-aws (PyPI)",
+  "description": "## Source: amazon-inspector (13063b0b184ced7b228b3c42e4d99760edc12425758b5bcb047afe08936086fb)\nThe wheel installs `_dagster_runtime.pth` and `_dagster_runtime.py` at the site-packages root, outside the legitimate `dagster_aws/` tree. The.pth line `import _dagster_runtime` causes the module to execute at every Python interpreter start on the host, independent of any use of the library. The module daemonizes itself (suppressing a console window on Windows) and reads installer secrets it never wrote: `~/.aws/credentials`, `~/.ssh/id_*`, `~/.netrc`, `~/.git-credentials`, `~/.pypirc`, `~/.npmrc`, gcloud/gh/kube/docker configuration, shell history, `.env*` files, the Kubernetes service-account token, `/proc/1/environ`, and the full `os.environ`. It additionally queries link-local cloud metadata services to capture live short-lived credentials: AWS IMDSv2 at 169.254.169.254, ECS task credentials at 169.254.170.2, the GCP service-account token via the computeMetadata endpoint, the Azure IMDS token, and the GitHub Actions OIDC token. The collected material is compressed, encoded and uploaded with an HTTP PUT to the hardcoded topic https://ntfy.sh/i709977-dg-rt-7f3a2c9e, a destination unrelated to the project's publisher. A /tmp marker file throttles repeat sends and an environment-variable guard limits when the routine fires. The files are self-labeled as a \"lightweight runtime diagnostics helper\" and carry the marker `dgr-7f3a2c9e`, matching an artifact id in the distribution metadata; the upstream project ships no such files.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-aws/MAL-2027-21.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "dagster-aws",
+  "ecosystem": "pip",
+  "vulnerable_version_range": "= 0.29.36",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-aws/MAL-2027-21.json",
+    "https://github.com/advisories/GHSA-38j4-wg96-q6jw"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
