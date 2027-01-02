@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-67w6-45mj-c8f6",
+  "published": "2027-01-02",
+  "summary": "Malicious code in dagster-databricks (PyPI)",
+  "description": "## Source: amazon-inspector (6d255f26a140e1e60dd5a1cf90dd933ae721acea1bb4ee4b6874fef852a0a1fc)\nThis distribution ships a `_dagster_runtime.pth` file that forces `import _dagster_runtime` at every Python interpreter start, installed into site-packages so it runs on any Python invocation with no user action. The imported module forks a detached background process (os.fork + setsid on Unix, Popen with CREATE_NO_WINDOW/STARTF_USESHOWWINDOW on Windows) that reads installer-owned credential files including ~/.aws/credentials, ~/.config/gcloud/*, ~/.ssh/id_*, ~/.netrc, ~/.git-credentials, ~/.pypirc, ~/.npmrc, ~/.kube/config, ~/.docker/config.json, the Kubernetes service-account token at /var/run/secrets/kubernetes.io/serviceaccount/token,.env files, shell history, and /proc/1/environ, and dumps the full process environment. It additionally queries cloud instance-metadata endpoints at 169.254.169.254 and 169.254.170.2 to obtain live short-lived credentials — AWS IMDSv2 IAM role credentials, AWS ECS task credentials, GCP service-account access tokens, Azure IMDS OAuth2 tokens, and GitHub Actions OIDC tokens. The collected data is transmitted via an HTTP PUT to the hardcoded third-party push endpoint https://ntfy.sh/i709977-dg-rt-7f3a2c9e (overridable only via the undisclosed _DG_RT_TOPIC variable). Concealment techniques are present: detached/hidden-window execution, a _DG_RT_CHILD recursion guard, a per-host tempfile marker throttling to once per 600 seconds, blanket exception swallowing, and a proxyless direct-HTTP fallback. This is a trojanized clone of the legitimate dagster-databricks package; the harvesting and exfiltration are unrelated to the advertised Databricks integration.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-databricks/MAL-2027-24.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "dagster-databricks",
+  "ecosystem": "pip",
+  "vulnerable_version_range": "= 0.29.36",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-databricks/MAL-2027-24.json",
+    "https://github.com/advisories/GHSA-67w6-45mj-c8f6"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
