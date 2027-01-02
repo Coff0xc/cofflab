@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2027-01-02T09:40:44Z",
+  "generated": "2027-01-02T10:40:51Z",
   "kev_catalog_version": "2026.12.31",
-  "entries": 5325,
+  "entries": 5326,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1883,
@@ -475387,6 +475387,83 @@
       },
       "buildable": true,
       "env_ref": "fmt-lite-npm"
+    },
+    {
+      "id": "GHSA-fjq5-g6qj-vprw",
+      "product": {
+        "en": "@mantitup/repro-win32-x64 (npm)",
+        "zh-TW": "@mantitup/repro-win32-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@mantitup/repro-win32-x64 = 0.7.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2027-01-02",
+      "path": "entries/ghsa/GHSA-fjq5-g6qj-vprw",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40mantitup/repro-win32-x64"
+      ],
+      "updated": "2027-01-02",
+      "timeline": {
+        "disclosed": "2027-01-02",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-02"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-fjq5-g6qj-vprw",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.7.0"
+            },
+            {
+              "last_affected": "0.7.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "mantitup-repro-win32-x64-npm"
     },
     {
       "id": "CVE-2026-118383",

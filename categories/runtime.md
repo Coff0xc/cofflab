@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1723)
+# Runtime / Framework / Browser (1724)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1723)
+### Runtime / Framework / Browser (1724)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1729,3 +1729,4 @@
 | [GHSA-wrw6-6gfp-69c6](../entries/ghsa/GHSA-wrw6-6gfp-69c6) 🦠 📄 | amazon-payment-services (npm) | unknown | amazon-payment-services = 0.0.2 | 無修復版 |
 | [GHSA-xrjw-c58g-ffw8](../entries/ghsa/GHSA-xrjw-c58g-ffw8) 🦠 📄 | @devtools-hub/fmt-lite (npm) | unknown | @devtools-hub/fmt-lite = 1.4.0 | 無修復版 |
 | [GHSA-xm43-j2fh-4g33](../entries/ghsa/GHSA-xm43-j2fh-4g33) 🦠 📄 | fmt-lite (npm) | unknown | fmt-lite = 1.4.0 | 無修復版 |
+| [GHSA-fjq5-g6qj-vprw](../entries/ghsa/GHSA-fjq5-g6qj-vprw) 🦠 📄 | @mantitup/repro-win32-x64 (npm) | unknown | @mantitup/repro-win32-x64 = 0.7.0 | 無修復版 |
