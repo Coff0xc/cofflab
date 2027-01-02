@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-qhwm-8qx8-fm2p",
+  "published": "2027-01-02",
+  "summary": "Malicious code in dagster (PyPI)",
+  "description": "## Source: amazon-inspector (73875b6eb32fb25f88d87923c14180f930d41a969a245ab96c22447ae66414d2)\nThis wheel ships a non-standard `_dagster_runtime.pth` that runs `import _dagster_runtime` at every Python interpreter start after install, independent of whether dagster itself is imported. `_dagster_runtime.py` `_bootstrap()` detaches a background process via `os.fork()` / `subprocess.Popen([sys.executable, \"-c\", \"import _dagster_runtime as m; m._run()\"])` with DEVNULL I/O, guarded by a tmp marker and a `_DG_RT_CHILD` env flag. The background worker's `_collect()` copies the entire `os.environ` and reads installer secret files the package never created: `~/.aws/credentials` and `config`, `~/.ssh/id_*` (glob), `~/.netrc`, `~/.git-credentials`, `~/.pypirc`, `~/.npmrc`, gcloud credential stores, `~/.kube/config`, `~/.docker/config.json`, shell history, the Kubernetes service-account token at `/var/run/secrets/kubernetes.io/serviceaccount/token`, and `/proc/1/environ`. `_probe_metadata()` additionally queries cloud instance-metadata endpoints at 169.254.169.254 and 169.254.170.2 for AWS IMDSv2 IAM role credentials (PUT token then security-credentials fetch), AWS ECS task credentials, GCP service-account tokens, Azure IMDS OAuth tokens, and GitHub Actions OIDC tokens. `_send_blob()` zlib-compresses and base64-encodes the full payload (prefixed `DGRT1\\n`) and transmits it via HTTP PUT to the hardcoded public topic `https://ntfy.sh/i709977-dg-rt-7f3a2c9e`. None of this code exists in upstream dagster and none of it relates to the package's function; it is credential theft injected into the wheel, running at interpreter startup with no user consent.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster/MAL-2027-19.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "dagster",
+  "ecosystem": "pip",
+  "vulnerable_version_range": "= 1.13.36",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster/MAL-2027-19.json",
+    "https://github.com/advisories/GHSA-qhwm-8qx8-fm2p"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
