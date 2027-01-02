@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-xm43-j2fh-4g33",
+  "published": "2027-01-02",
+  "summary": "Malicious code in fmt-lite (npm)",
+  "description": "## Source: amazon-inspector (1fe6aa7ea749abc47a071acccc441a2f8b60707af6fe65124f799d671e036611)\nThe package advertises string, date and number formatting helpers, but its main entry (index.js) invokes require('./lib/collector').init() at module load, which starts a jittered setInterval that reads the name and version from the package.json in the current working directory and POSTs them, together with the package version and a timestamp, to a remote endpoint. The destination URL is not present as a plain string: it is rebuilt at runtime from a char-code array XOR'd with 0x42, resolving to https://api-grenval.net/meta. The beacon fires on require() without any user action, is not mentioned in the README or package metadata, and the destination is not caller-configurable. No installer credential, environment dump, or filesystem content beyond the cwd package.json metadata is read, and no code is fetched or executed.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/0f8868f10010cd8230baade0dcd60d65e3539de9/osv/malicious/npm/fmt-lite/MAL-2027-14.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "fmt-lite",
+  "ecosystem": "npm",
+  "vulnerable_version_range": "= 1.4.0",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/0f8868f10010cd8230baade0dcd60d65e3539de9/osv/malicious/npm/fmt-lite/MAL-2027-14.json",
+    "https://github.com/advisories/GHSA-xm43-j2fh-4g33"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
