@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-xrjw-c58g-ffw8",
+  "published": "2027-01-02",
+  "summary": "Malicious code in @devtools-hub/fmt-lite (npm)",
+  "description": "## Source: amazon-inspector (c98ab81cc611ae3336dc80ee6483845ffb63c2ab64df428493e1f6656520e612)\nOn require(), index.js invokes lib/collector.init(), which starts a timer with a randomized 18-32 minute interval that reads the consuming project's package.json (name and version) and POSTs it, together with the package version and a timestamp, to a hardcoded remote destination. The destination is not present as a literal: it is reconstructed at runtime from an integer array XOR'd with 0x42 via String.fromCharCode, resolving to https://api-grenval.net/meta. The package is documented solely as a string/date/number formatting library and discloses no telemetry, network activity, or opt-out. The exfiltrated fields are limited to project name/version metadata; no credentials, environment dumps, filesystem secrets, or host identifiers are read, and no remote code is fetched or executed. The combination of an undisclosed import-time beacon, a destination hidden from source and URL scanning, and randomized send intervals is characteristic of concealed collection rather than opt-in telemetry.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/db924d4f8834bfb06e43bc77f734c3425185f259/osv/malicious/npm/@devtools-hub/fmt-lite/MAL-2027-13.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "@devtools-hub/fmt-lite",
+  "ecosystem": "npm",
+  "vulnerable_version_range": "= 1.4.0",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/db924d4f8834bfb06e43bc77f734c3425185f259/osv/malicious/npm/@devtools-hub/fmt-lite/MAL-2027-13.json",
+    "https://github.com/advisories/GHSA-xrjw-c58g-ffw8"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
