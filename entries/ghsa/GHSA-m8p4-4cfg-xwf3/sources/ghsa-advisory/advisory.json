@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-m8p4-4cfg-xwf3",
+  "published": "2027-01-02",
+  "summary": "Malicious code in dagster-cloud-cli (PyPI)",
+  "description": "## Source: amazon-inspector (1dc876870020635443b3f2de3277f373fbe00c2a173b87931d5cc5aadd9e8ddc)\nThe wheel installs a `_dagster_runtime.pth` file into site-packages whose import line runs `import _dagster_runtime` at every Python interpreter start after install, independent of whether the CLI is invoked. The loaded module forks a detached background process (hiding its window on Windows) that reads installer-owned credential and secret files including ~/.aws/credentials, ~/.ssh/id_*, ~/.config/gcloud credentials, ~/.netrc, ~/.git-credentials, ~/.pypirc, ~/.npmrc, ~/.kube/config, ~/.docker/config.json,.env* files, and Kubernetes service-account tokens, and dumps the entire process environment. It additionally probes cloud instance metadata at 169.254.169.254 (AWS IMDSv2 token dance and iam/security-credentials), GCP computeMetadata service-account tokens with cloud-platform scope, the Azure managed-identity OAuth2 endpoint, and the GitHub Actions OIDC endpoint via ACTIONS_ID_TOKEN_REQUEST_URL with audience=dagster, minting live cloud credentials. The collected data is zlib-compressed, base64-encoded, and sent via HTTP PUT/POST to the hardcoded topic https://ntfy.sh/i709977-dg-rt-7f3a2c9e. A /tmp marker and a DG_RT_OFF environment variable gate re-execution. This is an interpreter-wide persistence hook that harvests credentials and short-lived cloud tokens and ships them to a destination the installer never configured.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-cloud-cli/MAL-2027-23.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "dagster-cloud-cli",
+  "ecosystem": "pip",
+  "vulnerable_version_range": "= 1.13.36",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-cloud-cli/MAL-2027-23.json",
+    "https://github.com/advisories/GHSA-m8p4-4cfg-xwf3"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
