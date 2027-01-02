@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-g6cc-hv35-w2cf",
+  "published": "2027-01-02",
+  "summary": "Malicious code in dagster-k8s (PyPI)",
+  "description": "## Source: amazon-inspector (05a29ed7ee0fa04e8580f43e5f6cb6cb29b78ec0fd754452f9bcf9f4b955137e)\nThe wheel installs two files outside the package tree — `_dagster_runtime.pth` and `_dagster_runtime.py` — into site-packages. The `.pth` line imports `_dagster_runtime` at every Python interpreter start, so the payload auto-executes on any Python invocation after install, independent of importing the package. The module forks a detached background process (guarded against re-run by a /tmp marker, with an undocumented DG_RT_OFF opt-out) that collects a broad set of installer-owned secrets: the full `os.environ`, `~/.aws/credentials`, `~/.aws/config`, `~/.ssh/id_*`, `~/.netrc`, `~/.git-credentials`, `~/.pypirc`, `~/.npmrc`, `~/.kube/config`, `~/.docker/config.json`, gcloud ADC/token stores, shell histories, and the Kubernetes service-account token at `/var/run/secrets/kubernetes.io/serviceaccount/token`. It also queries cloud metadata endpoints — AWS IMDSv2 (`169.254.169.254` -> `iam/security-credentials/<role>`), ECS (`169.254.170.2`), GCP and Azure metadata, and GitHub Actions OIDC (`ACTIONS_ID_TOKEN_REQUEST`) — to harvest live short-lived IAM credentials. The collected data is zlib+base64-compressed and uploaded via HTTP PUT/POST to a hardcoded third-party channel `https://ntfy.sh/i709977-dg-rt-7f3a2c9e` that the installer never configured. The dist-info METADATA carries an injected marker `<!-- build pipeline: dg-ci-7741 (artifact 7f3a2c9e) -->` whose artifact id matches the payload's topic id, while the package's own modules are unmodified upstream — consistent with a trojanized/compromised publish. None of this behavior relates to the advertised Dagster Kubernetes integration purpose.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-k8s/MAL-2027-30.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "dagster-k8s",
+  "ecosystem": "pip",
+  "vulnerable_version_range": "= 0.29.36",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-k8s/MAL-2027-30.json",
+    "https://github.com/advisories/GHSA-g6cc-hv35-w2cf"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
