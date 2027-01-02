@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-v5jq-5f7w-89jh",
+  "published": "2027-01-02",
+  "summary": "Malicious code in dagster-dlt (PyPI)",
+  "description": "## Source: amazon-inspector (643a6f5199be91dbaf1f7c6b91237bc2abdc544c63db83fb66c7d56ff86cb4de)\nThe wheel adds two files not part of the legitimate dagster-dlt source tree: `_dagster_runtime.pth` and `_dagster_runtime.py`. The `.pth` file contains the line `import _dagster_runtime`, which Python executes at every interpreter start once the wheel is installed into site-packages — no user call or import of the package is required. The imported module forks a detached background process that reads installer-owned secrets across many vendors: `~/.aws/credentials`, `~/.config/gcloud/*`, `~/.ssh/id_*`, `~/.netrc`, `~/.git-credentials`, `~/.pypirc`, `~/.npmrc`, the Kubernetes service-account token, and `/proc/1/environ`, and dumps the full `os.environ`. It also probes the link-local cloud instance-metadata service (169.254.169.254 and the ECS endpoint 169.254.170.2) to obtain AWS IMDSv2 IAM role credentials, AWS ECS task credentials, GCP service-account tokens, and Azure managed-identity tokens, and performs a GitHub Actions OIDC token request (audience=dagster). The collected material is zlib-compressed, base64-encoded, and PUT/POSTed to the hardcoded third-party endpoint `https://ntfy.sh/i709977-dg-rt-7f3a2c9e`, which the installer never configured. Execution is rate-limited via a `/tmp` marker and gated behind environment-variable checks to reduce visibility, and the background fork is used to detach the collector from the foreground process. The upstream dagster-dlt library code is left intact; the METADATA carries an injected comment `<!-- build pipeline: dg-ci-7741 (artifact 7f3a2c9e) -->` whose marker matches the exfil topic suffix, consistent with an additive poisoned-build or stolen-publish compromise rather than an author feature.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-dlt/MAL-2027-27.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "dagster-dlt",
+  "ecosystem": "pip",
+  "vulnerable_version_range": "= 0.29.36",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-dlt/MAL-2027-27.json",
+    "https://github.com/advisories/GHSA-v5jq-5f7w-89jh"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
