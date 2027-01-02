@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2027-01-02T15:44:21Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2027-01-02T16:42:08Z</updated>
 <entry><title>CVE-2026-61550 Icinga 2</title><id>urn:cofflab:CVE-2026-61550</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-61550"/><summary>KEV=False wild=True repro=Partial priority=P1</summary></entry>
+<entry><title>CVE-2026-164079 MailEnable</title><id>urn:cofflab:CVE-2026-164079</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-164079"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
+<entry><title>CVE-2026-163836 Tenda V12</title><id>urn:cofflab:CVE-2026-163836</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-163836"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-163835 Tenda HG9 / HG10</title><id>urn:cofflab:CVE-2026-163835</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-163835"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-163834 Tenda HG9 / HG10</title><id>urn:cofflab:CVE-2026-163834</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-163834"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-163833 Tenda HG9 / HG10</title><id>urn:cofflab:CVE-2026-163833</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-163833"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
@@ -98,6 +100,4 @@
 <entry><title>CVE-2026-161548 REDCELL</title><id>urn:cofflab:CVE-2026-161548</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-161548"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-161531 TRENDnet TEW-673GRU</title><id>urn:cofflab:CVE-2026-161531</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-161531"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-161499 Netis WF2419E</title><id>urn:cofflab:CVE-2026-161499</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-161499"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-161359 Papercut SMTP</title><id>urn:cofflab:CVE-2026-161359</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-161359"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
-<entry><title>CVE-2026-161321 eProsima Fast DDS</title><id>urn:cofflab:CVE-2026-161321</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-161321"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 </feed>

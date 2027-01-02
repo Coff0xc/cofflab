@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-02): 5351 entries, 5443 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-02): 5354 entries, 5446 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -10663,6 +10663,9 @@ CVE-2026-163834
 CVE-2026-163835
   sources/vuldb-advisory-163835  license unknown
                                 https://vuldb.com/vuln/468465
+CVE-2026-163836
+  sources/vuldb-advisory-163836  license unknown
+                                https://vuldb.com/vuln/468466
 CVE-2026-163887
   sources/vulncheck-advisory-163887  license unknown
                                 https://www.vulncheck.com/advisories/CVE-2026-163887
@@ -10696,6 +10699,9 @@ CVE-2026-163973
 CVE-2026-163975
   sources/vulncheck-advisory-163975  license unknown
                                 https://www.vulncheck.com/advisories/CVE-2026-163975
+CVE-2026-164079
+  sources/vulncheck-advisory-164079  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2026-164079
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -13352,6 +13358,9 @@ CVE-2027-26756
 CVE-2027-26760
   sources/vulncheck-advisory-26760  license unknown
                                 https://www.vulncheck.com/advisories/CVE-2027-26760
+CVE-2027-26852
+  sources/vulncheck-advisory-26852  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2027-26852
 GHSA-22v3-c7vq-hxhc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-22v3-c7vq-hxhc

@@ -1,8 +1,8 @@
-# AI / LLM（306）
+# AI / LLM（307）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (306)
+### AI / LLM (307)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -312,3 +312,4 @@
 | [CVE-2027-26730](../entries/2027/020000/CVE-2027-26730) 📄 | Cozy-Nest | 3.1 9.8 (VulnCheck) | Cozy-Nest 2.4.4 及之前 | 無修復版 |
 | [CVE-2026-163955](../entries/2026/160000/CVE-2026-163955) 📄 | Sozoro Bridge | 3.1 8.8 (VulnCheck) | Sozoro Bridge 1.162.2 之前 | 1.162.2 |
 | [CVE-2026-163973](../entries/2026/160000/CVE-2026-163973) 📄 | Data-Analysis-Agent | 3.1 9.8 (VulnCheck) | Data-Analysis-Agent 1.7.2 之前 | 1.7.2 |
+| [CVE-2027-26852](../entries/2027/020000/CVE-2027-26852) 📄 | face_recognition Kubeflow Jupyter Docker images | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | face_recognition through 1.4.4 (Kubeflow Jupyter Docker images) | 無修復版公開資料 |

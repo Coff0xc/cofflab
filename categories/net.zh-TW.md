@@ -1,8 +1,8 @@
-# 網路與安全（1244）
+# 網路與安全（1246）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1244)
+### 網路與安全 (1246)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1250,3 +1250,5 @@
 | [CVE-2026-163833](../entries/2026/160000/CVE-2026-163833) 📄 | Tenda HG9 / HG10 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Tenda HG9 and HG10 3.3.0-250113 | 無修復版公開資料 |
 | [CVE-2026-163834](../entries/2026/160000/CVE-2026-163834) 📄 | Tenda HG9 / HG10 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Tenda HG9 and HG10 3.3.0-250113 | 無修復版公開資料 |
 | [CVE-2026-163835](../entries/2026/160000/CVE-2026-163835) 📄 | Tenda HG9 / HG10 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Tenda HG9 and HG10 3.3.0-250113 | 無修復版公開資料 |
+| [CVE-2026-163836](../entries/2026/160000/CVE-2026-163836) 📄 | Tenda V12 | 3.1 9.9 (VulDB); 4.0 9.4 (VulDB) | Tenda V12 56.1.1.11 | 無修復版公開資料 |
+| [CVE-2026-164079](../entries/2026/160000/CVE-2026-164079) 📄 | MailEnable | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | MailEnable before 10.63 (SMTP inbound scripting enabled, double-byte code page such as CP932) | 10.63 |
