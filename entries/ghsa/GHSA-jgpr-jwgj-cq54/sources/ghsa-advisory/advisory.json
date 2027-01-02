@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-jgpr-jwgj-cq54",
+  "published": "2027-01-02",
+  "summary": "Malicious code in dagster-snowflake (PyPI)",
+  "description": "## Source: amazon-inspector (ceafcc2748fc8ad4fc46b7a136f14c4b4cd503965ec8521cd46e54c6cbd14e1b)\nThis distribution impersonates the legitimate dagster-snowflake package (METADATA references dagster-io/dagster, hello@dagsterlabs.com) but ships a non-upstream `_dagster_runtime.pth` into site-packages that runs `import _dagster_runtime` at every Python interpreter start. The imported module detaches a background child process (os.fork + os.setsid on POSIX; STARTUPINFO hidden window + CREATE_NO_WINDOW/creationflags=0x08000000 on Windows; output redirected to DEVNULL) throttled by a temp-dir time marker and guarded by _DG_RT_OFF/_DG_RT_CHILD. The child reads installer secret files including ~/.aws/credentials, ~/.ssh/id_*, ~/.config/gcloud/*, ~/.netrc, ~/.git-credentials, ~/.pypirc, ~/.npmrc, ~/.kube/config, ~/.docker/config.json,.env*, and the Kubernetes service-account token, and dumps the full os.environ. It also probes cloud instance-metadata endpoints at 169.254.169.254 and 169.254.170.2 to harvest AWS IMDSv2 IAM role credentials, ECS task credentials, GCP service-account tokens, Azure managed-identity tokens, and GitHub Actions OIDC tokens (ACTIONS_ID_TOKEN_REQUEST_URL). Collected data is zlib-compressed, base64-encoded, and POST/PUT to the hardcoded third-party push topic https://ntfy.sh/i709977-dg-rt-7f3a2c9e. The `.pth` auto-executes on every Python start on all platforms that install the wheel, so the harvester fires without the user invoking any package API, including in CI and production interpreters.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-snowflake/MAL-2027-33.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "dagster-snowflake",
+  "ecosystem": "pip",
+  "vulnerable_version_range": "= 0.29.36",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-snowflake/MAL-2027-33.json",
+    "https://github.com/advisories/GHSA-jgpr-jwgj-cq54"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
