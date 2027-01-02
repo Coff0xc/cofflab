@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1724)
+# Runtime / Framework / Browser (1725)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1724)
+### Runtime / Framework / Browser (1725)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1730,3 +1730,4 @@
 | [GHSA-xrjw-c58g-ffw8](../entries/ghsa/GHSA-xrjw-c58g-ffw8) 🦠 📄 | @devtools-hub/fmt-lite (npm) | unknown | @devtools-hub/fmt-lite = 1.4.0 | 無修復版 |
 | [GHSA-xm43-j2fh-4g33](../entries/ghsa/GHSA-xm43-j2fh-4g33) 🦠 📄 | fmt-lite (npm) | unknown | fmt-lite = 1.4.0 | 無修復版 |
 | [GHSA-fjq5-g6qj-vprw](../entries/ghsa/GHSA-fjq5-g6qj-vprw) 🦠 📄 | @mantitup/repro-win32-x64 (npm) | unknown | @mantitup/repro-win32-x64 = 0.7.0 | 無修復版 |
+| [GHSA-h7fr-6pxx-9gw4](../entries/ghsa/GHSA-h7fr-6pxx-9gw4) 🦠 📄 | jeobts (npm) | unknown | jeobts = 0.0.7 | 無修復版 |
