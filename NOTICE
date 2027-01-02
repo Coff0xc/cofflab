@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-02): 5322 entries, 5414 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-02): 5323 entries, 5415 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -10639,6 +10639,9 @@ CVE-2026-163802
 CVE-2026-163814
   sources/vuldb-advisory-163814  license unknown
                                 https://vuldb.com/vuln/468437
+CVE-2026-163815
+  sources/vuldb-advisory-163815  license unknown
+                                https://vuldb.com/vuln/468438
 CVE-2026-163887
   sources/vulncheck-advisory-163887  license unknown
                                 https://www.vulncheck.com/advisories/CVE-2026-163887

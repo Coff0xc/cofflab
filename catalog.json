@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2027-01-02T06:43:57Z",
+  "generated": "2027-01-02T07:41:48Z",
   "kev_catalog_version": "2026.12.31",
-  "entries": 5322,
+  "entries": 5323,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1883,
@@ -310982,6 +310982,96 @@
         {
           "id": "vuldb-advisory-163814",
           "upstream": "https://vuldb.com/vuln/468437",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "unknown",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "VulDB",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "source": "VulDB",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-163815",
+      "product": {
+        "en": "TRENDnet TEW-752DRU",
+        "zh-TW": "TRENDnet TEW-752DRU"
+      },
+      "score": "3.1 9.9 (VulDB); 4.0 8.6 (VulDB)",
+      "affected": "TRENDnet TEW-752DRU 1.03B01",
+      "fixed": "無修復版公開資料",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2027-01-02",
+      "path": "entries/2026/160000/CVE-2026-163815",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2027-01-02",
+      "timeline": {
+        "disclosed": "2027-01-02",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-02"
+      },
+      "sources": [
+        {
+          "id": "vuldb-advisory-163815",
+          "upstream": "https://vuldb.com/vuln/468438",
           "license": "unknown"
         }
       ],
