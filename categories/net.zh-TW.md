@@ -1,8 +1,8 @@
-# 網路與安全（1246）
+# 網路與安全（1248）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1246)
+### 網路與安全 (1248)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1252,3 +1252,5 @@
 | [CVE-2026-163835](../entries/2026/160000/CVE-2026-163835) 📄 | Tenda HG9 / HG10 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Tenda HG9 and HG10 3.3.0-250113 | 無修復版公開資料 |
 | [CVE-2026-163836](../entries/2026/160000/CVE-2026-163836) 📄 | Tenda V12 | 3.1 9.9 (VulDB); 4.0 9.4 (VulDB) | Tenda V12 56.1.1.11 | 無修復版公開資料 |
 | [CVE-2026-164079](../entries/2026/160000/CVE-2026-164079) 📄 | MailEnable | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | MailEnable before 10.63 (SMTP inbound scripting enabled, double-byte code page such as CP932) | 10.63 |
+| [CVE-2026-163837](../entries/2026/160000/CVE-2026-163837) 📄 | Linksys E9450-SG | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | Linksys E9450-SG 1.2.00.052 | 無修復版公開資料 |
+| [CVE-2026-163842](../entries/2026/160000/CVE-2026-163842) 📄 | Linksys LN1400 / MBE7000 / MX6200 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | Linksys LN1400, MBE7000 and MX6200 1.0.14.216607/1.0.14.216698/1.0.14.216738 | 無修復版公開資料 |

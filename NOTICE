@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-02): 5354 entries, 5446 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-02): 5365 entries, 5457 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -10666,6 +10666,12 @@ CVE-2026-163835
 CVE-2026-163836
   sources/vuldb-advisory-163836  license unknown
                                 https://vuldb.com/vuln/468466
+CVE-2026-163837
+  sources/vuldb-advisory-163837  license unknown
+                                https://vuldb.com/vuln/468467
+CVE-2026-163842
+  sources/vuldb-advisory-163842  license unknown
+                                https://vuldb.com/vuln/468472
 CVE-2026-163887
   sources/vulncheck-advisory-163887  license unknown
                                 https://www.vulncheck.com/advisories/CVE-2026-163887
@@ -10699,9 +10705,36 @@ CVE-2026-163973
 CVE-2026-163975
   sources/vulncheck-advisory-163975  license unknown
                                 https://www.vulncheck.com/advisories/CVE-2026-163975
+CVE-2026-164050
+  sources/vulncheck-advisory-164050  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2026-164050
+CVE-2026-164056
+  sources/vulncheck-advisory-164056  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2026-164056
+CVE-2026-164057
+  sources/vulncheck-advisory-164057  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2026-164057
+CVE-2026-164072
+  sources/vulncheck-advisory-164072  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2026-164072
+CVE-2026-164073
+  sources/vulncheck-advisory-164073  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2026-164073
+CVE-2026-164074
+  sources/vulncheck-advisory-164074  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2026-164074
+CVE-2026-164076
+  sources/vulncheck-advisory-164076  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2026-164076
 CVE-2026-164079
   sources/vulncheck-advisory-164079  license unknown
                                 https://www.vulncheck.com/advisories/CVE-2026-164079
+CVE-2026-164080
+  sources/vulncheck-advisory-164080  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2026-164080
+CVE-2026-164083
+  sources/vulncheck-advisory-164083  license unknown
+                                https://www.vulncheck.com/advisories/CVE-2026-164083
 CVE-2026-16549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

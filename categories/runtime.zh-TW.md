@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1743）
+# 運行環境 / 框架 / 瀏覽器（1745）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1743)
+### 運行環境 / 框架 / 瀏覽器 (1745)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1749,3 +1749,5 @@
 | [GHSA-v8f9-fpxf-r6g3](../entries/ghsa/GHSA-v8f9-fpxf-r6g3) 🦠 📄 | dagster-cloud (PyPI) | unknown | dagster-cloud = 1.13.36 | 無修復版 |
 | [GHSA-wp9p-6f9j-qx67](../entries/ghsa/GHSA-wp9p-6f9j-qx67) 🦠 📄 | dagster-dg-cli (PyPI) | unknown | dagster-dg-cli = 1.13.36 | 無修復版 |
 | [GHSA-xg9w-fc8f-42vf](../entries/ghsa/GHSA-xg9w-fc8f-42vf) 🦠 📄 | dagster-airlift (PyPI) | unknown | dagster-airlift = 0.29.36 | 無修復版 |
+| [CVE-2026-164074](../entries/2026/160000/CVE-2026-164074) 📄 | rahad-all-downloader-v2 | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | rahad-all-downloader-v2 2.17.1 before 2.23.2 | 2.23.2 |
+| [CVE-2026-164083](../entries/2026/160000/CVE-2026-164083) 📄 | FINOS CALM CLI | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | FINOS CALM CLI before 1.77.2 | 1.77.2 |

@@ -1,8 +1,8 @@
-# Web / CMS（1252）
+# Web / CMS（1257）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1252)
+### Web / CMS (1257)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1258,3 +1258,8 @@
 | [CVE-2026-156503](../entries/2026/150000/CVE-2026-156503) 📄 | TranslatePress | 3.1 9.8 (Wordfence) | TranslatePress 3.4.3（含）之前 | 3.4.3 之後（版號未載明） |
 | [CVE-2026-110385](../entries/2026/110000/CVE-2026-110385) 📄 | ONLYOFFICE Document Server | 4.0 8.7 (MITRE) | ONLYOFFICE Document Server 10.0.0 之前 | 10.0.0 |
 | [CVE-2026-97727](../entries/2026/090000/CVE-2026-97727) 📄 | ONLYOFFICE Document Server | 3.1 8.6 (MITRE) | ONLYOFFICE Document Server 10.0.0 之前 | 10.0.0 |
+| [CVE-2026-164050](../entries/2026/160000/CVE-2026-164050) 📄 | pH7Builder | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | pH7Builder before 18.5.0 | 18.5.0 |
+| [CVE-2026-164056](../entries/2026/160000/CVE-2026-164056) 📄 | OBiBa Opal | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | OBiBa Opal 4.1.0 before 6.3.3 | 6.3.3 |
+| [CVE-2026-164057](../entries/2026/160000/CVE-2026-164057) 📄 | OBiBa Opal | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | OBiBa Opal 2.6.0 before 6.3.3 | 6.3.3 |
+| [CVE-2026-164072](../entries/2026/160000/CVE-2026-164072) 📄 | AList | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | AList 3.29.0 through 3.71.0 | 無修復版公開資料 |
+| [CVE-2026-164080](../entries/2026/160000/CVE-2026-164080) 📄 | ASGI WebDAV | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | ASGI WebDAV before 2.4.1 on Windows | 2.4.1 |

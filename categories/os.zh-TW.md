@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（709）
+# 作業系統 / 系統 / DevOps（710）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (709)
+### 作業系統 / 系統 / DevOps (710)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -715,3 +715,4 @@
 | [CVE-2026-160024](../entries/2026/160000/CVE-2026-160024) 📄 | Websoft9 | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Websoft9 2.4.7 之前 | 2.4.7 |
 | [CVE-2025-70290](../entries/2025/070000/CVE-2025-70290) 📄 | Denx U-Boot | 3.1 9.8 (NVD) | Denx U-Boot 2026.04 之前 | 2026.04 |
 | [CVE-2025-70293](../entries/2025/070000/CVE-2025-70293) 📄 | Denx U-Boot | 3.1 9.8 (NVD) | Denx U-Boot 2026.04 之前 | 2026.04 |
+| [CVE-2026-164073](../entries/2026/160000/CVE-2026-164073) 📄 | Dokploy | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Dokploy before 0.31.1 | 0.31.1 |

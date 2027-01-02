@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab os entries</title><id>urn:cofflab:feed:cofflab os entries</id><updated>2027-01-02T00:43:11Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab os entries</title><id>urn:cofflab:feed:cofflab os entries</id><updated>2027-01-02T17:48:21Z</updated>
+<entry><title>CVE-2026-164073 Dokploy</title><id>urn:cofflab:CVE-2026-164073</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-164073"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2025-70293 Denx U-Boot</title><id>urn:cofflab:CVE-2025-70293</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-70293"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2025-70290 Denx U-Boot</title><id>urn:cofflab:CVE-2025-70290</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-70290"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-162643 DVDFab Passkey</title><id>urn:cofflab:CVE-2026-162643</id><updated>2026-12-31T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162643"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2020-0986 Windows Kernel</title><id>urn:cofflab:CVE-2020-0986</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-0986"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2020-0938 Windows Adobe Type Manager Library</title><id>urn:cofflab:CVE-2020-0938</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-0938"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2020-0787 Windows</title><id>urn:cofflab:CVE-2020-0787</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-0787"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2020-0683 Windows Installer (MSI)</title><id>urn:cofflab:CVE-2020-0683</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-0683"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>
