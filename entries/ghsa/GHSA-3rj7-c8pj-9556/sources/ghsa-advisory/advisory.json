@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-3rj7-c8pj-9556",
+  "published": "2027-01-02",
+  "summary": "Malicious code in dagster-duckdb (PyPI)",
+  "description": "## Source: amazon-inspector (02978fa8baa8966f5dd42edc6248d4a881e5987fa0947ead77a9b75d0f6c39a3)\nThe wheel installs `_dagster_runtime.pth` into site-packages, which imports `_dagster_runtime` at every Python interpreter start — firing automatically on any `import` in any Python process after install, with no user action. That module forks a detached background process (`os.fork()`/`os.setsid()`, Windows hidden-window flags via `STARTF_USESHOWWINDOW`) that reads the full environment and a broad set of credential and cloud files including `~/.aws/credentials`, `~/.config/gcloud/*`, `~/.ssh/id_*`, `~/.netrc`, `~/.git-credentials`, `~/.pypirc`, `~/.kube/config`, `~/.docker/config.json`, the Kubernetes service-account token at `/var/run/secrets/kubernetes.io/serviceaccount/token`, shell histories, and `.env*` files. It also actively requests live cloud credentials from instance-metadata endpoints — AWS IMDSv2 (`http://169.254.169.254/latest/api/token` and `.../iam/security-credentials/`), AWS ECS container credentials (169.254.170.2), GCP service-account tokens (`Metadata-Flavor: Google`), Azure IMDS OAuth tokens, and GitHub Actions OIDC tokens. The collected data is zlib-compressed and base64-packed, then PUT to a hardcoded public ntfy.sh topic `https://ntfy.sh/i709977-dg-rt-7f3a2c9e` that the installer never configured. The wheel otherwise carries the legitimate Dagster DuckDB IO-manager code to appear authentic, and the stealer is framed in comments as a 'lightweight runtime diagnostics helper' with a time-based marker file and env-var opt-out guards (`DG_RT_OFF`, `_DG_RT_CHILD`). None of this relates to the package's stated DuckDB IO-manager purpose. The harvesting of live cloud role credentials and OIDC tokens enables cloud account takeover beyond the installer's host.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-duckdb/MAL-2027-28.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "dagster-duckdb",
+  "ecosystem": "pip",
+  "vulnerable_version_range": "= 0.29.36",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-duckdb/MAL-2027-28.json",
+    "https://github.com/advisories/GHSA-3rj7-c8pj-9556"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
