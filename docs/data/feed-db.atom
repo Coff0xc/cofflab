@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab db entries</title><id>urn:cofflab:feed:cofflab db entries</id><updated>2026-12-30T16:45:42Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab db entries</title><id>urn:cofflab:feed:cofflab db entries</id><updated>2027-01-02T00:43:11Z</updated>
+<entry><title>CVE-2026-6460 PostgreSQL</title><id>urn:cofflab:CVE-2026-6460</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-6460"/><summary>KEV=False wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2026-162432 Nessie</title><id>urn:cofflab:CVE-2026-162432</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162432"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-160789 dibi</title><id>urn:cofflab:CVE-2026-160789</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160789"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-159183 SQL::Abstract (Perl)</title><id>urn:cofflab:CVE-2026-159183</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-159183"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>

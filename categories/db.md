@@ -1,8 +1,8 @@
-# Database (96)
+# Database (97)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Database (96)
+### Database (97)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -102,3 +102,4 @@
 | [CVE-2026-159183](../entries/2026/150000/CVE-2026-159183) 📄 | SQL::Abstract (Perl) | 3.1 9.8 (NVD) | SQL::Abstract 1.69 至 2.000004 之前（update）；1.90_01 起 insert 與 rowvalues | 升級至 SQL::Abstract 2.000004 |
 | [CVE-2026-162432](../entries/2026/160000/CVE-2026-162432) 📄 | Nessie | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Nessie 0.110.2 之前版本 | 升級至 0.110.2 |
 | [CVE-2026-160789](../entries/2026/160000/CVE-2026-160789) 📄 | dibi | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | dibi 2.3.0 至 4.2.9 之前、5.x 至 5.1.3 之前 | 4.2.9／5.1.3 |
+| [CVE-2026-6460](../entries/2026/000000/CVE-2026-6460) 🔥 📄 | PostgreSQL | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.7／17.12／16.16／15.20／14.25 之前 | 18.7／17.12／16.16／15.20／14.25 |

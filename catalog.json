@@ -1,16 +1,16 @@
 {
   "schema_version": "1.5",
-  "generated": "2027-01-01T23:42:13Z",
+  "generated": "2027-01-02T00:43:11Z",
   "kev_catalog_version": "2026.12.31",
-  "entries": 5315,
+  "entries": 5319,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1883,
     "kev_population": 1883,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
-    "wild_reported_to_ingested_n": 186,
-    "wild_population": 1851,
+    "wild_reported_to_ingested_n": 188,
+    "wild_population": 1853,
     "wild_missing_dates": 1665
   },
   "items": [
@@ -310832,6 +310832,100 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2026-61550",
+      "product": {
+        "en": "Icinga 2",
+        "zh-TW": "Icinga 2"
+      },
+      "score": "3.1 9.8 (GitHub)",
+      "affected": "Icinga 2 2.8 起至 2.14.9／2.15.4／2.16.2 之前",
+      "fixed": "2.14.9／2.15.4／2.16.2",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GitHub"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2027-01-02",
+      "path": "entries/2026/060000/CVE-2026-61550",
+      "mitigation": {
+        "patch": "升級全部 Icinga 2 節點（master／satellite／agent）至 2.14.9、2.15.4 或 2.16.2 或更新版本（廠商通告 GHSA-vj39-ww8j-vvx5，修復版 2026-06-29 發布）。",
+        "workaround": "未升級前以防火牆僅允許可信 Icinga 節點連入 TCP 5665，勿將該埠暴露於網際網路；廠商另提可移除 /var/lib/icinga2/certs 的寫入權限作為輔助手段，非修復本身。",
+        "detection": "稽核各節點憑證與信任 CA 憑證是否曾被非預期更換，並查 TCP 5665 的異常來源連線；廠商未公開 IOC。"
+      },
+      "purl": null,
+      "updated": "2027-01-02",
+      "timeline": {
+        "disclosed": "2026-06-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2027-01-01",
+        "patch_available": null,
+        "ingested": "2027-01-02"
+      },
+      "sources": [
+        {
+          "id": "icinga-advisory-61550",
+          "upstream": "https://github.com/Icinga/icinga2/security/advisories/GHSA-vj39-ww8j-vvx5",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.16.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GitHub",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -485201,6 +485295,99 @@
       "env_ref": "dibi"
     },
     {
+      "id": "CVE-2026-6460",
+      "product": {
+        "en": "PostgreSQL",
+        "zh-TW": "PostgreSQL"
+      },
+      "score": "3.1 8.8 (PostgreSQL)",
+      "affected": "PostgreSQL 18.7／17.12／16.16／15.20／14.25 之前",
+      "fixed": "18.7／17.12／16.16／15.20／14.25",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "PostgreSQL"
+        }
+      ],
+      "cwe": [
+        "CWE-843"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "db",
+        "in-the-wild"
+      ],
+      "collected": "2027-01-02",
+      "path": "entries/2026/000000/CVE-2026-6460",
+      "mitigation": {
+        "patch": "升級至 PostgreSQL 18.7、17.12、16.16、15.20 或 14.25 或更新版本並重啟伺服器；完整防護另需以新版重建 C 語言擴充，勿停用 composite_type_mismatch 檢查（廠商通告 CVE-2026-6460，2026-11-12 發布）。",
+        "workaround": "未升級前收回非必要帳號建立暫存或一般物件的權限，並將資料庫埠僅開放予可信來源，縮小可觸發的已認證帳號面。",
+        "detection": "稽核具建立物件權限的資料庫角色與異常 DDL（ALTER ... SET DATA TYPE、反覆 ADD COLUMN 加回滾）紀錄；無公開 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-11-12",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-29",
+        "patch_available": null,
+        "ingested": "2027-01-02"
+      },
+      "sources": [
+        {
+          "id": "postgresql-advisory-6460",
+          "upstream": "https://www.postgresql.org/support/security/CVE-2026-6460/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "14.25"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "PostgreSQL",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "postgresql"
+    },
+    {
       "id": "CVE-2026-74127",
       "product": {
         "en": "AMD Platform Security Processor (PSP) boot ROM",
@@ -581143,6 +581330,182 @@
       ],
       "priority": "P3",
       "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-70290",
+      "product": {
+        "en": "Denx U-Boot",
+        "zh-TW": "Denx U-Boot"
+      },
+      "score": "3.1 9.8 (NVD)",
+      "affected": "Denx U-Boot 2026.04 之前",
+      "fixed": "2026.04",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-190"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2027-01-02",
+      "path": "entries/2025/070000/CVE-2025-70290",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2027-01-02",
+      "timeline": {
+        "disclosed": "2026-08-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-02"
+      },
+      "sources": [
+        {
+          "id": "oss-security-advisory-70290",
+          "upstream": "https://www.openwall.com/lists/oss-security/2026/08/28/4",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2026.04"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-70293",
+      "product": {
+        "en": "Denx U-Boot",
+        "zh-TW": "Denx U-Boot"
+      },
+      "score": "3.1 9.8 (NVD)",
+      "affected": "Denx U-Boot 2026.04 之前",
+      "fixed": "2026.04",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-122"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2027-01-02",
+      "path": "entries/2025/070000/CVE-2025-70293",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2027-01-02",
+      "timeline": {
+        "disclosed": "2026-08-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-02"
+      },
+      "sources": [
+        {
+          "id": "oss-security-advisory-70293",
+          "upstream": "https://www.openwall.com/lists/oss-security/2026/08/28/4",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2026.04"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

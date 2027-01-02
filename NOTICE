@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-01): 5315 entries, 5407 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-02): 5319 entries, 5411 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4881,6 +4881,12 @@ CVE-2025-68686
 CVE-2025-69828
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2025-70290
+  sources/oss-security-advisory-70290  license unknown
+                                https://www.openwall.com/lists/oss-security/2026/08/28/4
+CVE-2025-70293
+  sources/oss-security-advisory-70293  license unknown
+                                https://www.openwall.com/lists/oss-security/2026/08/28/4
 CVE-2025-71481
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3qwq-px66-7vhq
@@ -11657,6 +11663,9 @@ CVE-2026-61532
 CVE-2026-61539
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-61550
+  sources/icinga-advisory-61550  license unknown
+                                https://github.com/Icinga/icinga2/security/advisories/GHSA-vj39-ww8j-vvx5
 CVE-2026-61564
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -11770,6 +11779,9 @@ CVE-2026-63631
 CVE-2026-63766
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/gpt-sovits-20250606v2pro-os-command-injection-via-webui-py
+CVE-2026-6460
+  sources/postgresql-advisory-6460  license unknown
+                                https://www.postgresql.org/support/security/CVE-2026-6460/
 CVE-2026-64625
   sources/ghsa-advisory-64625   license unknown
                                 https://github.com/WWBN/AVideo/security/advisories/GHSA-rc5x-vh5v-473f
