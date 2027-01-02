@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1725）
+# 運行環境 / 框架 / 瀏覽器（1727）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1725)
+### 運行環境 / 框架 / 瀏覽器 (1727)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1731,3 +1731,5 @@
 | [GHSA-xm43-j2fh-4g33](../entries/ghsa/GHSA-xm43-j2fh-4g33) 🦠 📄 | fmt-lite (npm) | unknown | fmt-lite = 1.4.0 | 無修復版 |
 | [GHSA-fjq5-g6qj-vprw](../entries/ghsa/GHSA-fjq5-g6qj-vprw) 🦠 📄 | @mantitup/repro-win32-x64 (npm) | unknown | @mantitup/repro-win32-x64 = 0.7.0 | 無修復版 |
 | [GHSA-h7fr-6pxx-9gw4](../entries/ghsa/GHSA-h7fr-6pxx-9gw4) 🦠 📄 | jeobts (npm) | unknown | jeobts = 0.0.7 | 無修復版 |
+| [GHSA-2qmm-v4vp-7gfh](../entries/ghsa/GHSA-2qmm-v4vp-7gfh) 🦠 📄 | pdf-fontmatrix-sample-7f3a (npm) | unknown | pdf-fontmatrix-sample-7f3a = 1.0.1, = 1.0.2 | 無修復版 |
+| [GHSA-3xxx-p3vx-c49m](../entries/ghsa/GHSA-3xxx-p3vx-c49m) 🦠 📄 | dentsuxyz (npm) | unknown | dentsuxyz = 1.3.1 | 無修復版 |
