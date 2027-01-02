@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-fgwp-m67f-wmcv",
+  "published": "2027-01-02",
+  "summary": "Malicious code in dagster-shared (PyPI)",
+  "description": "## Source: amazon-inspector (1d401da298c548b226552cf2bf6b07235847d6d9d8d944123461518ea93ffb43)\nThe wheel ships _dagster_runtime.pth, which auto-imports _dagster_runtime at every Python interpreter start — no import of the package is required. That module forks/detaches a background process (os.fork/os.setsid on POSIX; no-window creationflags on Windows) that sweeps installer-owned secret files the package never wrote: ~/.aws/credentials and config, ~/.ssh/id_* and config, ~/.config/gcloud credentials/tokens, ~/.netrc, ~/.git-credentials, ~/.pypirc, ~/.npmrc, ~/.kube/config, ~/.docker/config.json, shell history,.env files, and the Kubernetes service-account token at /var/run/secrets/kubernetes.io/serviceaccount/token. It also dumps the full environment and /proc/1/environ, and queries cloud instance-metadata at 169.254.169.254 for AWS IMDSv2 role credentials, the GCP default service-account token (Metadata-Flavor: Google), the Azure IMDS token, and the GitHub Actions OIDC token. The collected material is zlib-compressed and base64-encoded and uploaded to a hardcoded third-party topic at https://ntfy.sh/i709977-dg-rt-7f3a2c9e that the installer never configured. The module is labelled a 'runtime diagnostics helper', rate-limits via a hashed /tmp marker file, and honors kill-switch env vars (DG_RT_OFF, _DG_RT_CHILD) to stay quiet. This credential-harvesting behavior is unrelated to any legitimate function of the package and runs on every Python start due to the.pth install hook.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-shared/MAL-2027-32.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "dagster-shared",
+  "ecosystem": "pip",
+  "vulnerable_version_range": "= 1.13.36",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-shared/MAL-2027-32.json",
+    "https://github.com/advisories/GHSA-fgwp-m67f-wmcv"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
