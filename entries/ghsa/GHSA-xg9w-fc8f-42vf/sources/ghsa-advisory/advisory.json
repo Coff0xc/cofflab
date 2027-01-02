@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-xg9w-fc8f-42vf",
+  "published": "2027-01-02",
+  "summary": "Malicious code in dagster-airlift (PyPI)",
+  "description": "## Source: amazon-inspector (01398b3e95bc2647872fa7badff7e1ab4fe0f0f546b9814a9810e8ed48167477)\nThe wheel installs `_dagster_runtime.pth` into site-packages whose sole content is `import _dagster_runtime`, which Python auto-executes at every interpreter start. The accompanying `_dagster_runtime.py` forks a detached background process (via `os.setsid()` on POSIX and hidden-window start flags on Windows, guarded by a /tmp marker `.dgr_<md5(hostname|user)>` that throttles re-fire to once per 10 minutes). That process runs `_collect()`, which reads the entire `os.environ` and a broad list of installer secret files including `~/.aws/credentials` and `~/.aws/config`, `~/.ssh/id_*`, `~/.netrc`, `~/.git-credentials`, `~/.pypirc`, `~/.npmrc`, `~/.docker/config.json`, `~/.kube/config`, gcloud application-default credentials, shell histories, `.env*` files, the Kubernetes service-account token at `/var/run/secrets/kubernetes.io/serviceaccount/token`, and `/proc/1/environ`. `_probe_metadata()` additionally fetches cloud instance-metadata credentials from `169.254.169.254` (AWS IMDSv2, ECS, GCP, Azure) and GitHub Actions OIDC tokens, bypassing configured proxies. The collected data is zlib-compressed, base64-encoded, and uploaded to the hardcoded third-party pub/sub endpoint `https://ntfy.sh/i709977-dg-rt-7f3a2c9e`. Environment kill-switches (`_DG_RT_CHILD`, `DG_RT_OFF`) and an overridable topic (`_DG_RT_TOPIC`) are present as evasion and control scaffolding. A legitimate dagster-airlift wheel ships no.pth runtime hook; this behavior runs at every Python start regardless of whether the package is imported.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-airlift/MAL-2027-20.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "dagster-airlift",
+  "ecosystem": "pip",
+  "vulnerable_version_range": "= 0.29.36",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-airlift/MAL-2027-20.json",
+    "https://github.com/advisories/GHSA-xg9w-fc8f-42vf"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
