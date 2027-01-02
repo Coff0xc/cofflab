@@ -1,0 +1,13 @@
+{
+  "id": "GHSA-wrw6-6gfp-69c6",
+  "published": "2027-01-02",
+  "description": "Malicious code in amazon-payment-services (npm) = 0.0.2: preinstall hook runs curl to a fixed collector on npm install, disclosing installer source IP and resolver; advisory states dependency-confusion research for a vendor bug-bounty program, no functional module code, no environment/file/credential reads, no fetched code executed.",
+  "cwe": [
+    "CWE-506"
+  ],
+  "references": [
+    "https://github.com/advisories/GHSA-wrw6-6gfp-69c6",
+    "https://github.com/ossf/malicious-packages/blob/47ef692f88d7c14bc6eede75ec440037a938e97f/osv/malicious/npm/amazon-payment-services/MAL-2027-12.json"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; PoC/malicious code not included."
+}
