@@ -1,13 +1,13 @@
 {
   "schema_version": "1.5",
-  "generated": "2027-01-02T00:43:11Z",
+  "generated": "2027-01-02T03:42:51Z",
   "kev_catalog_version": "2026.12.31",
   "base_url": "https://coff0xc.github.io/cofflab/data/",
   "slices": {
     "catalog.slim.json": {
       "url": "https://coff0xc.github.io/cofflab/data/catalog.slim.json",
-      "entries": 5319,
-      "bytes": 2113081
+      "entries": 5320,
+      "bytes": 2113531
     },
     "kev.json": {
       "url": "https://coff0xc.github.io/cofflab/data/kev.json",
@@ -36,8 +36,8 @@
     },
     "category-runtime.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-runtime.json",
-      "entries": 1720,
-      "bytes": 727922
+      "entries": 1721,
+      "bytes": 728372
     },
     "category-db.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-db.json",
@@ -62,17 +62,17 @@
     "updates.json": {
       "url": "https://coff0xc.github.io/cofflab/data/updates.json",
       "entries": null,
-      "bytes": 255989
+      "bytes": 256020
     },
     "osv.json": {
       "url": "https://coff0xc.github.io/cofflab/data/osv.json",
-      "entries": 1076,
-      "bytes": 637346
+      "entries": 1077,
+      "bytes": 637839
     },
     "feed.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed.atom",
       "entries": null,
-      "bytes": 27326
+      "bytes": 27357
     },
     "feed-web.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed-web.atom",
@@ -92,7 +92,7 @@
     "feed-runtime.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed-runtime.atom",
       "entries": null,
-      "bytes": 28082
+      "bytes": 28093
     },
     "feed-db.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed-db.atom",
@@ -106,7 +106,7 @@
     },
     "stats.json": {
       "url": "https://coff0xc.github.io/cofflab/data/stats.json",
-      "entries": 5319,
+      "entries": 5320,
       "bytes": 3744
     },
     "badge-entries.json": {

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2027-01-02T00:43:11Z",
+  "generated": "2027-01-02T03:42:51Z",
   "kev_catalog_version": "2026.12.31",
-  "entries": 5319,
+  "entries": 5320,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1883,
@@ -474891,6 +474891,83 @@
       "env_ref": "gpzhang2001-sharpkit-tools-darwin-arm64-npm"
     },
     {
+      "id": "GHSA-wrw6-6gfp-69c6",
+      "product": {
+        "en": "amazon-payment-services (npm)",
+        "zh-TW": "amazon-payment-services (npm)"
+      },
+      "score": "unknown",
+      "affected": "amazon-payment-services = 0.0.2",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2027-01-02",
+      "path": "entries/ghsa/GHSA-wrw6-6gfp-69c6",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/amazon-payment-services"
+      ],
+      "updated": "2027-01-02",
+      "timeline": {
+        "disclosed": "2027-01-02",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2027-01-02"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-wrw6-6gfp-69c6",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.0.2"
+            },
+            {
+              "last_affected": "0.0.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "amazon-payment-services-npm"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -485337,7 +485414,7 @@
         "detection": "稽核具建立物件權限的資料庫角色與異常 DDL（ALTER ... SET DATA TYPE、反覆 ADD COLUMN 加回滾）紀錄；無公開 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-19",
+      "updated": "2027-01-02",
       "timeline": {
         "disclosed": "2026-11-12",
         "kev_added": null,

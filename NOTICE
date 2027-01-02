@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-02): 5319 entries, 5411 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2027-01-02): 5320 entries, 5412 sources, 528 with a known license, 124 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -15962,6 +15962,9 @@ GHSA-wrcv-rr7p-w2rg
 GHSA-wrj2-mrjc-mw8q
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-wrj2-mrjc-mw8q
+GHSA-wrw6-6gfp-69c6
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-wrw6-6gfp-69c6
 GHSA-wvx9-rmrr-7vm4
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-wvx9-rmrr-7vm4

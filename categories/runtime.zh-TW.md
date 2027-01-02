@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1720）
+# 運行環境 / 框架 / 瀏覽器（1721）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1720)
+### 運行環境 / 框架 / 瀏覽器 (1721)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1726,3 +1726,4 @@
 | [GHSA-rm9m-qgwq-m8jg](../entries/ghsa/GHSA-rm9m-qgwq-m8jg) 🦠 📄 | cryptonia (PyPI) | unknown | cryptonia = 0.0.1 | 無修復版 |
 | [GHSA-mf6g-8rv3-cwp4](../entries/ghsa/GHSA-mf6g-8rv3-cwp4) 🦠 📄 | @gpzhang2001/sharpkit-tools-win32-x64 (npm) | unknown | @gpzhang2001/sharpkit-tools-win32-x64 = 0.4.0 | 無修復版 |
 | [GHSA-pjvj-x52f-32rw](../entries/ghsa/GHSA-pjvj-x52f-32rw) 🦠 📄 | @gpzhang2001/sharpkit-tools-darwin-arm64 (npm) | unknown | @gpzhang2001/sharpkit-tools-darwin-arm64 = 0.4.0 | 無修復版 |
+| [GHSA-wrw6-6gfp-69c6](../entries/ghsa/GHSA-wrw6-6gfp-69c6) 🦠 📄 | amazon-payment-services (npm) | unknown | amazon-payment-services = 0.0.2 | 無修復版 |
