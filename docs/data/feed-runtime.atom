@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2027-01-02T06:43:57Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2027-01-02T09:40:44Z</updated>
 <entry><title>GHSA-xrjw-c58g-ffw8 @devtools-hub/fmt-lite (npm)</title><id>urn:cofflab:GHSA-xrjw-c58g-ffw8</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-xrjw-c58g-ffw8"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>GHSA-xm43-j2fh-4g33 fmt-lite (npm)</title><id>urn:cofflab:GHSA-xm43-j2fh-4g33</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-xm43-j2fh-4g33"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-wrw6-6gfp-69c6 amazon-payment-services (npm)</title><id>urn:cofflab:GHSA-wrw6-6gfp-69c6</id><updated>2027-01-02T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-wrw6-6gfp-69c6"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-rm9m-qgwq-m8jg cryptonia (PyPI)</title><id>urn:cofflab:GHSA-rm9m-qgwq-m8jg</id><updated>2027-01-01T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-rm9m-qgwq-m8jg"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-q29r-8qfc-7xgx voidx-helper (PyPI)</title><id>urn:cofflab:GHSA-q29r-8qfc-7xgx</id><updated>2027-01-01T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-q29r-8qfc-7xgx"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2026-162124 SUCHAI Flight Software</title><id>urn:cofflab:CVE-2026-162124</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162124"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-162122 SUCHAI Flight Software</title><id>urn:cofflab:CVE-2026-162122</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162122"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-160917 Net::SAML2 (Perl)</title><id>urn:cofflab:CVE-2026-160917</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160917"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-160443 Mojolicious::Plugin::DefaultHelpers (Mojolicious, Perl)</title><id>urn:cofflab:CVE-2026-160443</id><updated>2026-12-30T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160443"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 </feed>

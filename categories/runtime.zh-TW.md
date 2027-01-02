@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1722）
+# 運行環境 / 框架 / 瀏覽器（1723）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1722)
+### 運行環境 / 框架 / 瀏覽器 (1723)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1728,3 +1728,4 @@
 | [GHSA-pjvj-x52f-32rw](../entries/ghsa/GHSA-pjvj-x52f-32rw) 🦠 📄 | @gpzhang2001/sharpkit-tools-darwin-arm64 (npm) | unknown | @gpzhang2001/sharpkit-tools-darwin-arm64 = 0.4.0 | 無修復版 |
 | [GHSA-wrw6-6gfp-69c6](../entries/ghsa/GHSA-wrw6-6gfp-69c6) 🦠 📄 | amazon-payment-services (npm) | unknown | amazon-payment-services = 0.0.2 | 無修復版 |
 | [GHSA-xrjw-c58g-ffw8](../entries/ghsa/GHSA-xrjw-c58g-ffw8) 🦠 📄 | @devtools-hub/fmt-lite (npm) | unknown | @devtools-hub/fmt-lite = 1.4.0 | 無修復版 |
+| [GHSA-xm43-j2fh-4g33](../entries/ghsa/GHSA-xm43-j2fh-4g33) 🦠 📄 | fmt-lite (npm) | unknown | fmt-lite = 1.4.0 | 無修復版 |
