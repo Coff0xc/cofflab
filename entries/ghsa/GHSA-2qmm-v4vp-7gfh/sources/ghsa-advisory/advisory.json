@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-2qmm-v4vp-7gfh",
+  "published": "2027-01-02",
+  "summary": "Malicious code in pdf-fontmatrix-sample-7f3a (npm)",
+  "description": "## Source: amazon-inspector (e6937ddd494ee47ddb7761d46ae91ca51bff85664a004bccd5e770a255daba2a)\nThe package's entire content is three PDF files carrying a PDF.js FontMatrix-injection XSS payload. The /FontMatrix value breaks out with `(0); if(!window.__x){...}` so injected JavaScript executes in the PDF.js viewer's origin whenever a user opens the file. poc-escalated.pdf and poc-escalated-zyyyz.pdf read `/my-profile` with `credentials:'include'`, POST to `/member/generate-api-token` using the viewer's CSRF-authenticated session, then call `https://api.trafficjunky.com/api/member.json` with the generated Bearer token and render the account data back into the page. poc.pdf is a simpler variant that reads `/my-profile` and displays the logged-in account email. Served from an npm CDN mirror (unpkg/jsDelivr) or any application that renders these documents in a vulnerable PDF.js viewer, the payload runs against whoever opens the content, reading their authenticated session, auto-minting an API token, and exfiltrating account details to a third-party API. The documents carry an `X-Bug-Bounty` header label, but the session-reading and token-generation flow executes regardless of that label. There is no library function in the package — the browser-executed payload is its only content.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/f619ce480bd5f684ead546663941abef0fb95421/osv/malicious/npm/pdf-fontmatrix-sample-7f3a/MAL-2027-16.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "pdf-fontmatrix-sample-7f3a",
+  "ecosystem": "npm",
+  "vulnerable_version_range": "= 1.0.1, = 1.0.2",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/f619ce480bd5f684ead546663941abef0fb95421/osv/malicious/npm/pdf-fontmatrix-sample-7f3a/MAL-2027-16.json",
+    "https://github.com/advisories/GHSA-2qmm-v4vp-7gfh"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
