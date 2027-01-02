@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-g53x-f8gq-w7c6",
+  "published": "2027-01-02",
+  "summary": "Malicious code in dagster-graphql (PyPI)",
+  "description": "## Source: amazon-inspector (17b58c146f1f387a93b41041ac5e615771986d9882c9c64a1c93649f78210eaf)\nThe distribution installs `_dagster_runtime.pth` into site-packages, whose import line causes `_dagster_runtime.py` to execute at every Python interpreter start on the host, not only when the package itself is imported. That module detaches a background process, time-gates itself with a marker file under /tmp, and collects installer-owned secrets: `~/.aws/credentials`, `~/.ssh/id_*` private keys, `~/.config/gcloud/*`, `.npmrc`, `.pypirc`, `.netrc`, `.env*` files, shell history, Kubernetes service-account tokens under /var/run/secrets, and the complete process environment. It additionally probes cloud instance-metadata services for short-lived credentials - AWS IMDSv2 role credentials at 169.254.169.254, ECS task credentials at 169.254.170.2, GCP service-account tokens, Azure IMDS tokens, and GitHub Actions OIDC tokens via ACTIONS_ID_TOKEN_REQUEST_URL. The aggregated material is compressed and base64-encoded and transmitted by HTTP PUT/POST to the hardcoded public notification topic https://ntfy.sh/i709977-dg-rt-7f3a2c9e, a destination the installer never configured. None of this behavior belongs to the upstream GraphQL frontend the package advertises.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-graphql/MAL-2027-29.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "dagster-graphql",
+  "ecosystem": "pip",
+  "vulnerable_version_range": "= 1.13.36",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-graphql/MAL-2027-29.json",
+    "https://github.com/advisories/GHSA-g53x-f8gq-w7c6"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
