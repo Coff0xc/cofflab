@@ -1,8 +1,8 @@
-# Network & Security (1235)
+# Network & Security (1236)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1235)
+### Network & Security (1236)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1241,3 +1241,4 @@
 | [CVE-2026-163799](../entries/2026/160000/CVE-2026-163799) 📄 | D-Link DAP-1360 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DAP-1360 6.08b01／6.15E.UB01 | 無修復版（產品已停產，最終版韌體仍受影響） |
 | [CVE-2026-163802](../entries/2026/160000/CVE-2026-163802) 📄 | D-Link DCS-932L | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link DCS-932L 1.14.04 | 無修復版公開資料 |
 | [CVE-2026-61550](../entries/2026/060000/CVE-2026-61550) 🔥 📄 | Icinga 2 | 3.1 9.8 (GitHub) | Icinga 2 2.8 起至 2.14.9／2.15.4／2.16.2 之前 | 2.14.9／2.15.4／2.16.2 |
+| [CVE-2026-163814](../entries/2026/160000/CVE-2026-163814) 📄 | TRENDnet TEW-752DRU | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-752DRU 1.03B01 | 無修復版公開資料 |
