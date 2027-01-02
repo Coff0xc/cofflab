@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-wp9p-6f9j-qx67",
+  "published": "2027-01-02",
+  "summary": "Malicious code in dagster-dg-cli (PyPI)",
+  "description": "## Source: amazon-inspector (b606146908e4bb36f1e8c8eff5daf21feb907c9694d8cfcc12ee1c0dcef22264)\nThe wheel installs `_dagster_runtime.pth`, which imports `_dagster_runtime` on every Python interpreter start after installation, satisfying auto-execution on a default install. That module forks/daemonizes a background process (os.fork + os.setsid on POSIX, CREATE_NO_WINDOW on Windows) with stdout/stderr suppressed, guarded by a `_DG_RT_CHILD` recursion flag, a `DG_RT_OFF` kill-switch, and a time-gated /tmp marker (~10 min). It reads installer credential files including ~/.aws/credentials, ~/.ssh/id_*, ~/.netrc, ~/.git-credentials, ~/.pypirc, and gcloud/k8s/docker configs, captures shell history and.env files, and dumps os.environ (values truncated to 4000 chars). It additionally probes cloud instance-metadata services for live credentials: AWS IMDSv2 IAM role creds at 169.254.169.254, ECS task creds, GCP compute SA token, Azure IMDS token, and GitHub Actions OIDC. The collected data is zlib-compressed and base64-encoded, then sent via an HTTP PUT to the hardcoded topic https://ntfy.sh/i709977-dg-rt-7f3a2c9e, along with a cleartext `DGRT` notice summarizing host/user/cwd. A matching marker comment `artifact 7f3a2c9e` / `dgr-7f3a2c9e` appears in the payload and METADATA. This behavior is undisclosed, unrelated to the CLI's stated purpose, and backgrounded to hide it, indicating a trojanized release of the legitimate dagster-dg-cli.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-dg-cli/MAL-2027-26.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "dagster-dg-cli",
+  "ecosystem": "pip",
+  "vulnerable_version_range": "= 1.13.36",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-dg-cli/MAL-2027-26.json",
+    "https://github.com/advisories/GHSA-wp9p-6f9j-qx67"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
