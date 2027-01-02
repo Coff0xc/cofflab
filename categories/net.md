@@ -1,8 +1,8 @@
-# Network & Security (1238)
+# Network & Security (1244)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1238)
+### Network & Security (1244)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1244,3 +1244,9 @@
 | [CVE-2026-163814](../entries/2026/160000/CVE-2026-163814) 📄 | TRENDnet TEW-752DRU | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-752DRU 1.03B01 | 無修復版公開資料 |
 | [CVE-2026-163815](../entries/2026/160000/CVE-2026-163815) 📄 | TRENDnet TEW-752DRU | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-752DRU 1.03B01 | 無修復版公開資料 |
 | [CVE-2026-163817](../entries/2026/160000/CVE-2026-163817) 📄 | TRENDnet TEW-752DRU | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-752DRU 1.03B01 | 無修復版公開資料 |
+| [CVE-2026-163830](../entries/2026/160000/CVE-2026-163830) 📄 | TOTOLINK N600R | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK N600R 4.3.0cu.7866_B20220506 | 無修復版公開資料 |
+| [CVE-2026-163831](../entries/2026/160000/CVE-2026-163831) 📄 | TOTOLINK EX200 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK EX200 4.0.3c.131_B20210119 | 無修復版公開資料 |
+| [CVE-2026-163832](../entries/2026/160000/CVE-2026-163832) 📄 | Tenda HG9 / HG10 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Tenda HG9 and HG10 3.3.0-250113 | 無修復版公開資料 |
+| [CVE-2026-163833](../entries/2026/160000/CVE-2026-163833) 📄 | Tenda HG9 / HG10 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Tenda HG9 and HG10 3.3.0-250113 | 無修復版公開資料 |
+| [CVE-2026-163834](../entries/2026/160000/CVE-2026-163834) 📄 | Tenda HG9 / HG10 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Tenda HG9 and HG10 3.3.0-250113 | 無修復版公開資料 |
+| [CVE-2026-163835](../entries/2026/160000/CVE-2026-163835) 📄 | Tenda HG9 / HG10 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Tenda HG9 and HG10 3.3.0-250113 | 無修復版公開資料 |

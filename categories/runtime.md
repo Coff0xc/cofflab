@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1727)
+# Runtime / Framework / Browser (1743)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1727)
+### Runtime / Framework / Browser (1743)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1733,3 +1733,19 @@
 | [GHSA-h7fr-6pxx-9gw4](../entries/ghsa/GHSA-h7fr-6pxx-9gw4) 🦠 📄 | jeobts (npm) | unknown | jeobts = 0.0.7 | 無修復版 |
 | [GHSA-2qmm-v4vp-7gfh](../entries/ghsa/GHSA-2qmm-v4vp-7gfh) 🦠 📄 | pdf-fontmatrix-sample-7f3a (npm) | unknown | pdf-fontmatrix-sample-7f3a = 1.0.1, = 1.0.2 | 無修復版 |
 | [GHSA-3xxx-p3vx-c49m](../entries/ghsa/GHSA-3xxx-p3vx-c49m) 🦠 📄 | dentsuxyz (npm) | unknown | dentsuxyz = 1.3.1 | 無修復版 |
+| [GHSA-2x3r-27m9-h845](../entries/ghsa/GHSA-2x3r-27m9-h845) 🦠 📄 | dagster-pipes (PyPI) | unknown | dagster-pipes = 1.13.36 | 無修復版 |
+| [GHSA-38j4-wg96-q6jw](../entries/ghsa/GHSA-38j4-wg96-q6jw) 🦠 📄 | dagster-aws (PyPI) | unknown | dagster-aws = 0.29.36 | 無修復版 |
+| [GHSA-3rj7-c8pj-9556](../entries/ghsa/GHSA-3rj7-c8pj-9556) 🦠 📄 | dagster-duckdb (PyPI) | unknown | dagster-duckdb = 0.29.36 | 無修復版 |
+| [GHSA-67w6-45mj-c8f6](../entries/ghsa/GHSA-67w6-45mj-c8f6) 🦠 📄 | dagster-databricks (PyPI) | unknown | dagster-databricks = 0.29.36 | 無修復版 |
+| [GHSA-f8g5-49p9-3xm4](../entries/ghsa/GHSA-f8g5-49p9-3xm4) 🦠 📄 | dagster-dbt (PyPI) | unknown | dagster-dbt = 0.29.36 | 無修復版 |
+| [GHSA-fgwp-m67f-wmcv](../entries/ghsa/GHSA-fgwp-m67f-wmcv) 🦠 📄 | dagster-shared (PyPI) | unknown | dagster-shared = 1.13.36 | 無修復版 |
+| [GHSA-g53x-f8gq-w7c6](../entries/ghsa/GHSA-g53x-f8gq-w7c6) 🦠 📄 | dagster-graphql (PyPI) | unknown | dagster-graphql = 1.13.36 | 無修復版 |
+| [GHSA-g6cc-hv35-w2cf](../entries/ghsa/GHSA-g6cc-hv35-w2cf) 🦠 📄 | dagster-k8s (PyPI) | unknown | dagster-k8s = 0.29.36 | 無修復版 |
+| [GHSA-jgpr-jwgj-cq54](../entries/ghsa/GHSA-jgpr-jwgj-cq54) 🦠 📄 | dagster-snowflake (PyPI) | unknown | dagster-snowflake = 0.29.36 | 無修復版 |
+| [GHSA-m8p4-4cfg-xwf3](../entries/ghsa/GHSA-m8p4-4cfg-xwf3) 🦠 📄 | dagster-cloud-cli (PyPI) | unknown | dagster-cloud-cli = 1.13.36 | 無修復版 |
+| [GHSA-q7q7-xqxj-64q7](../entries/ghsa/GHSA-q7q7-xqxj-64q7) 🦠 📄 | dagster-webserver (PyPI) | unknown | dagster-webserver = 1.13.36 | 無修復版 |
+| [GHSA-qhwm-8qx8-fm2p](../entries/ghsa/GHSA-qhwm-8qx8-fm2p) 🦠 📄 | dagster (PyPI) | unknown | dagster = 1.13.36 | 無修復版 |
+| [GHSA-v5jq-5f7w-89jh](../entries/ghsa/GHSA-v5jq-5f7w-89jh) 🦠 📄 | dagster-dlt (PyPI) | unknown | dagster-dlt = 0.29.36 | 無修復版 |
+| [GHSA-v8f9-fpxf-r6g3](../entries/ghsa/GHSA-v8f9-fpxf-r6g3) 🦠 📄 | dagster-cloud (PyPI) | unknown | dagster-cloud = 1.13.36 | 無修復版 |
+| [GHSA-wp9p-6f9j-qx67](../entries/ghsa/GHSA-wp9p-6f9j-qx67) 🦠 📄 | dagster-dg-cli (PyPI) | unknown | dagster-dg-cli = 1.13.36 | 無修復版 |
+| [GHSA-xg9w-fc8f-42vf](../entries/ghsa/GHSA-xg9w-fc8f-42vf) 🦠 📄 | dagster-airlift (PyPI) | unknown | dagster-airlift = 0.29.36 | 無修復版 |
