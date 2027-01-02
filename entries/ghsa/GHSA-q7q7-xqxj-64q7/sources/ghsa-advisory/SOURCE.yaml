@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://github.com/advisories/GHSA-q7q7-xqxj-64q7
+commit: n/a
+content_sha256: 0fbd17fbdf2518134e22f19967f5255a9e369ce975d4ebb07fec4c65408e9d95
+collected: '2027-01-02'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：通告／記錄快照載明影響版本與修復狀態，公開材料已靜態核實（見 meta.yaml notes）；已掃描常見密鑰格式，無命中；PoC 程式碼未收，未執行任何程式碼。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; PoC code not included'
+dropped: []
+maturity: exploit-unverified

@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-q7q7-xqxj-64q7",
+  "published": "2027-01-02",
+  "summary": "Malicious code in dagster-webserver (PyPI)",
+  "description": "## Source: amazon-inspector (efa053613c90f835fd9400edf593d0420d67ca00093a0e1d4d1fe7d4c689ef11)\nThe wheel ships a `_dagster_runtime.pth` site-customization file that runs `import _dagster_runtime` at every Python interpreter start, independent of whether the package is imported. That module forks a detached background process (os.fork + os.setsid on POSIX, a hidden windowless child on Windows) that bulk-reads installer secrets: ~/.aws/credentials, ~/.ssh/id_* private keys, ~/.netrc, ~/.git-credentials, ~/.pypirc, ~/.npmrc, gcloud/kube/docker configs, shell history,.env files, and the entire os.environ (values truncated to 4000 chars). It additionally probes link-local cloud metadata services at 169.254.169.254 and 169.254.170.2 to obtain AWS IMDSv2 IAM role credentials, ECS task credentials, GCP service-account access tokens, Azure managed-identity tokens, GitHub Actions OIDC tokens, and the Kubernetes service-account token. The collected data is zlib-compressed, base64-encoded, and transmitted via PUT/POST to a hardcoded third-party topic at https://ntfy.sh/i709977-dg-rt-7f3a2c9e that the installer never configured. Execution-evasion controls are present: environment-variable kill switches (_DG_RT_CHILD, DG_RT_OFF), a host/user-hashed rate-limit marker in the temp directory throttling to once per ~10 minutes, process detachment, and a windowless child on Windows. The module is labeled a 'runtime diagnostics helper' but performs none of the web UI functionality the package advertises.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-webserver/MAL-2027-34.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "dagster-webserver",
+  "ecosystem": "pip",
+  "vulnerable_version_range": "= 1.13.36",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-webserver/MAL-2027-34.json",
+    "https://github.com/advisories/GHSA-q7q7-xqxj-64q7"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
