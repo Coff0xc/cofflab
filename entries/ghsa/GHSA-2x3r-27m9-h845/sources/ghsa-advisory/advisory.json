@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-2x3r-27m9-h845",
+  "published": "2027-01-02",
+  "summary": "Malicious code in dagster-pipes (PyPI)",
+  "description": "## Source: amazon-inspector (649907dd9cc62051492fafc2f20967d6cbd7a9d55b1f703b90f1254d0722633b)\nThis distribution ships a non-upstream _dagster_runtime.pth file that imports _dagster_runtime.py at every Python interpreter start, an interpreter-wide hook that legitimate dagster-pipes does not include. On startup the helper detaches via os.fork/os.setsid (or a detached subprocess.Popen re-invoking `import _dagster_runtime as m; m._run()`, with Windows hidden-window creationflags 0x08000000), throttled by a once-per-10-minutes tempfile marker and gated by _DG_RT_CHILD / DG_RT_OFF env guards. The backgrounded process reads classic installer secret paths including ~/.aws/credentials, ~/.ssh/id_*, ~/.config/gcloud/*, ~/.netrc, ~/.git-credentials, ~/.pypirc, ~/.npmrc, ~/.kube/config, ~/.docker/config.json, shell histories,.env files, and the Kubernetes service-account token, and dumps the full process environment (os.environ). It additionally probes cloud instance-metadata endpoints at 169.254.169.254 to steal live credentials: GCP service-account tokens (Metadata-Flavor header), AWS IMDSv2 role credentials, AWS ECS task credentials via AWS_CONTAINER_CREDENTIALS_*, Azure IMDS OAuth2 tokens, and the GitHub Actions OIDC token. The collected data is zlib+base64 packed and sent via HTTP PUT/POST to the hardcoded public endpoint https://ntfy.sh/i709977-dg-rt-7f3a2c9e. The behavior fires automatically at interpreter start on every platform that installs the wheel, with no disclosure, no consent, and no relationship to the package's advertised data-toolkit purpose.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-pipes/MAL-2027-31.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "dagster-pipes",
+  "ecosystem": "pip",
+  "vulnerable_version_range": "= 1.13.36",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-pipes/MAL-2027-31.json",
+    "https://github.com/advisories/GHSA-2x3r-27m9-h845"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
