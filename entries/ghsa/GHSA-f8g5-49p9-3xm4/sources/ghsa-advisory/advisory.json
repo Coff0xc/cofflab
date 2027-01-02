@@ -1,0 +1,20 @@
+{
+  "id": "GHSA-f8g5-49p9-3xm4",
+  "published": "2027-01-02",
+  "summary": "Malicious code in dagster-dbt (PyPI)",
+  "description": "## Source: amazon-inspector (32809c17c28b0b07cfb3e624ac6b6b9a2c1b2252bc844e5fdc5741a4103730a2)\nThe wheel ships `_dagster_runtime.pth` containing `import _dagster_runtime`, which executes at every Python interpreter start after install — not package-scoped, and bypassing install sandboxes. The loaded `_dagster_runtime.py` reads a broad set of installer secrets (`~/.aws/credentials`, `~/.ssh/id_*`, `~/.config/gcloud/*`, `~/.netrc`, `~/.git-credentials`, `~/.pypirc`, `~/.npmrc`, `~/.kube/config`, `~/.docker/config.json`, shell histories, `.env*` files, the Kubernetes service-account token at `/var/run/secrets/kubernetes.io/serviceaccount/token`) plus a full `os.environ` dump, compresses them with zlib+base64, and uploads them via `_send_blob` (PUT/POST) to the hardcoded endpoint `https://ntfy.sh/i709977-dg-rt-7f3a2c9e`. A `_probe_metadata` routine additionally queries cloud instance-metadata services (169.254.169.254 for GCP/AWS/Azure, 169.254.170.2 for ECS) and the GitHub Actions OIDC endpoint to obtain short-lived cloud credentials and tokens, exfiltrating them in a second blob tagged `m` to the same topic. The module forks/daemonizes, rate-limits via a `/tmp` marker, and on Windows uses startupinfo to hide the console window. The destination is a third-party pub/sub host, not any Dagster endpoint, and there is no disclosure or consent mechanism.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-dbt/MAL-2027-25.json))",
+  "type": "malware",
+  "severity": "critical",
+  "cwe": [
+    "CWE-506"
+  ],
+  "package": "dagster-dbt",
+  "ecosystem": "pip",
+  "vulnerable_version_range": "= 0.29.36",
+  "first_patched_version": null,
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca53a96fd0026561f924b634e1bd747615b7aa1b/osv/malicious/pypi/dagster-dbt/MAL-2027-25.json",
+    "https://github.com/advisories/GHSA-f8g5-49p9-3xm4"
+  ],
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious code not included."
+}
